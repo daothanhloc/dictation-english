@@ -253,6 +253,28 @@ class UpdateDbSmokeTest(unittest.TestCase):
         self.assertEqual(day[0]["exercises"], 8)
         self.assertEqual(day[0]["accuracy"], 0.5)
 
+    def test_weekly_summary_accuracy_weighted_by_exercises(self):
+        # Two sessions in the same week: 2/20 then 6/6 -> 8/26, not (0.1 + 1.0) / 2.
+        first = dict(SESSION_PAYLOAD)
+        first["session_id"] = "session-003"
+        first["skill_scores"] = {
+            "vocabulary": {"exercises": 20, "correct": 2, "time_minutes": 10}
+        }
+        second = dict(first)
+        second["session_id"] = "session-004"
+        second["skill_scores"] = {
+            "vocabulary": {"exercises": 6, "correct": 6, "time_minutes": 5}
+        }
+        for payload in (first, second):
+            proc = self._run(payload)
+            self.assertEqual(proc.returncode, 0, msg=proc.stderr)
+        with open(self.tmp / "data" / "progress-db.json") as f:
+            progress = json.load(f)
+        week = progress["weekly_summary"][-1]
+        self.assertEqual(week["sessions"], 2)
+        self.assertEqual(week["exercises"], 26)
+        self.assertEqual(week["accuracy"], round(8 / 26, 3))
+
     # --- Milestones (issue #8) ---
 
     def _payload_with(self, session_id, milestones, date="2026-04-24"):

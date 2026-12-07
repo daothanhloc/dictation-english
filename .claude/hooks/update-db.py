@@ -276,15 +276,26 @@ def update_progress_db(progress: dict, session: dict):
     weekly = progress.setdefault("weekly_summary", [])
     week_entry = next((w for w in weekly if w.get("week_start") == week_start), None)
     if week_entry is None:
-        week_entry = {"week_start": week_start, "sessions": 0, "total_minutes": 0, "accuracy": 0.0}
+        week_entry = {"week_start": week_start, "sessions": 0, "total_minutes": 0,
+                      "accuracy": 0.0, "exercises": 0}
         weekly.append(week_entry)
 
     old_s = week_entry.get("sessions", 0)
     week_entry["sessions"] = old_s + 1
     week_entry["total_minutes"] = week_entry.get("total_minutes", 0) + session.get("duration_minutes", 0)
-    week_entry["accuracy"] = round(
-        (week_entry.get("accuracy", 0.0) * old_s + accuracy) / week_entry["sessions"], 3
-    )
+    if "exercises" in week_entry:
+        # Weight accuracy by exercise count, like accuracy_trend
+        old_ex = week_entry["exercises"]
+        week_ex = old_ex + total_ex
+        week_entry["accuracy"] = round(
+            (week_entry.get("accuracy", 0.0) * old_ex + total_cor) / week_ex, 3
+        ) if week_ex > 0 else 0.0
+        week_entry["exercises"] = week_ex
+    else:
+        # Legacy entry without an exercise count: keep the per-session average
+        week_entry["accuracy"] = round(
+            (week_entry.get("accuracy", 0.0) * old_s + accuracy) / week_entry["sessions"], 3
+        )
 
     progress.setdefault("metadata", {})["last_updated"] = today
 
