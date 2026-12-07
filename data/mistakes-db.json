@@ -1,0 +1,2312 @@
+{
+  "metadata": {
+    "last_updated": "2026-12-07",
+    "total_patterns_tracked": 73,
+    "language": "English"
+  },
+  "error_patterns": {
+    "gerund_after_preposition_to": {
+      "category": "grammar",
+      "subcategory": "gerund_vs_infinitive",
+      "description": "",
+      "severity": "critical",
+      "frequency": 4,
+      "mastery_level": 0,
+      "difficulty_score": 0.8,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 4,
+      "examples": [
+        {
+          "incorrect": "I'm looking forward to hear your feedback / used to work",
+          "correct": "I'm looking forward to hearing your feedback / used to working",
+          "context": "'to' as a preposition (look forward to, committed to, be used to) takes -ing",
+          "date": "2026-11-14"
+        },
+        {
+          "incorrect": "I look forward to discuss it / I used to tight deadline",
+          "correct": "I look forward to discussing it / I'm used to working with tight deadlines",
+          "context": "'to' as a preposition (look forward to, be used to) takes -ing; missed when placed next to 'want to avoid'",
+          "date": "2026-11-15"
+        },
+        {
+          "incorrect": "I'm looking forward hearing your feedback",
+          "correct": "I'm looking forward to hearing your feedback",
+          "context": "kept -ing but dropped the 'to' of 'look forward to'",
+          "date": "2026-11-19"
+        },
+        {
+          "incorrect": "I'm looking forward hearing your feedback.",
+          "correct": "I'm looking forward to hearing your feedback.",
+          "context": "Email to Sarah",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "'to' dropped in free writing (correct on Nov 28)"
+    },
+    "infinitive_after_verb_decide_promise": {
+      "category": "grammar",
+      "subcategory": "gerund_vs_infinitive",
+      "description": "",
+      "severity": "critical",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.7,
+      "last_seen": "2026-11-14",
+      "last_occurred": "2026-11-14",
+      "next_review": "2026-11-15",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "We decided hiring / He promised sending",
+          "correct": "We decided to hire / He promised to send",
+          "context": "verbs like decide, promise, agree, refuse take to + base verb",
+          "date": "2026-11-14"
+        }
+      ],
+      "notes": "Overgeneralised -ing after verbs of intention; correct in Ex5-6."
+    },
+    "transitive_verb_extra_preposition": {
+      "category": "grammar",
+      "subcategory": "verb_complementation",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.7,
+      "last_seen": "2026-11-14",
+      "last_occurred": "2026-11-14",
+      "next_review": "2026-11-15",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "available for discusing about it / contact to me",
+          "correct": "available to discuss it / contact me",
+          "context": "discuss, contact, mention take direct objects (Vietnamese transfer: lien he voi)",
+          "date": "2026-11-14"
+        }
+      ],
+      "notes": "Ex3 and Ex7. Got discuss/mention right in Ex7, but added 'to' to correct 'contact me'."
+    },
+    "missing_determiner_article": {
+      "category": "grammar",
+      "subcategory": "articles",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 18,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 18,
+      "examples": [
+        {
+          "incorrect": "ask the staff to change password / the number of order",
+          "correct": "ask your staff to change their passwords / the number of orders",
+          "context": "Translation; combine sentences",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "steer AI agent / roll back faulty update / to staging environment / by human / ask co-worker / my team member ship",
+          "correct": "steer the AI agents / roll back the faulty update / to the staging environment / by a human / ask a colleague / my teammates ship",
+          "context": "Speaking throughout",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "run the Scrum / At the begin of sprint / in planning meeting / the better ratio / charts in dashboard / into next sprint",
+          "correct": "use Scrum / at the beginning of each sprint / in the planning meeting / a better ratio / charts on the dashboard / to the next sprint",
+          "context": "Speaking: sprint planning",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "give you 10% discount / Slowing down of the system / the automated tests",
+          "correct": "a 10% discount / The system slowdown / automated tests",
+          "context": "Translations",
+          "date": "2026-12-07"
+        },
+        {
+          "incorrect": "on-call engineer / pros and cons / by AI assistant / Engineer lead",
+          "correct": "the on-call engineer / the pros and cons / by an AI assistant / Our engineering lead",
+          "context": "Reading Q3, Q5, Q6",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "Fixed on the dashboard / to the next sprint in the final turn"
+    },
+    "spelling_common_words": {
+      "category": "spelling",
+      "subcategory": "common_words",
+      "description": "",
+      "severity": "minor",
+      "frequency": 12,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 12,
+      "examples": [
+        {
+          "incorrect": "ask you users; login (verb)",
+          "correct": "ask your users; log in",
+          "context": "Slack request",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "If I ware",
+          "correct": "If I were",
+          "context": "Speaking Q3",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "intesterd",
+          "correct": "interested",
+          "context": "Gap fill -ed/-ful",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "we can't adjust add it / doesn't finish every",
+          "correct": "we can add it / doesn't finish everything",
+          "context": "Role-play turn 1, Q2 retype",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "brake / a.m / a.m..",
+          "correct": "break / a.m. / a.m.",
+          "context": "Various",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "can't reversed the meaning"
+    },
+    "word_choice_any_day": {
+      "category": "vocabulary",
+      "subcategory": "word_choice",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-11-14",
+      "last_occurred": "2026-11-14",
+      "next_review": "2026-11-15",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "on the working day this week",
+          "correct": "on any day this week",
+          "context": "offering availability",
+          "date": "2026-11-14"
+        }
+      ],
+      "notes": ""
+    },
+    "passive_past_participle_form": {
+      "category": "grammar",
+      "subcategory": "passive_voice",
+      "description": "",
+      "severity": "minor",
+      "frequency": 9,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 9,
+      "examples": [
+        {
+          "incorrect": "100 orders from your company wasn't pay successfully",
+          "correct": "100 orders from your company were not processed successfully",
+          "context": "passive = be + past participle; first draft of incident email",
+          "date": "2026-11-17"
+        },
+        {
+          "incorrect": "the project will be delay",
+          "correct": "the project will be delayed",
+          "context": "future passive will be + -ed; correct 'will be released' earlier in the same session",
+          "date": "2026-11-20"
+        },
+        {
+          "incorrect": "The rest will be deliver later",
+          "correct": "The rest will be delivered",
+          "context": "Client role-play reply",
+          "date": "2026-11-23"
+        },
+        {
+          "incorrect": "The rest will be deliver / The update version rolled back in 20 minutes",
+          "correct": "The rest will be delivered / The faulty update was rolled back within 20 minutes",
+          "context": "Free writing and translation",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "The server crash caused by...",
+          "correct": "The server crash was caused by...",
+          "context": "Combine sentences",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "'was' missing; correct in the next exercise"
+    },
+    "gerund_after_verb_suggest": {
+      "category": "grammar",
+      "subcategory": "gerund_vs_infinitive",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-11-16",
+      "last_occurred": "2026-11-16",
+      "next_review": "2026-11-17",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "She suggested to move the meeting",
+          "correct": "She suggested moving the meeting",
+          "context": "suggest, recommend, avoid, enjoy, finish, consider take -ing",
+          "date": "2026-11-14"
+        },
+        {
+          "incorrect": "I ask to reschedule the meeting to this Thursday",
+          "correct": "I suggest rescheduling the demo to Thursday",
+          "context": "In translation, avoided 'suggest' and used 'ask to', which changes the meaning",
+          "date": "2026-11-16"
+        }
+      ],
+      "notes": "Avoidance strategy: also used 'hope to' for 'look forward to' and 'don't agree with' for 'not satisfied with'."
+    },
+    "copula_be_omission": {
+      "category": "grammar",
+      "subcategory": "linking_verb_be",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-11-19",
+      "last_occurred": "2026-11-19",
+      "next_review": "2026-11-20",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "Let me know if you OK with it",
+          "correct": "Let me know if you're OK with it",
+          "context": "adjectives need a form of be (Vietnamese transfer)",
+          "date": "2026-11-14"
+        },
+        {
+          "incorrect": "when the system back to normal",
+          "correct": "when the system is back to normal",
+          "context": "adjective phrase needs be; present tense after 'when'",
+          "date": "2026-11-19"
+        }
+      ],
+      "notes": ""
+    },
+    "comma_splice_sentence_boundary": {
+      "category": "punctuation",
+      "subcategory": "sentence_boundaries",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 7,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 7,
+      "examples": [
+        {
+          "incorrect": "...tomorrow. Because the client needs it on Friday. / I'm investigating it, I will let know",
+          "correct": "...tomorrow because the client needs it on Friday. / I'm investigating it, and I will let you know",
+          "context": "because-clause left as a fragment; comma splice in role-play",
+          "date": "2026-11-19"
+        },
+        {
+          "incorrect": "Our web UI is cumbersome, that was demonstrated by feedback from users.",
+          "correct": "Users say our web UI is cumbersome because it takes too many clicks to finish a simple task.",
+          "context": "Use 'cumbersome' in a sentence",
+          "date": "2026-11-21"
+        },
+        {
+          "incorrect": "If you're busy, so we can postpone the meeting.",
+          "correct": "If you're busy, we can postpone the meeting.",
+          "context": "Fix fragment 'If you're busy.'",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "In my opinion, to ship the production-grade code. Engineers who use AI tools...",
+          "correct": "In my opinion, to ship production-grade code, engineers who use AI tools...",
+          "context": "Speaking Q2",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "The website was slow from last night, we'll upgrade... / After noticing the slowdown in the dashboard loading. We fixed it",
+          "correct": "Full stop between sentences; comma after an opening phrase",
+          "context": "Translation, Slack reply",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "also a fragment"
+    },
+    "phrase_misuse_find_attached": {
+      "category": "vocabulary",
+      "subcategory": "word_choice",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-11-27",
+      "last_occurred": "2026-11-27",
+      "next_review": "2026-11-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "Please find attached a new deadline",
+          "correct": "Could we move the deadline to next Monday?",
+          "context": "'Please find attached' is only for files attached to the email",
+          "date": "2026-11-15"
+        },
+        {
+          "incorrect": "Please find a new deadline for the project",
+          "correct": "The new deadline for the project is Friday, 5 December.",
+          "context": "Rewrite misuse of 'Please find attached'",
+          "date": "2026-11-27"
+        }
+      ],
+      "notes": "'Please find' alone means search for"
+    },
+    "double_determiner": {
+      "category": "grammar",
+      "subcategory": "articles",
+      "description": "",
+      "severity": "minor",
+      "frequency": 5,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 5,
+      "examples": [
+        {
+          "incorrect": "our Friday's meeting",
+          "correct": "our Friday meeting / Friday's meeting",
+          "context": "only one determiner before a noun",
+          "date": "2026-11-15"
+        },
+        {
+          "incorrect": "The Monday's meeting is cancelled",
+          "correct": "Our Monday meeting has been cancelled / Monday's meeting",
+          "context": "the + possessive 's cannot combine",
+          "date": "2026-11-16"
+        },
+        {
+          "incorrect": "the our payment system",
+          "correct": "our payment system",
+          "context": "Integration email",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "missed 'the my latest report'; changed correct 'The team's feedback' to 'Team's feedback'",
+          "correct": "my latest report / The team's feedback",
+          "context": "Error spotting",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "Please read the my latest report before our Friday meeting.",
+          "correct": "Please read my report before our Friday meeting.",
+          "context": "Error spotting",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": "Fixed 'our Friday's' but kept 'the my'; retype correct"
+    },
+    "inference_unknown_word_from_context": {
+      "category": "comprehension",
+      "subcategory": "inference",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-11-15",
+      "last_occurred": "2026-11-15",
+      "next_review": "2026-11-16",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "I think people agreed with this idea when it was first raise",
+          "correct": "They had doubts about the idea; Helen mentions it to show she understands and wants honest feedback",
+          "context": "Did not know 'sceptical' and guessed the opposite meaning; missed the clue 'so I would welcome your honest feedback'. Also skipped the 'why' half of the question.",
+          "date": "2026-11-15"
+        }
+      ],
+      "notes": ""
+    },
+    "incomplete_multi_part_answer": {
+      "category": "communication",
+      "subcategory": "task_completion",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 16,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 16,
+      "examples": [
+        {
+          "incorrect": "No answer to 'save time?' (Q1), 'concrete suggestion' (Q2), 'how would it change' (Q3); lost orders not addressed (role-play 3)",
+          "correct": "Answer every part; recover + compensate + close",
+          "context": "Speaking",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "Part B of review 14 and apology sentence of review 18 skipped; letters not listed in review 9",
+          "correct": "Answer every part of the task",
+          "context": "Multi-part questions",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "Q2: no example given",
+          "correct": "Reason + example + improvement",
+          "context": "Speaking Q2",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "Apology b skipped; 'carefully' missing; second gap of 16b missing; client question 3 not answered",
+          "correct": "Answer every part",
+          "context": "Reviews 3, 13, 16, 19",
+          "date": "2026-12-07"
+        },
+        {
+          "incorrect": "a F b F c T (no corrections)",
+          "correct": "a F (only euro payments) b F (the tests passed) c T",
+          "context": "Reading Q1 true/false",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "Added on request; Q2-Q6 all parts complete on first try"
+    },
+    "word_confusion_apart_a_part": {
+      "category": "vocabulary",
+      "subcategory": "word_choice",
+      "description": "",
+      "severity": "minor",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-11-16",
+      "last_occurred": "2026-11-16",
+      "next_review": "2026-11-17",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "Can we ship apart first?",
+          "correct": "Could we ship part of it first?",
+          "context": "apart = separated; a part = one piece",
+          "date": "2026-11-15"
+        },
+        {
+          "incorrect": "five minutes a part / apart of every release / apart of the dashboard",
+          "correct": "five minutes apart / a part of every release / a part of the dashboard",
+          "context": "all three reversed even after an explanation; cue is 'of' after 'a part'",
+          "date": "2026-11-16"
+        }
+      ],
+      "notes": ""
+    },
+    "subject_verb_agreement_plural": {
+      "category": "grammar",
+      "subcategory": "agreement",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 7,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 7,
+      "examples": [
+        {
+          "incorrect": "Our team promise that it will be fixed",
+          "correct": "Our team promises... / We'll have it fixed",
+          "context": "Client role-play",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "any update have to pass it",
+          "correct": "every update has to pass it",
+          "context": "Integration email",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "my team member ship things too fast",
+          "correct": "my teammates ship things too fast",
+          "context": "Speaking Q1",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "everyone think / my team need / tasks ... it's not important / After Lan send",
+          "correct": "everyone thinks / my team needs / they're not urgent / After Lan sends",
+          "context": "Speaking",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "My team estimates ... and hold",
+          "correct": "My team estimates ... and holds",
+          "context": "Routine translation",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "third-person -s and plural pronoun"
+    },
+    "few_vs_a_few": {
+      "category": "vocabulary",
+      "subcategory": "quantifiers",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-11-19",
+      "last_occurred": "2026-11-19",
+      "next_review": "2026-11-20",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "We can deliver few parts for your team first",
+          "correct": "We could deliver a few parts first",
+          "context": "a few = some (positive); few = almost none (negative)",
+          "date": "2026-11-16"
+        },
+        {
+          "incorrect": "We have few questions... / A few people came..., so the organiser cancelled it",
+          "correct": "We have a few questions... / Few people came..., so the organiser cancelled it",
+          "context": "both reversed; a few = some (positive), few = almost none (negative)",
+          "date": "2026-11-19"
+        }
+      ],
+      "notes": ""
+    },
+    "remember_to_do_vs_doing": {
+      "category": "grammar",
+      "subcategory": "gerund_vs_infinitive",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 3,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-11-20",
+      "last_occurred": "2026-11-20",
+      "next_review": "2026-11-21",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "examples": [
+        {
+          "incorrect": "Please remember sending the report before Friday",
+          "correct": "Please remember to send the report before Friday",
+          "context": "remember to do = future task; remember doing = memory of the past",
+          "date": "2026-11-16"
+        },
+        {
+          "incorrect": "remember looking (= locking) the office tonight / remember to send the report last week",
+          "correct": "remember to lock the office tonight / remember sending the report last week",
+          "context": "both reversed; to + verb = future task, -ing = past memory",
+          "date": "2026-11-19"
+        },
+        {
+          "incorrect": "Did you remember book the meeting room?",
+          "correct": "Did you remember to book the meeting room?",
+          "context": "logic right (future task) but 'to' dropped; 'remember agreeing' correct",
+          "date": "2026-11-20"
+        }
+      ],
+      "notes": ""
+    },
+    "duration_for_vs_in": {
+      "category": "grammar",
+      "subcategory": "prepositions_of_time",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-11-17",
+      "last_occurred": "2026-11-17",
+      "next_review": "2026-11-18",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Our payment service was down in 2 hours",
+          "correct": "Our payment service was down for two hours",
+          "context": "for = how long; in two hours = two hours from now",
+          "date": "2026-11-17"
+        }
+      ],
+      "notes": ""
+    },
+    "passive_overuse_intransitive": {
+      "category": "grammar",
+      "subcategory": "passive_voice",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 5,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 5,
+      "examples": [
+        {
+          "incorrect": "it was only happened",
+          "correct": "it only happened",
+          "context": "intransitive verbs (happen, occur) have no passive",
+          "date": "2026-11-18"
+        },
+        {
+          "incorrect": "the same problem was happened again / We was noticed this problem",
+          "correct": "the same problem happened again / We noticed this problem",
+          "context": "passive only when the subject receives the action and the verb takes an object; happen has no object, and 'we' did the noticing",
+          "date": "2026-11-19"
+        },
+        {
+          "incorrect": "If any incident is happened",
+          "correct": "If an incident happens",
+          "context": "happen has no passive; present simple after if for the future",
+          "date": "2026-11-20"
+        },
+        {
+          "incorrect": "missed 'The outage was happened at 3 a.m.'",
+          "correct": "The outage happened at 3 a.m.",
+          "context": "Error spotting",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "This production problem has been happened since 8 a.m.",
+          "correct": "This incident has been going on since 8 a.m.",
+          "context": "Final translation",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "correct in review 9, slipped in present perfect"
+    },
+    "hard_vs_hardly": {
+      "category": "vocabulary",
+      "subcategory": "word_choice",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-11-19",
+      "last_occurred": "2026-11-19",
+      "next_review": "2026-11-20",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "our customer support team worked hardly",
+          "correct": "worked hard",
+          "context": "hardly = almost not; hard is also an adverb",
+          "date": "2026-11-18"
+        },
+        {
+          "incorrect": "The team worked very hardly all weekend / I can hard hear you",
+          "correct": "The team worked very hard all weekend / I can hardly hear you",
+          "context": "pair reversed; hardly = almost not",
+          "date": "2026-11-19"
+        }
+      ],
+      "notes": "Fourth reversed pair in one day (few/a few, remember to/-ing, hard/hardly)."
+    },
+    "help_object_base_verb": {
+      "category": "grammar",
+      "subcategory": "verb_patterns",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 3,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-11-27",
+      "last_occurred": "2026-11-27",
+      "next_review": "2026-11-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "examples": [
+        {
+          "incorrect": "worked hardly to support the customers complete their order",
+          "correct": "worked hard to help customers complete their orders",
+          "context": "help + person + base verb; 'support' does not take this pattern",
+          "date": "2026-11-18"
+        },
+        {
+          "incorrect": "I can help you installing... / This tool helps the team works faster",
+          "correct": "I can help you set up... / This tool helps the team work faster",
+          "context": "help + person + base verb (no -ing, no -s)",
+          "date": "2026-11-20"
+        },
+        {
+          "incorrect": "to support the customers completing their orders",
+          "correct": "to help customers complete their orders",
+          "context": "Fix verb pattern",
+          "date": "2026-11-27"
+        }
+      ],
+      "notes": "Kept 'support'; needs help + person + base verb"
+    },
+    "preposition_at_the_same_time": {
+      "category": "grammar",
+      "subcategory": "prepositions_of_time",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-11-18",
+      "last_occurred": "2026-11-18",
+      "next_review": "2026-11-19",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "in the same time",
+          "correct": "at the same time",
+          "context": "fixed phrase",
+          "date": "2026-11-18"
+        }
+      ],
+      "notes": ""
+    },
+    "verb_missing_preposition_experiment_with": {
+      "category": "grammar",
+      "subcategory": "verb_complementation",
+      "description": "",
+      "severity": "minor",
+      "frequency": 5,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 5,
+      "examples": [
+        {
+          "incorrect": "The company will experiment remote working",
+          "correct": "The company will experiment with remote working",
+          "context": "experiment needs 'with' (mirror of the extra-preposition slip 'contact to')",
+          "date": "2026-11-19"
+        },
+        {
+          "incorrect": "I don't know",
+          "correct": "experiment with a four-day work week",
+          "context": "Add missing preposition",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "Our team is experimenting a new AI tool",
+          "correct": "Our team is experimenting with a new AI tool",
+          "context": "Translation",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "We're experimenting – a new deployment tool",
+          "correct": "We're experimenting with a new deployment tool",
+          "context": "Cloze: small words",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "Our team is going to experiment the new deployment strategies next sprint.",
+          "correct": "Our team is going to experiment with new deployment strategies next sprint.",
+          "context": "Error spotting",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": "4th time; changed the article instead of adding 'with'; retype correct"
+    },
+    "modal_base_form": {
+      "category": "grammar",
+      "subcategory": "modal_verbs",
+      "description": "",
+      "severity": "minor",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-11-27",
+      "last_occurred": "2026-11-27",
+      "next_review": "2026-11-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "I will sent it tomorrow",
+          "correct": "I will send it tomorrow",
+          "context": "base verb after will / can / should",
+          "date": "2026-11-19"
+        },
+        {
+          "incorrect": "the late meetings can't bored me",
+          "correct": "late meetings don't worry me",
+          "context": "Translate be used to sentence",
+          "date": "2026-11-27"
+        }
+      ],
+      "notes": "Also bore vs worry word choice"
+    },
+    "accident_vs_incident": {
+      "category": "vocabulary",
+      "subcategory": "word_choice",
+      "description": "",
+      "severity": "minor",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "the time in accident",
+          "correct": "the time lost because of the incident",
+          "context": "su co in software = incident / issue; accident = physical event",
+          "date": "2026-11-19"
+        },
+        {
+          "incorrect": "The accident happened at 3 a.m. / This production problem",
+          "correct": "The incident happened at 3 a.m. / This incident",
+          "context": "Error spotting + final translation",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "missed twice"
+    },
+    "time_prepositions_weekend_this_morning": {
+      "category": "grammar",
+      "subcategory": "prepositions_of_time",
+      "description": "",
+      "severity": "minor",
+      "frequency": 4,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-11-28",
+      "last_occurred": "2026-11-28",
+      "next_review": "2026-11-29",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 4,
+      "examples": [
+        {
+          "incorrect": "working in the weekend / in this morning",
+          "correct": "working at the weekend (on the weekend) / this morning",
+          "context": "at/on the weekend; no preposition before this/next/last + time",
+          "date": "2026-11-19"
+        },
+        {
+          "incorrect": "on next Monday / in this month",
+          "correct": "next Monday / this month",
+          "context": "no preposition before next/last/this + time word",
+          "date": "2026-11-20"
+        },
+        {
+          "incorrect": "I usually don't work in the weekend",
+          "correct": "I don't usually work at the weekend",
+          "context": "Fix time expressions",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "in the weekend / on mid-December",
+          "correct": "at the weekend / in mid-December",
+          "context": "Cloze and free writing",
+          "date": "2026-11-28"
+        }
+      ],
+      "notes": "Third time 'in the weekend'; this/next correctly without preposition"
+    },
+    "gerund_after_preposition_after": {
+      "category": "grammar",
+      "subcategory": "gerund_vs_infinitive",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 5,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 5,
+      "examples": [
+        {
+          "incorrect": "after noticed the bug",
+          "correct": "after noticing the bug / after we noticed the bug",
+          "context": "after/before/without + -ing, or a full clause with a subject",
+          "date": "2026-11-19"
+        },
+        {
+          "incorrect": "before deploy to production / After finish the deployment",
+          "correct": "before deploying to production / After finishing the deployment",
+          "context": "after/before + -ing; 'before merging' correct in the same session",
+          "date": "2026-11-20"
+        },
+        {
+          "incorrect": "before merge",
+          "correct": "before merging",
+          "context": "Review 13",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "before merge",
+          "correct": "before merging",
+          "context": "Code review translation",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "before deploy to production",
+          "correct": "before deploying to production",
+          "context": "Role-play",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "before + -ing"
+    },
+    "how_do_you_think_vietnamese_transfer": {
+      "category": "grammar",
+      "subcategory": "question_forms",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-11-28",
+      "last_occurred": "2026-11-28",
+      "next_review": "2026-11-29",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "How do you thing about pair programing?",
+          "correct": "What do you think about pair programming? / How about trying pair programming?",
+          "context": "ban nghi the nao = What do you think, not How do you think",
+          "date": "2026-11-20"
+        },
+        {
+          "incorrect": "How about pair coding?",
+          "correct": "What do you think about pair programming?",
+          "context": "Translate 'Anh nghĩ sao về việc lập trình theo cặp?'",
+          "date": "2026-11-28"
+        }
+      ],
+      "notes": "Used a suggestion form instead of asking for an opinion"
+    },
+    "apology_phrase_sorry_to_have_to": {
+      "category": "vocabulary",
+      "subcategory": "fixed_phrases",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-11-23",
+      "last_occurred": "2026-11-23",
+      "next_review": "2026-11-24",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "I apologize when have to notify that...",
+          "correct": "I'm very sorry to have to inform you that...",
+          "context": "fixed block I'm sorry to have to + verb; inform/notify need a person",
+          "date": "2026-11-20"
+        },
+        {
+          "incorrect": "I appologize to have to inform that the Thursday demo will be postponed.",
+          "correct": "I'm very sorry to have to let you know that the Thursday demo will be postponed.",
+          "context": "Formal bad-news email opening",
+          "date": "2026-11-23"
+        }
+      ],
+      "notes": "Mixed 'apologize' with 'sorry to have to'; 'inform that' without object"
+    },
+    "prevent_from_ing": {
+      "category": "grammar",
+      "subcategory": "verb_patterns",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-11-27",
+      "last_occurred": "2026-11-27",
+      "next_review": "2026-11-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "to prevent this happens in the future",
+          "correct": "to prevent this from happening again",
+          "context": "prevent + object + from + -ing",
+          "date": "2026-11-20"
+        },
+        {
+          "incorrect": "To prevent this happens again, we will add more automation tests.",
+          "correct": "To prevent this from happening again, we will add more automated tests.",
+          "context": "Translate prevention sentence",
+          "date": "2026-11-27"
+        }
+      ],
+      "notes": "Same error as Nov 17; automation vs automated"
+    },
+    "double_main_verb": {
+      "category": "grammar",
+      "subcategory": "sentence_structure",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 4,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 4,
+      "examples": [
+        {
+          "incorrect": "the login page was down this morning was caused by a configuration",
+          "correct": "the outage this morning was caused by a configuration error",
+          "context": "one main verb per subject",
+          "date": "2026-11-20"
+        },
+        {
+          "incorrect": "The login page was down this morning was caused by a configuration error / the issue was caused by the number of users are increasing",
+          "correct": "The login page outage this morning was caused by a configuration error / caused by a sharp increase in the number of users",
+          "context": "Combine sentences; client Slack reply",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "caused by the number of order increased suddenly / caused by the traffic increase sharply",
+          "correct": "caused by a sudden increase in the number of orders / caused by a sharp increase in traffic",
+          "context": "Combine sentences; translation",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "the issue that made brake the checkout page was caused by my deployment",
+          "correct": "I'm very sorry about the checkout issue. It was caused by our deployment.",
+          "context": "Apology b",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "also brake/break"
+    },
+    "uncountable_testing": {
+      "category": "grammar",
+      "subcategory": "countable_uncountable",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-11-20",
+      "last_occurred": "2026-11-20",
+      "next_review": "2026-11-21",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Our automation testings",
+          "correct": "Our automated tests",
+          "context": "testing is uncountable; tests is the countable noun",
+          "date": "2026-11-20"
+        }
+      ],
+      "notes": ""
+    },
+    "suggestion_how_about_ing": {
+      "category": "vocabulary",
+      "subcategory": "fixed_phrases",
+      "description": "",
+      "severity": "critical",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 3,
+      "last_seen": "2026-11-21",
+      "last_occurred": "2026-11-21",
+      "next_review": "2026-11-22",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Please let's seprate it into two shorter sessions?",
+          "correct": "How about splitting it into two shorter sessions?",
+          "context": "Vocab cloze: friendly suggestion",
+          "date": "2026-11-21"
+        }
+      ],
+      "notes": "Used 'Please let's' instead of How about + -ing; retype correct"
+    },
+    "synonym_avoidance_target_word": {
+      "category": "vocabulary",
+      "subcategory": "active_recall",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 3,
+      "mastery_level": 0,
+      "difficulty_score": 4,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "examples": [
+        {
+          "incorrect": "required",
+          "correct": "mandatory / compulsory",
+          "context": "Give two words for 'bắt buộc'",
+          "date": "2026-11-21"
+        },
+        {
+          "incorrect": "let you know (task asked for inform)",
+          "correct": "inform you",
+          "context": "Formal apology sentence",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "new / weekly instead of latest; blameless meeting",
+          "correct": "latest; blameless review",
+          "context": "Gap fill and translation",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "Redo with inform correct"
+    },
+    "let_object_base_verb": {
+      "category": "grammar",
+      "subcategory": "verb_patterns",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 7,
+      "last_seen": "2026-11-27",
+      "last_occurred": "2026-11-27",
+      "next_review": "2026-11-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "Let choose the time that works for you.",
+          "correct": "Feel free to choose a time that works for you.",
+          "context": "Translate: offer flexibility on meeting time",
+          "date": "2026-11-22"
+        },
+        {
+          "incorrect": "let ask your team to contact them",
+          "correct": "Could you ask your team to contact them",
+          "context": "Integration email to Sarah",
+          "date": "2026-11-27"
+        }
+      ],
+      "notes": "'let' used for a request; second time (Nov 22: Let choose)"
+    },
+    "adjective_preposition_sceptical_about": {
+      "category": "vocabulary",
+      "subcategory": "dependent_prepositions",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 3,
+      "mastery_level": 0,
+      "difficulty_score": 7,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "examples": [
+        {
+          "incorrect": "sceptical with",
+          "correct": "sceptical about",
+          "context": "Cloze: developers were sceptical about the new AI tool",
+          "date": "2026-11-22"
+        },
+        {
+          "incorrect": "The client was sceptical with new pricing.",
+          "correct": "The client was sceptical about the new pricing.",
+          "context": "Error spotting",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "Some clients are still sceptical with pricing model.",
+          "correct": "Some clients are still sceptical about the new pricing model.",
+          "context": "Error spotting",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": "Also removed 'the new'; retype correct"
+    },
+    "linking_word_so_vs_but": {
+      "category": "grammar",
+      "subcategory": "connectors",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 4,
+      "mastery_level": 0,
+      "difficulty_score": 5,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 4,
+      "examples": [
+        {
+          "incorrect": "we can't deliver the whole dashboard by the 26th, so we can deliver important charts first",
+          "correct": "..., but we can deliver the most important charts by then",
+          "context": "Client role-play",
+          "date": "2026-11-23"
+        },
+        {
+          "incorrect": "I'm afraid we can't deliver the whole dashboard by Friday, we can deliver the three most important charts first.",
+          "correct": "I'm afraid we can't deliver the whole dashboard by Friday, but we can deliver the three most important charts by then.",
+          "context": "Polite bad news with alternative",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "the login was down, so we are fixing it",
+          "correct": "the Google login is down, and we're working on a fix",
+          "context": "Slack request",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "the checkout was down for 47 minutes, so we estimated about 1200 orders were affected",
+          "correct": "the checkout was down for 47 minutes, and about 1,200 orders were affected",
+          "context": "Reading Q6 summary",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "so used for an added fact"
+    },
+    "time_expression_within_vs_ago": {
+      "category": "grammar",
+      "subcategory": "time_expressions",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 3,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "examples": [
+        {
+          "incorrect": "rolled back to previous version 20 minutes ago",
+          "correct": "rolled back within 20 minutes",
+          "context": "Translate 'trong vòng 20 phút'",
+          "date": "2026-11-23"
+        },
+        {
+          "incorrect": "in 20 minutes",
+          "correct": "within 20 minutes",
+          "context": "Incident report translation",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "We fixed it in 15 minutes",
+          "correct": "We fixed it within 15 minutes",
+          "context": "Slack reply",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "No 'ago' this time; 'in' is ambiguous"
+    },
+    "each_other_no_s": {
+      "category": "grammar",
+      "subcategory": "pronouns",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 7,
+      "last_seen": "2026-11-23",
+      "last_occurred": "2026-11-23",
+      "next_review": "2026-11-24",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "help each others",
+          "correct": "help each other",
+          "context": "Explain blameless review",
+          "date": "2026-11-23"
+        }
+      ],
+      "notes": ""
+    },
+    "be_used_to_vs_used_to": {
+      "category": "grammar",
+      "subcategory": "verb_patterns",
+      "description": "",
+      "severity": "critical",
+      "frequency": 4,
+      "mastery_level": 0,
+      "difficulty_score": 5,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 4,
+      "examples": [
+        {
+          "incorrect": "I used to working with tight deadline.",
+          "correct": "I'm used to working with tight deadlines.",
+          "context": "Say tight deadlines are normal for you",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "'m used to (verb missing) / used to (verb missing)",
+          "correct": "I'm used to dealing / I used to work",
+          "context": "Fill-in with verb in brackets",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "I ___ (work) → work",
+          "correct": "I used to work",
+          "context": "Cloze",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "used to / am used to (verb dropped)",
+          "correct": "used to work / am used to working",
+          "context": "Gap fill",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "forms correct, verb dropped 3rd time; retype correct"
+    },
+    "ask_tell_object_to_infinitive": {
+      "category": "grammar",
+      "subcategory": "verb_patterns",
+      "description": "",
+      "severity": "critical",
+      "frequency": 4,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 4,
+      "examples": [
+        {
+          "incorrect": "could you guide your client can login by google?",
+          "correct": "could you ask your users to log in with Google?",
+          "context": "Client role-play: login bug",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "could you ask the users login by username and password instead of?",
+          "correct": "could you ask your users to log in with their email and password instead?",
+          "context": "Slack request to client support lead",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "ask my teammates have to review / ask co-worker pair review the PR / ask my team deploy it",
+          "correct": "ask my teammates to review / ask a colleague to review the PR / ask my team to deploy it",
+          "context": "Speaking: hypothetical + client role-play",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "I want to everyone have more time",
+          "correct": "I want everyone to have more time",
+          "context": "Speaking Q3",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": "want + person + to; retype correct"
+    },
+    "verb_inform_needs_object": {
+      "category": "grammar",
+      "subcategory": "verb_complementation",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 7,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "I'm so sorry to have to inform that the new release will be delayed a week.",
+          "correct": "I'm very sorry to have to inform you that the new release will be delayed by a week.",
+          "context": "Formal bad-news email",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "I'm so sorry to have to inform that the client's Friday demo is cancelled.",
+          "correct": "I'm sorry to have to inform you that your Friday demo has been cancelled.",
+          "context": "Apology a",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "retype correct"
+    },
+    "noun_compound_order": {
+      "category": "grammar",
+      "subcategory": "word_order",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 7,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "Review code is mandatory before merge.",
+          "correct": "Code review is mandatory before merging.",
+          "context": "Translate with mandatory",
+          "date": "2026-11-27"
+        },
+        {
+          "incorrect": "Claude as agent coding",
+          "correct": "Claude as a coding agent",
+          "context": "Speaking Q1",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "Noun + noun order; before + -ing"
+    },
+    "sentence_missing_subject_verb": {
+      "category": "grammar",
+      "subcategory": "sentence_structure",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 6,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 6,
+      "examples": [
+        {
+          "incorrect": "once incident happening",
+          "correct": "when an incident happens",
+          "context": "Translate 'khi có sự cố'",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "We estimated having 200 orders were affected.",
+          "correct": "We estimate that about 200 orders were affected.",
+          "context": "Translation",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "If don't has AI they also can build this feature by their own. / After that, ask co-worker...",
+          "correct": "Even without AI, they should be able to build the feature on their own. / After that, I would ask a colleague...",
+          "context": "Speaking: opinion answers",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "everyone think can work more and more until can't / For the PDF button will take 1 day",
+          "correct": "everyone thinks they can take on more and more work until they can't / For the PDF button, it'll take about a day",
+          "context": "Speaking Q2 and role-play turn 2",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "Pros: two reviewers to make sure no human's mistake / So Engineer lead changes a bit in our workflow",
+          "correct": "Two reviewers reduce the risk of human error. / Our engineering lead is making a few changes to our workflow.",
+          "context": "Reading Q5-Q6",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "human error = fixed phrase"
+    },
+    "because_vs_because_of": {
+      "category": "grammar",
+      "subcategory": "linking_words",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 3,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "examples": [
+        {
+          "incorrect": "because the flash sale event",
+          "correct": "because of the flash sale",
+          "context": "Client Slack reply",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "delayed because – a security issue",
+          "correct": "delayed because of a security issue",
+          "context": "Cloze",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "because the wrong in estimating",
+          "correct": "because of poor estimates",
+          "context": "Speaking Q2",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": "Also adjective used as noun; 3/3 in controlled drill this morning; retype correct"
+    },
+    "since_vs_from_present_perfect": {
+      "category": "grammar",
+      "subcategory": "tenses",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 3,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "examples": [
+        {
+          "incorrect": "has been really slow from last night",
+          "correct": "has been slow since last night",
+          "context": "Client Slack reply",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "The API has been down at 9 a.m.",
+          "correct": "The API has been down since 9 a.m.",
+          "context": "Cloze",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "The website was slow from last night",
+          "correct": "The website has been slow since last night",
+          "context": "Translation",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "correct later in review 20"
+    },
+    "it_takes_time_to": {
+      "category": "grammar",
+      "subcategory": "sentence_structure",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 4,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 4,
+      "examples": [
+        {
+          "incorrect": "We will take 1 hour to upgrade server",
+          "correct": "It will take about an hour to upgrade the server",
+          "context": "Client Slack reply",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "So will take about two hours to restore the database",
+          "correct": "It will take about two hours to restore the database",
+          "context": "Cloze",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "For the PDF button will take 1 day for dev and 0,5 day for testing",
+          "correct": "For the PDF button, it'll take about a day to develop and half a day to test",
+          "context": "Role-play turn 2",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "we'll upgrade the server within 2 hours / It'll take about one hour to be fixed",
+          "correct": "It'll take about two hours to upgrade the server / It'll take about an hour to fix",
+          "context": "Translation",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "correct active form in first draft of review 20"
+    },
+    "make_up_for_missing_for": {
+      "category": "vocabulary",
+      "subcategory": "phrasal_verbs",
+      "description": "",
+      "severity": "critical",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 5,
+      "last_seen": "2026-11-28",
+      "last_occurred": "2026-11-28",
+      "next_review": "2026-11-29",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "We give you a 15% off for next invoice to make up the delay delivery.",
+          "correct": "To make up for the delay, we'll give you a 15% discount on your next invoice.",
+          "context": "Compensation sentence to client",
+          "date": "2026-11-28"
+        }
+      ],
+      "notes": "'for' dropped (Nov 19 also); also 'a 15% off', 'delay delivery'"
+    },
+    "instead_vs_instead_of": {
+      "category": "grammar",
+      "subcategory": "prepositions",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-11-28",
+      "last_occurred": "2026-11-28",
+      "next_review": "2026-11-29",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "...instead of?",
+          "correct": "...instead?",
+          "context": "Slack request",
+          "date": "2026-11-28"
+        }
+      ],
+      "notes": "instead of + noun; instead at sentence end"
+    },
+    "verb_do_test_transfer": {
+      "category": "vocabulary",
+      "subcategory": "word_choice",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 3,
+      "mastery_level": 0,
+      "difficulty_score": 7,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "examples": [
+        {
+          "incorrect": "we will do test for every update version",
+          "correct": "we will test every update",
+          "context": "Prevention sentence",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "From now, we'll test every update version by automated tests.",
+          "correct": "From now on, we'll test every update with automated tests.",
+          "context": "Translation",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "the latest update version / any update version",
+          "correct": "the latest update / any update",
+          "context": "Role-play",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "'update version' 4th and 5th time"
+    },
+    "adjective_ed_vs_ful": {
+      "category": "vocabulary",
+      "subcategory": "word_forms",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 7,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "now I'm not stressful anymore",
+          "correct": "I don't find it stressful anymore / I'm not stressed anymore",
+          "context": "be used to answer",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "The client seemed interesting in our proposal.",
+          "correct": "The client seemed interested in our proposal.",
+          "context": "Choose the word",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "stressful and tired correct"
+    },
+    "word_confusion_last_latest": {
+      "category": "vocabulary",
+      "subcategory": "word_confusion",
+      "description": "",
+      "severity": "minor",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 8,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "my last report",
+          "correct": "my latest report",
+          "context": "Retype",
+          "date": "2026-11-28"
+        },
+        {
+          "incorrect": "the new version / your weekly report",
+          "correct": "the latest version / your latest report",
+          "context": "Gap fill last vs latest",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "Avoided the target word; 'my last day' correct"
+    },
+    "adjective_used_as_noun": {
+      "category": "grammar",
+      "subcategory": "word_forms",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "The slow of system this morning",
+          "correct": "The system slowdown this morning",
+          "context": "Translation",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "Slowing down of the system",
+          "correct": "The system slowdown this morning",
+          "context": "Translation",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "retype correct"
+    },
+    "share_with_preposition": {
+      "category": "grammar",
+      "subcategory": "prepositions",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 7,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "I just shared a document to you",
+          "correct": "I've just shared a document with you",
+          "context": "Email to Sarah",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "I just shared to you in Slack",
+          "correct": "I've just shared the report with you on Slack",
+          "context": "Translation",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "object missing too; retype had 'I've just share'"
+    },
+    "need_to_infinitive": {
+      "category": "grammar",
+      "subcategory": "verb_patterns",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "need have fundamental about computer science",
+          "correct": "need to have strong fundamentals in computer science",
+          "context": "Speaking Q2",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "need + to; fundamentals in"
+    },
+    "adverb_position_before_object": {
+      "category": "grammar",
+      "subcategory": "word_order",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 3,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "examples": [
+        {
+          "incorrect": "review carefully code generated by AI",
+          "correct": "carefully review the code generated by AI",
+          "context": "Speaking Q3",
+          "date": "2026-12-02"
+        },
+        {
+          "incorrect": "We'll test carefully the latest update",
+          "correct": "We'll carefully test the latest update",
+          "context": "Translation",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "we'll review carefully the code generated by AI",
+          "correct": "we'll carefully review the code generated by AI",
+          "context": "Slack reply to client",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "correct with reminder in review 13, slipped in free writing"
+    },
+    "relative_clause_which": {
+      "category": "grammar",
+      "subcategory": "sentence_structure",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "...in the latest update version. That wasn't reviewed again by human.",
+          "correct": "...in our latest update, which wasn't properly reviewed by a human.",
+          "context": "Role-play",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "Join with ', which' instead of new sentence with 'That'"
+    },
+    "apology_sorry_to_hear_vs_sorry_about": {
+      "category": "vocabulary",
+      "subcategory": "functional_phrases",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 7,
+      "last_seen": "2026-12-02",
+      "last_occurred": "2026-12-02",
+      "next_review": "2026-12-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "I'm so sorry to hear that. (own team caused it)",
+          "correct": "I'm very sorry about this.",
+          "context": "Role-play opening",
+          "date": "2026-12-02"
+        }
+      ],
+      "notes": "sorry to hear = their bad luck; sorry about = own fault"
+    },
+    "free_adjective_not_verb": {
+      "category": "vocabulary",
+      "subcategory": "word_choice",
+      "description": "",
+      "severity": "critical",
+      "frequency": 2,
+      "mastery_level": 0,
+      "difficulty_score": 7,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "examples": [
+        {
+          "incorrect": "we will free next week",
+          "correct": "we'll give you next month free / we'll waive next month's fee",
+          "context": "Translation: client apology",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "and free extra fee for next month",
+          "correct": "and support will be free next month",
+          "context": "Client compensation",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "second time; retype correct"
+    },
+    "preposition_deploy_to": {
+      "category": "grammar",
+      "subcategory": "prepositions",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 5,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "deploying it into production",
+          "correct": "deploying it to production",
+          "context": "Translation",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": ""
+    },
+    "compound_adjective_number_hyphen": {
+      "category": "grammar",
+      "subcategory": "word_forms",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "We use 2 week-sprint",
+          "correct": "We work in two-week sprints",
+          "context": "Speaking Q1",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": "number + unit as adjective: hyphen, no -s"
+    },
+    "noun_form_beginning": {
+      "category": "vocabulary",
+      "subcategory": "word_forms",
+      "description": "",
+      "severity": "critical",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 5,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "At the begin of sprint",
+          "correct": "At the beginning of each sprint",
+          "context": "Speaking Q1",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": "verb used as noun; retype correct"
+    },
+    "present_simple_for_routine": {
+      "category": "grammar",
+      "subcategory": "tenses",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "At the beginning of sprint we will estimate",
+          "correct": "At the beginning of each sprint, we estimate",
+          "context": "Speaking Q1",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": "Vietnamese 'se' transfer for routines"
+    },
+    "because_so_double_conjunction": {
+      "category": "grammar",
+      "subcategory": "conjunctions",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "because we have a lot of big epic so I want... / Because the CEO wants the PDF button soon, so we'll move...",
+          "correct": "Use because OR so, not both",
+          "context": "Speaking Q3 and Slack message",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": "Vietnamese vi... nen... transfer; twice"
+    },
+    "plural_countable_noun_missing_s": {
+      "category": "grammar",
+      "subcategory": "plurals",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 3,
+      "mastery_level": 0,
+      "difficulty_score": 5,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "examples": [
+        {
+          "incorrect": "a lot of big epic / use story point",
+          "correct": "a lot of big epics / use story points",
+          "context": "Speaking Q2-Q3",
+          "date": "2026-12-03"
+        },
+        {
+          "incorrect": "big-epic / Your user don't",
+          "correct": "big epics / Your users don't",
+          "context": "Gap fill, Slack reply retype",
+          "date": "2026-12-07"
+        },
+        {
+          "incorrect": "two reviewer",
+          "correct": "two reviewers",
+          "context": "Reading Q5",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": ""
+    },
+    "apologise_verb_vs_sorry_adjective": {
+      "category": "grammar",
+      "subcategory": "word_forms",
+      "description": "",
+      "severity": "critical",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "I'm so apologise for the issue",
+          "correct": "I'm so sorry about the issue / I apologise for the issue",
+          "context": "Apology b",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "new; retype correct"
+    },
+    "discount_on_preposition": {
+      "category": "grammar",
+      "subcategory": "prepositions",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 5,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "discount for next invoice",
+          "correct": "a discount on your next invoice",
+          "context": "Client compensation",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "new"
+    },
+    "at_the_beginning_vs_in_the_end": {
+      "category": "grammar",
+      "subcategory": "prepositions",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "in the beginning of the sprint ... in the end",
+          "correct": "at the beginning of each sprint ... at the end",
+          "context": "Routine translation",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "new; in the end = finally"
+    },
+    "time_preposition_after_later": {
+      "category": "grammar",
+      "subcategory": "prepositions",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "On 8 minutes from 2:10 p.m. to 2:18 p.m. on-call engineer was alerted.",
+          "correct": "The on-call engineer was alerted 8 minutes after the deployment.",
+          "context": "Reading Q3",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "new"
+    },
+    "tense_consistency_past_narrative": {
+      "category": "grammar",
+      "subcategory": "tenses",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 5,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Because the tests only cover US dollar payments.",
+          "correct": "Because the tests only covered US dollar payments.",
+          "context": "Reading Q3",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "new"
+    },
+    "word_confusion_uncovered_huge": {
+      "category": "vocabulary",
+      "subcategory": "word_confusion",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "uncovered currencies / Huge orders were affected",
+          "correct": "untested currencies / A huge number of orders were affected",
+          "context": "Reading Q4",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "new"
+    },
+    "parallel_structure_lists": {
+      "category": "writing",
+      "subcategory": "cohesion",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 6,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "must be reviewed..., add test cases... and for large payment change will be released gradually, start from 5%",
+          "correct": "must be reviewed..., we'll add tests..., and large payment changes will be released gradually, starting with 5%",
+          "context": "Reading Q6 summary",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "new"
+    }
+  }
+}

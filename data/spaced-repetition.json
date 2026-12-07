@@ -1,0 +1,4018 @@
+{
+  "metadata": {
+    "algorithm": "SM-2",
+    "last_updated": "2026-12-07",
+    "total_items_tracked": 104,
+    "language": "English"
+  },
+  "daily_limits": {
+    "review_items_per_day": 20
+  },
+  "review_queue": {
+    "today": [
+      "vocab_postpone",
+      "missing_determiner_article",
+      "spelling_common_words",
+      "passive_past_participle_form",
+      "copula_be_omission",
+      "phrase_im_afraid"
+    ],
+    "tomorrow": [
+      "infinitive_after_verb_decide_promise",
+      "transitive_verb_extra_preposition",
+      "comma_splice_sentence_boundary",
+      "phrase_misuse_find_attached",
+      "double_determiner",
+      "phrase_provided_that",
+      "incomplete_multi_part_answer",
+      "phrase_sorry_to_have_to",
+      "passive_overuse_intransitive",
+      "verb_missing_preposition_experiment_with",
+      "accident_vs_incident",
+      "time_prepositions_weekend_this_morning",
+      "phrase_give_a_discount",
+      "apology_phrase_sorry_to_have_to",
+      "uncountable_testing",
+      "suggestion_how_about_ing",
+      "synonym_avoidance_target_word",
+      "let_object_base_verb",
+      "adjective_preposition_sceptical_about",
+      "each_other_no_s",
+      "verb_inform_needs_object",
+      "noun_compound_order",
+      "since_vs_from_present_perfect",
+      "it_takes_time_to",
+      "make_up_for_missing_for",
+      "word_confusion_last_latest",
+      "adjective_used_as_noun",
+      "share_with_preposition",
+      "adverb_position_before_object",
+      "apology_sorry_to_hear_vs_sorry_about",
+      "free_adjective_not_verb",
+      "preposition_deploy_to",
+      "compound_adjective_number_hyphen",
+      "noun_form_beginning",
+      "present_simple_for_routine",
+      "because_so_double_conjunction",
+      "plural_countable_noun_missing_s",
+      "apologise_verb_vs_sorry_adjective",
+      "discount_on_preposition",
+      "at_the_beginning_vs_in_the_end",
+      "vocab_mishandle",
+      "vocab_go_unnoticed",
+      "vocab_rule_out",
+      "vocab_human_error",
+      "time_preposition_after_later",
+      "tense_consistency_past_narrative",
+      "word_confusion_uncovered_huge",
+      "parallel_structure_lists"
+    ],
+    "this_week": [
+      "phrase_look_forward_to",
+      "gerund_after_preposition_to",
+      "word_choice_any_day",
+      "gerund_after_verb_suggest",
+      "phrase_satisfied_with",
+      "vocab_sceptical",
+      "vocab_compulsory",
+      "vocab_trial",
+      "phrase_draw_up_a_rota",
+      "phrase_make_up_for",
+      "inference_unknown_word_from_context",
+      "phrase_how_about_ing",
+      "phrase_as_planned",
+      "vocab_cumbersome",
+      "remember_to_do_vs_doing",
+      "vocab_reluctant",
+      "phrase_put_it_right",
+      "how_do_you_think_vietnamese_transfer",
+      "double_main_verb",
+      "linking_word_so_vs_but",
+      "time_expression_within_vs_ago",
+      "vocab_lukewarm",
+      "ask_tell_object_to_infinitive",
+      "sentence_missing_subject_verb",
+      "because_vs_because_of",
+      "instead_vs_instead_of",
+      "verb_do_test_transfer",
+      "adjective_ed_vs_ful",
+      "need_to_infinitive",
+      "relative_clause_which"
+    ],
+    "later": [
+      "phrase_be_used_to",
+      "word_confusion_apart_a_part",
+      "subject_verb_agreement_plural",
+      "few_vs_a_few",
+      "phrase_was_caused_by",
+      "duration_for_vs_in",
+      "vocab_overwhelmed",
+      "phrase_roll_back",
+      "phrase_blameless_review",
+      "phrase_cover_a_situation",
+      "hard_vs_hardly",
+      "help_object_base_verb",
+      "preposition_at_the_same_time",
+      "vocab_convoluted",
+      "vocab_mandatory",
+      "modal_base_form",
+      "gerund_after_preposition_after",
+      "phrase_prevent_from_ing",
+      "prevent_from_ing",
+      "be_used_to_vs_used_to"
+    ]
+  },
+  "items": {
+    "vocab_postpone": {
+      "id": "vocab_postpone",
+      "type": "vocabulary",
+      "content": "postpone",
+      "answer": "to delay until a later time (postpone a meeting)",
+      "category": "work_verbs",
+      "difficulty": "B1",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-07",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-22",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-11-14",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-15",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_look_forward_to": {
+      "id": "phrase_look_forward_to",
+      "type": "vocabulary",
+      "content": "look forward to + -ing",
+      "answer": "I look forward to hearing from you.",
+      "category": "work_email_phrases",
+      "difficulty": "B1",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-09",
+      "interval_days": 11,
+      "repetitions": 3,
+      "easiness_factor": 1.82,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-28",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-15",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-16",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_be_used_to": {
+      "id": "phrase_be_used_to",
+      "type": "vocabulary",
+      "content": "be used to + -ing",
+      "answer": "I'm used to working under tight deadlines.",
+      "category": "grammar_chunks",
+      "difficulty": "B1",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-17",
+      "interval_days": 10,
+      "repetitions": 3,
+      "easiness_factor": 1.5,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 3,
+      "mastery_level": 2,
+      "total_reviews": 7,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-15",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-16",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "gerund_after_preposition_to": {
+      "id": "gerund_after_preposition_to",
+      "type": "error_pattern",
+      "content": "I'm looking forward to hear your feedback / used to work",
+      "answer": "I'm looking forward to hearing your feedback / used to working",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-10",
+      "interval_days": 13,
+      "repetitions": 3,
+      "easiness_factor": 2.24,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-27",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-14",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-15",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-16",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "infinitive_after_verb_decide_promise": {
+      "id": "infinitive_after_verb_decide_promise",
+      "type": "error_pattern",
+      "content": "We decided hiring / He promised sending",
+      "answer": "We decided to hire / He promised to send",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-08",
+      "interval_days": 16,
+      "repetitions": 3,
+      "easiness_factor": 2.7,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-22",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-14",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-15",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "transitive_verb_extra_preposition": {
+      "id": "transitive_verb_extra_preposition",
+      "type": "error_pattern",
+      "content": "available for discusing about it / contact to me",
+      "answer": "available to discuss it / contact me",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-08",
+      "interval_days": 16,
+      "repetitions": 3,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-22",
+      "last_quality": 4,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-15",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-16",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "missing_determiner_article": {
+      "id": "missing_determiner_article",
+      "type": "error_pattern",
+      "content": "Please find attached report on last month's sales",
+      "answer": "Please find attached my report on last month's sales",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-07",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.56,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-22",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-14",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-15",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "spelling_common_words": {
+      "id": "spelling_common_words",
+      "type": "error_pattern",
+      "content": "quater / discusing / impove",
+      "answer": "quarter / discussing / improve",
+      "category": "spelling",
+      "difficulty": "",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-07",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-22",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-15",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-16",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "word_choice_any_day": {
+      "id": "word_choice_any_day",
+      "type": "error_pattern",
+      "content": "on the working day this week",
+      "answer": "on any day this week",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-09",
+      "interval_days": 17,
+      "repetitions": 3,
+      "easiness_factor": 2.56,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-22",
+      "last_quality": 3,
+      "mastery_level": 1,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-15",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-16",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "passive_past_participle_form": {
+      "id": "passive_past_participle_form",
+      "type": "error_pattern",
+      "content": "was postpone",
+      "answer": "was postponed",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-07",
+      "interval_days": 9,
+      "repetitions": 3,
+      "easiness_factor": 1.5,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-28",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 7,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-15",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-15",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-16",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-20",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "gerund_after_verb_suggest": {
+      "id": "gerund_after_verb_suggest",
+      "type": "error_pattern",
+      "content": "She suggested to move the meeting",
+      "answer": "She suggested moving the meeting",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-13",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.58,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-28",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-15",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-16",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "copula_be_omission": {
+      "id": "copula_be_omission",
+      "type": "error_pattern",
+      "content": "Let me know if you OK with it",
+      "answer": "Let me know if you're OK with it",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-14",
+      "due_date": "2026-12-07",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-22",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-15",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-16",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_satisfied_with": {
+      "id": "phrase_satisfied_with",
+      "type": "vocabulary",
+      "content": "be satisfied with + noun",
+      "answer": "The client is very satisfied with the result.",
+      "category": "work_adjective_collocations",
+      "difficulty": "B1",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-12",
+      "interval_days": 14,
+      "repetitions": 3,
+      "easiness_factor": 2.14,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-28",
+      "last_quality": 3,
+      "mastery_level": 1,
+      "total_reviews": 4,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "comma_splice_sentence_boundary": {
+      "id": "comma_splice_sentence_boundary",
+      "type": "error_pattern",
+      "content": "I contacted the client yesterday, everything is going well. / If you're swamped. We can postpone the meeting.",
+      "answer": "I contacted the client yesterday, and everything is going well. / If you're swamped, we can postpone the meeting.",
+      "category": "punctuation",
+      "difficulty": "",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.24,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_misuse_find_attached": {
+      "id": "phrase_misuse_find_attached",
+      "type": "error_pattern",
+      "content": "Please find attached a new deadline",
+      "answer": "Could we move the deadline to next Monday?",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.0,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "double_determiner": {
+      "id": "double_determiner",
+      "type": "error_pattern",
+      "content": "our Friday's meeting",
+      "answer": "our Friday meeting / Friday's meeting",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 1.74,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 7,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "vocab_sceptical": {
+      "id": "vocab_sceptical",
+      "type": "vocabulary",
+      "content": "sceptical",
+      "answer": "hoài nghi; having doubts (Some of you were sceptical when this idea was first raised.)",
+      "category": "work_opinions",
+      "difficulty": "B2",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-09",
+      "interval_days": 11,
+      "repetitions": 3,
+      "easiness_factor": 1.68,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-28",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 4,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "vocab_compulsory": {
+      "id": "vocab_compulsory",
+      "type": "vocabulary",
+      "content": "compulsory",
+      "answer": "bắt buộc; required (Starting earlier is not compulsory.)",
+      "category": "work_rules",
+      "difficulty": "B1",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-14",
+      "interval_days": 12,
+      "repetitions": 3,
+      "easiness_factor": 2.0,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 5,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_provided_that": {
+      "id": "phrase_provided_that",
+      "type": "vocabulary",
+      "content": "provided that",
+      "answer": "với điều kiện là; only if (You may leave at 1 p.m., provided that your tasks are complete.)",
+      "category": "linking_phrases",
+      "difficulty": "B2",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-08",
+      "interval_days": 11,
+      "repetitions": 3,
+      "easiness_factor": 1.92,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-27",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-20",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "vocab_trial": {
+      "id": "vocab_trial",
+      "type": "vocabulary",
+      "content": "a trial",
+      "answer": "đợt thử nghiệm; a test period (a three-month trial of flexible Fridays)",
+      "category": "work_nouns",
+      "difficulty": "B1",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-12",
+      "interval_days": 14,
+      "repetitions": 3,
+      "easiness_factor": 2.28,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-28",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_draw_up_a_rota": {
+      "id": "phrase_draw_up_a_rota",
+      "type": "vocabulary",
+      "content": "draw up a rota",
+      "answer": "lập lịch phân ca; prepare a schedule of who works when (Team leads will draw up a rota.)",
+      "category": "work_phrases",
+      "difficulty": "B2",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-13",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.38,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-28",
+      "last_quality": 4,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_make_up_for": {
+      "id": "phrase_make_up_for",
+      "type": "vocabulary",
+      "content": "make up for",
+      "answer": "bù lại; compensate for (To make up for the shorter day, we suggest starting earlier.)",
+      "category": "phrasal_verbs",
+      "difficulty": "B1",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-09",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 1.5,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 3,
+      "mastery_level": 1,
+      "total_reviews": 7,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-20",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "inference_unknown_word_from_context": {
+      "id": "inference_unknown_word_from_context",
+      "type": "error_pattern",
+      "content": "I think people agreed with this idea when it was first raise",
+      "answer": "They had doubts about the idea; Helen mentions it to show she understands and wants honest feedback",
+      "category": "comprehension",
+      "difficulty": "",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-12",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-27",
+      "last_quality": 4,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_im_afraid": {
+      "id": "phrase_im_afraid",
+      "type": "vocabulary",
+      "content": "I'm afraid + bad news",
+      "answer": "polite way to say no: I'm afraid shipping it early would put our schedule at risk.",
+      "category": "client_communication",
+      "difficulty": "B1",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-07",
+      "interval_days": 9,
+      "repetitions": 3,
+      "easiness_factor": 1.5,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-11-28",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-20",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_how_about_ing": {
+      "id": "phrase_how_about_ing",
+      "type": "vocabulary",
+      "content": "How about + -ing?",
+      "answer": "friendly suggestion: How about shipping part of it first?",
+      "category": "client_communication",
+      "difficulty": "B1",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-10",
+      "interval_days": 8,
+      "repetitions": 3,
+      "easiness_factor": 1.3,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 6,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-20",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_as_planned": {
+      "id": "phrase_as_planned",
+      "type": "vocabulary",
+      "content": "as planned",
+      "answer": "theo kế hoạch: We'll deliver the rest in mid-December, as planned.",
+      "category": "work_phrases",
+      "difficulty": "B1",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-12",
+      "interval_days": 10,
+      "repetitions": 3,
+      "easiness_factor": 1.68,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 0,
+          "score": 0
+        },
+        {
+          "date": "2026-11-22",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "incomplete_multi_part_answer": {
+      "id": "incomplete_multi_part_answer",
+      "type": "error_pattern",
+      "content": "We will deliver the rest of the dashboard on time - we planned before. Is it OK?",
+      "answer": "We could deliver the revenue chart and two others by the 26th, and the rest of the dashboard in mid-December, as planned. Would that work for you?",
+      "category": "communication",
+      "difficulty": "",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 1.3,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 8,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-20",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "word_confusion_apart_a_part": {
+      "id": "word_confusion_apart_a_part",
+      "type": "error_pattern",
+      "content": "Can we ship apart first?",
+      "answer": "Could we ship part of it first?",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-15",
+      "due_date": "2026-12-15",
+      "interval_days": 13,
+      "repetitions": 3,
+      "easiness_factor": 2.16,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 4,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-16",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-19",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "vocab_cumbersome": {
+      "id": "vocab_cumbersome",
+      "type": "vocabulary",
+      "content": "cumbersome",
+      "answer": "rườm rà, cồng kềnh; difficult or slow to use (The first version of the app was so cumbersome that most users gave up.)",
+      "category": "product_adjectives",
+      "difficulty": "B2",
+      "created_date": "2026-11-16",
+      "due_date": "2026-12-13",
+      "interval_days": 11,
+      "repetitions": 3,
+      "easiness_factor": 1.92,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "subject_verb_agreement_plural": {
+      "id": "subject_verb_agreement_plural",
+      "type": "error_pattern",
+      "content": "two serious bugs was found / Board of directors don't agree",
+      "answer": "two serious bugs were found / The board of directors is not satisfied",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-16",
+      "due_date": "2026-12-19",
+      "interval_days": 17,
+      "repetitions": 3,
+      "easiness_factor": 2.8,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "few_vs_a_few": {
+      "id": "few_vs_a_few",
+      "type": "error_pattern",
+      "content": "We can deliver few parts for your team first",
+      "answer": "We could deliver a few parts first",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-16",
+      "due_date": "2026-12-15",
+      "interval_days": 13,
+      "repetitions": 3,
+      "easiness_factor": 2.16,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 4,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-20",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "remember_to_do_vs_doing": {
+      "id": "remember_to_do_vs_doing",
+      "type": "error_pattern",
+      "content": "Please remember sending the report before Friday",
+      "answer": "Please remember to send the report before Friday",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-16",
+      "due_date": "2026-12-13",
+      "interval_days": 11,
+      "repetitions": 3,
+      "easiness_factor": 1.92,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-20",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_sorry_to_have_to": {
+      "id": "phrase_sorry_to_have_to",
+      "type": "vocabulary",
+      "content": "I'm sorry to have to + verb",
+      "answer": "formal apology before bad news: I'm very sorry to have to let you know about a critical issue.",
+      "category": "client_communication",
+      "difficulty": "B1",
+      "created_date": "2026-11-17",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 1.3,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 1,
+      "total_reviews": 6,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_was_caused_by": {
+      "id": "phrase_was_caused_by",
+      "type": "vocabulary",
+      "content": "be caused by",
+      "answer": "The problem was caused by a configuration error.",
+      "category": "incident_reporting",
+      "difficulty": "B1",
+      "created_date": "2026-11-17",
+      "due_date": "2027-01-07",
+      "interval_days": 36,
+      "repetitions": 4,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 4,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 4,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "duration_for_vs_in": {
+      "id": "duration_for_vs_in",
+      "type": "error_pattern",
+      "content": "Our payment service was down in 2 hours",
+      "answer": "Our payment service was down for two hours",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-17",
+      "due_date": "2026-12-19",
+      "interval_days": 17,
+      "repetitions": 3,
+      "easiness_factor": 2.8,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "vocab_reluctant": {
+      "id": "vocab_reluctant",
+      "type": "vocabulary",
+      "content": "reluctant (to)",
+      "answer": "miễn cưỡng; not willing (Some colleagues were reluctant to speak at first.)",
+      "category": "work_opinions",
+      "difficulty": "B2",
+      "created_date": "2026-11-18",
+      "due_date": "2026-12-13",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 1.76,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 5,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 0,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "vocab_overwhelmed": {
+      "id": "vocab_overwhelmed",
+      "type": "vocabulary",
+      "content": "overwhelmed",
+      "answer": "quá tải; having too much to deal with (The support team was overwhelmed with angry messages.)",
+      "category": "work_adjectives",
+      "difficulty": "B2",
+      "created_date": "2026-11-18",
+      "due_date": "2026-12-19",
+      "interval_days": 17,
+      "repetitions": 3,
+      "easiness_factor": 2.8,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_roll_back": {
+      "id": "phrase_roll_back",
+      "type": "vocabulary",
+      "content": "roll back",
+      "answer": "khôi phục về phiên bản trước (The update was rolled back.)",
+      "category": "tech_phrasal_verbs",
+      "difficulty": "B2",
+      "created_date": "2026-11-18",
+      "due_date": "2026-12-15",
+      "interval_days": 13,
+      "repetitions": 3,
+      "easiness_factor": 2.14,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 4,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_blameless_review": {
+      "id": "phrase_blameless_review",
+      "type": "vocabulary",
+      "content": "blameless review",
+      "answer": "buổi đánh giá không đổ lỗi; a review that asks what went wrong, not who is to blame",
+      "category": "work_processes",
+      "difficulty": "B2",
+      "created_date": "2026-11-18",
+      "due_date": "2026-12-17",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.22,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 3,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_put_it_right": {
+      "id": "phrase_put_it_right",
+      "type": "vocabulary",
+      "content": "put it right",
+      "answer": "sửa chữa, khắc phục (we tell them honestly and put it right)",
+      "category": "client_communication",
+      "difficulty": "B2",
+      "created_date": "2026-11-18",
+      "due_date": "2026-12-12",
+      "interval_days": 9,
+      "repetitions": 3,
+      "easiness_factor": 1.34,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 3,
+      "mastery_level": 1,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-21",
+          "quality": 0,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_cover_a_situation": {
+      "id": "phrase_cover_a_situation",
+      "type": "vocabulary",
+      "content": "cover (a situation / test case)",
+      "answer": "bao phủ, kiểm thử được (a situation our tests had never covered)",
+      "category": "tech_vocabulary",
+      "difficulty": "B2",
+      "created_date": "2026-11-18",
+      "due_date": "2026-12-18",
+      "interval_days": 16,
+      "repetitions": 3,
+      "easiness_factor": 2.7,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "passive_overuse_intransitive": {
+      "id": "passive_overuse_intransitive",
+      "type": "error_pattern",
+      "content": "it was only happened",
+      "answer": "it only happened",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-18",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 1.74,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 1,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "hard_vs_hardly": {
+      "id": "hard_vs_hardly",
+      "type": "error_pattern",
+      "content": "our customer support team worked hardly",
+      "answer": "worked hard",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-18",
+      "due_date": "2026-12-15",
+      "interval_days": 13,
+      "repetitions": 3,
+      "easiness_factor": 2.26,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-19",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-20",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-23",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "help_object_base_verb": {
+      "id": "help_object_base_verb",
+      "type": "error_pattern",
+      "content": "worked hardly to support the customers complete their order",
+      "answer": "worked hard to help customers complete their orders",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-18",
+      "due_date": "2026-12-17",
+      "interval_days": 10,
+      "repetitions": 3,
+      "easiness_factor": 1.62,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "preposition_at_the_same_time": {
+      "id": "preposition_at_the_same_time",
+      "type": "error_pattern",
+      "content": "in the same time",
+      "answer": "at the same time",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-18",
+      "due_date": "2026-12-18",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "vocab_convoluted": {
+      "id": "vocab_convoluted",
+      "type": "vocabulary",
+      "content": "convoluted",
+      "answer": "rắc rối, phức tạp; very complicated and hard to follow (The new process was so convoluted that even experienced staff needed ten minutes.)",
+      "category": "product_adjectives",
+      "difficulty": "C1",
+      "created_date": "2026-11-19",
+      "due_date": "2026-12-19",
+      "interval_days": 16,
+      "repetitions": 3,
+      "easiness_factor": 2.7,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-11-21",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "vocab_mandatory": {
+      "id": "vocab_mandatory",
+      "type": "vocabulary",
+      "content": "mandatory",
+      "answer": "bắt buộc; = compulsory, common in tech (mandatory code review)",
+      "category": "work_rules",
+      "difficulty": "B2",
+      "created_date": "2026-11-19",
+      "due_date": "2026-12-20",
+      "interval_days": 13,
+      "repetitions": 3,
+      "easiness_factor": 2.14,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-11-21",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "verb_missing_preposition_experiment_with": {
+      "id": "verb_missing_preposition_experiment_with",
+      "type": "error_pattern",
+      "content": "The company will experiment remote working",
+      "answer": "The company will experiment with remote working",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-19",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 1.3,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 5,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-27",
+          "quality": 0,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "modal_base_form": {
+      "id": "modal_base_form",
+      "type": "error_pattern",
+      "content": "I will sent it tomorrow",
+      "answer": "I will send it tomorrow",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-19",
+      "due_date": "2026-12-24",
+      "interval_days": 17,
+      "repetitions": 3,
+      "easiness_factor": 2.8,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-27",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "accident_vs_incident": {
+      "id": "accident_vs_incident",
+      "type": "error_pattern",
+      "content": "the time in accident",
+      "answer": "the time lost because of the incident",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-19",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.14,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 1,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-27",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "time_prepositions_weekend_this_morning": {
+      "id": "time_prepositions_weekend_this_morning",
+      "type": "error_pattern",
+      "content": "working in the weekend / in this morning",
+      "answer": "working at the weekend (on the weekend) / this morning",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-19",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.14,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-27",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "gerund_after_preposition_after": {
+      "id": "gerund_after_preposition_after",
+      "type": "error_pattern",
+      "content": "after noticed the bug",
+      "answer": "after noticing the bug / after we noticed the bug",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-19",
+      "due_date": "2026-12-20",
+      "interval_days": 13,
+      "repetitions": 3,
+      "easiness_factor": 2.14,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-20",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_prevent_from_ing": {
+      "id": "phrase_prevent_from_ing",
+      "type": "vocabulary",
+      "content": "prevent something from + -ing",
+      "answer": "ngăn điều gì xảy ra: To prevent this from happening again, I suggest testing every update first.",
+      "category": "incident_reporting",
+      "difficulty": "B1",
+      "created_date": "2026-11-20",
+      "due_date": "2026-12-21",
+      "interval_days": 14,
+      "repetitions": 3,
+      "easiness_factor": 2.18,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-27",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "phrase_give_a_discount": {
+      "id": "phrase_give_a_discount",
+      "type": "vocabulary",
+      "content": "give someone a 10% discount",
+      "answer": "giảm giá: To make up for the delay, we'll give you a 10% discount this month.",
+      "category": "client_communication",
+      "difficulty": "B1",
+      "created_date": "2026-11-20",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.14,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 3,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-11-27",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "how_do_you_think_vietnamese_transfer": {
+      "id": "how_do_you_think_vietnamese_transfer",
+      "type": "error_pattern",
+      "content": "How do you thing about pair programing?",
+      "answer": "What do you think about pair programming? / How about trying pair programming?",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-20",
+      "due_date": "2026-12-09",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.38,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "apology_phrase_sorry_to_have_to": {
+      "id": "apology_phrase_sorry_to_have_to",
+      "type": "error_pattern",
+      "content": "I apologize when have to notify that...",
+      "answer": "I'm very sorry to have to inform you that...",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-20",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.04,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 1,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-27",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "prevent_from_ing": {
+      "id": "prevent_from_ing",
+      "type": "error_pattern",
+      "content": "to prevent this happens in the future",
+      "answer": "to prevent this from happening again",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-20",
+      "due_date": "2026-12-21",
+      "interval_days": 14,
+      "repetitions": 3,
+      "easiness_factor": 2.18,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 2,
+      "total_reviews": 4,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-27",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-11-27",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "double_main_verb": {
+      "id": "double_main_verb",
+      "type": "error_pattern",
+      "content": "the login page was down this morning was caused by a configuration",
+      "answer": "the outage this morning was caused by a configuration error",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-20",
+      "due_date": "2026-12-09",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 1.64,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 4,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "uncountable_testing": {
+      "id": "uncountable_testing",
+      "type": "error_pattern",
+      "content": "Our automation testings",
+      "answer": "Our automated tests",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-20",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.7,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "suggestion_how_about_ing": {
+      "id": "suggestion_how_about_ing",
+      "type": "error_pattern",
+      "content": "Please let's seprate it into two shorter sessions?",
+      "answer": "How about splitting it into two shorter sessions?",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-21",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "synonym_avoidance_target_word": {
+      "id": "synonym_avoidance_target_word",
+      "type": "error_pattern",
+      "content": "required",
+      "answer": "mandatory / compulsory",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-21",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "let_object_base_verb": {
+      "id": "let_object_base_verb",
+      "type": "error_pattern",
+      "content": "Let choose the time that works for you.",
+      "answer": "Feel free to choose a time that works for you.",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-22",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "adjective_preposition_sceptical_about": {
+      "id": "adjective_preposition_sceptical_about",
+      "type": "error_pattern",
+      "content": "sceptical with",
+      "answer": "sceptical about",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-22",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 1.3,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 4,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "linking_word_so_vs_but": {
+      "id": "linking_word_so_vs_but",
+      "type": "error_pattern",
+      "content": "we can't deliver the whole dashboard by the 26th, so we can deliver important charts first",
+      "answer": "..., but we can deliver the most important charts by then",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-23",
+      "due_date": "2026-12-09",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.38,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "time_expression_within_vs_ago": {
+      "id": "time_expression_within_vs_ago",
+      "type": "error_pattern",
+      "content": "rolled back to previous version 20 minutes ago",
+      "answer": "rolled back within 20 minutes",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-23",
+      "due_date": "2026-12-09",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.28,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "each_other_no_s": {
+      "id": "each_other_no_s",
+      "type": "error_pattern",
+      "content": "help each others",
+      "answer": "help each other",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-23",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "vocab_lukewarm": {
+      "id": "vocab_lukewarm",
+      "type": "vocabulary",
+      "content": "lukewarm",
+      "answer": "hờ hững, không mấy hào hứng; not very enthusiastic (The client's feedback was lukewarm.)",
+      "category": "vocabulary",
+      "difficulty": "medium",
+      "created_date": "2026-11-27",
+      "due_date": "2026-12-13",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 1.7,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 4,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 0,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "be_used_to_vs_used_to": {
+      "id": "be_used_to_vs_used_to",
+      "type": "error_pattern",
+      "content": "I used to working with tight deadline.",
+      "answer": "I'm used to working with tight deadlines.",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-27",
+      "due_date": "2026-12-21",
+      "interval_days": 14,
+      "repetitions": 3,
+      "easiness_factor": 2.08,
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-27",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "ask_tell_object_to_infinitive": {
+      "id": "ask_tell_object_to_infinitive",
+      "type": "error_pattern",
+      "content": "could you guide your client can login by google?",
+      "answer": "could you ask your users to log in with Google?",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-27",
+      "due_date": "2026-12-13",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.06,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 6,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-27",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-11-28",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "verb_inform_needs_object": {
+      "id": "verb_inform_needs_object",
+      "type": "error_pattern",
+      "content": "I'm so sorry to have to inform that the new release will be delayed a week.",
+      "answer": "I'm very sorry to have to inform you that the new release will be delayed by a week.",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-27",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "noun_compound_order": {
+      "id": "noun_compound_order",
+      "type": "error_pattern",
+      "content": "Review code is mandatory before merge.",
+      "answer": "Code review is mandatory before merging.",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-27",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "sentence_missing_subject_verb": {
+      "id": "sentence_missing_subject_verb",
+      "type": "error_pattern",
+      "content": "So estimating about 100 customers from your company were affected, we collected order detail from them.",
+      "answer": "We estimate that about 100 customers from your company were affected, and we have collected their order details.",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-27",
+      "due_date": "2026-12-13",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.18,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 4,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-11-28",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "because_vs_because_of": {
+      "id": "because_vs_because_of",
+      "type": "error_pattern",
+      "content": "because the flash sale event",
+      "answer": "because of the flash sale",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-28",
+      "due_date": "2026-12-09",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-02",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "since_vs_from_present_perfect": {
+      "id": "since_vs_from_present_perfect",
+      "type": "error_pattern",
+      "content": "has been really slow from last night",
+      "answer": "has been slow since last night",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-28",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 1.74,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-02",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "it_takes_time_to": {
+      "id": "it_takes_time_to",
+      "type": "error_pattern",
+      "content": "We will take 1 hour to upgrade server",
+      "answer": "It will take about an hour to upgrade the server",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-28",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 1.96,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-02",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "make_up_for_missing_for": {
+      "id": "make_up_for_missing_for",
+      "type": "error_pattern",
+      "content": "We give you a 15% off for next invoice to make up the delay delivery.",
+      "answer": "To make up for the delay, we'll give you a 15% discount on your next invoice.",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-28",
+      "due_date": "2026-12-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-02",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-02",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "instead_vs_instead_of": {
+      "id": "instead_vs_instead_of",
+      "type": "error_pattern",
+      "content": "...instead of?",
+      "answer": "...instead?",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-11-28",
+      "due_date": "2026-12-09",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.7,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-02",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "verb_do_test_transfer": {
+      "id": "verb_do_test_transfer",
+      "type": "error_pattern",
+      "content": "we will do test for every update version",
+      "answer": "we will test every update",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-28",
+      "due_date": "2026-12-09",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.22,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-02",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "adjective_ed_vs_ful": {
+      "id": "adjective_ed_vs_ful",
+      "type": "error_pattern",
+      "content": "now I'm not stressful anymore",
+      "answer": "I don't find it stressful anymore / I'm not stressed anymore",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-28",
+      "due_date": "2026-12-09",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-02",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "word_confusion_last_latest": {
+      "id": "word_confusion_last_latest",
+      "type": "error_pattern",
+      "content": "my last report",
+      "answer": "my latest report",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-11-28",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 1.96,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 3,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-02",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-03",
+          "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "adjective_used_as_noun": {
+      "id": "adjective_used_as_noun",
+      "type": "error_pattern",
+      "content": "The slow of system this morning",
+      "answer": "The system slowdown this morning",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-02",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.18,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "share_with_preposition": {
+      "id": "share_with_preposition",
+      "type": "error_pattern",
+      "content": "I just shared a document to you",
+      "answer": "I've just shared a document with you",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-02",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.28,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "need_to_infinitive": {
+      "id": "need_to_infinitive",
+      "type": "error_pattern",
+      "content": "need have fundamental about computer science",
+      "answer": "need to have strong fundamentals in computer science",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-02",
+      "due_date": "2026-12-13",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.7,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "adverb_position_before_object": {
+      "id": "adverb_position_before_object",
+      "type": "error_pattern",
+      "content": "review carefully code generated by AI",
+      "answer": "carefully review the code generated by AI",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-02",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.04,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "relative_clause_which": {
+      "id": "relative_clause_which",
+      "type": "error_pattern",
+      "content": "...in the latest update version. That wasn't reviewed again by human.",
+      "answer": "...in our latest update, which wasn't properly reviewed by a human.",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-02",
+      "due_date": "2026-12-13",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.22,
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "apology_sorry_to_hear_vs_sorry_about": {
+      "id": "apology_sorry_to_hear_vs_sorry_about",
+      "type": "error_pattern",
+      "content": "I'm so sorry to hear that. (own team caused it)",
+      "answer": "I'm very sorry about this.",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-12-02",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 1.64,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 3,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 2,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "free_adjective_not_verb": {
+      "id": "free_adjective_not_verb",
+      "type": "error_pattern",
+      "content": "we will free next week",
+      "answer": "we'll give you next month free / we'll waive next month's fee",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.18,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "preposition_deploy_to": {
+      "id": "preposition_deploy_to",
+      "type": "error_pattern",
+      "content": "deploying it into production",
+      "answer": "deploying it to production",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "compound_adjective_number_hyphen": {
+      "id": "compound_adjective_number_hyphen",
+      "type": "error_pattern",
+      "content": "We use 2 week-sprint",
+      "answer": "We work in two-week sprints",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "noun_form_beginning": {
+      "id": "noun_form_beginning",
+      "type": "error_pattern",
+      "content": "At the begin of sprint",
+      "answer": "At the beginning of each sprint",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-07",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "present_simple_for_routine": {
+      "id": "present_simple_for_routine",
+      "type": "error_pattern",
+      "content": "At the beginning of sprint we will estimate",
+      "answer": "At the beginning of each sprint, we estimate",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-07",
+          "quality": 3,
+          "score": 0
+        }
+      ]
+    },
+    "because_so_double_conjunction": {
+      "id": "because_so_double_conjunction",
+      "type": "error_pattern",
+      "content": "because we have a lot of big epic so I want... / Because the CEO wants the PDF button soon, so we'll move...",
+      "answer": "Use because OR so, not both",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-07",
+          "quality": 4,
+          "score": 0
+        }
+      ]
+    },
+    "plural_countable_noun_missing_s": {
+      "id": "plural_countable_noun_missing_s",
+      "type": "error_pattern",
+      "content": "a lot of big epic / use story point",
+      "answer": "a lot of big epics / use story points",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.18,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-07",
+          "quality": 2,
+          "score": 0
+        }
+      ]
+    },
+    "apologise_verb_vs_sorry_adjective": {
+      "id": "apologise_verb_vs_sorry_adjective",
+      "type": "error_pattern",
+      "content": "I'm so apologise for the issue",
+      "answer": "I'm so sorry about the issue / I apologise for the issue",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "discount_on_preposition": {
+      "id": "discount_on_preposition",
+      "type": "error_pattern",
+      "content": "discount for next invoice",
+      "answer": "a discount on your next invoice",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "at_the_beginning_vs_in_the_end": {
+      "id": "at_the_beginning_vs_in_the_end",
+      "type": "error_pattern",
+      "content": "in the beginning of the sprint ... in the end",
+      "answer": "at the beginning of each sprint ... at the end",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "vocab_mishandle": {
+      "id": "vocab_mishandle",
+      "type": "vocabulary",
+      "content": "mishandle",
+      "answer": "xử lý sai: The change mishandled currency conversion.",
+      "category": "tech_incidents",
+      "difficulty": "B2",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "vocab_go_unnoticed": {
+      "id": "vocab_go_unnoticed",
+      "type": "vocabulary",
+      "content": "go unnoticed",
+      "answer": "không bị phát hiện: The bug went unnoticed until real traffic hit the service.",
+      "category": "tech_incidents",
+      "difficulty": "B2",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "vocab_rule_out": {
+      "id": "vocab_rule_out",
+      "type": "vocabulary",
+      "content": "rule out",
+      "answer": "loại trừ (khả năng): After ruling out a database issue, she found the faulty change.",
+      "category": "tech_incidents",
+      "difficulty": "B2",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "vocab_human_error": {
+      "id": "vocab_human_error",
+      "type": "vocabulary",
+      "content": "human error",
+      "answer": "lỗi do con người: Two reviewers reduce the risk of human error.",
+      "category": "tech_incidents",
+      "difficulty": "B2",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "time_preposition_after_later": {
+      "id": "time_preposition_after_later",
+      "type": "error_pattern",
+      "content": "On 8 minutes from 2:10 p.m. to 2:18 p.m. on-call engineer was alerted.",
+      "answer": "The on-call engineer was alerted 8 minutes after the deployment.",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "tense_consistency_past_narrative": {
+      "id": "tense_consistency_past_narrative",
+      "type": "error_pattern",
+      "content": "Because the tests only cover US dollar payments.",
+      "answer": "Because the tests only covered US dollar payments.",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "word_confusion_uncovered_huge": {
+      "id": "word_confusion_uncovered_huge",
+      "type": "error_pattern",
+      "content": "uncovered currencies / Huge orders were affected",
+      "answer": "untested currencies / A huge number of orders were affected",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "parallel_structure_lists": {
+      "id": "parallel_structure_lists",
+      "type": "error_pattern",
+      "content": "must be reviewed..., add test cases... and for large payment change will be released gradually, start from 5%",
+      "answer": "must be reviewed..., we'll add tests..., and large payment changes will be released gradually, starting with 5%",
+      "category": "writing",
+      "difficulty": "",
+      "created_date": "2026-12-07",
+      "due_date": "2026-12-08",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-07",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    }
+  },
+  "algorithm_notes": {
+    "SM-2": "Spaced repetition algorithm - intervals increase based on performance",
+    "quality_scale": "0=incorrect, 1=barely, 2=struggle, 3=correct_with_effort, 4=easy, 5=perfect",
+    "easiness_formula": "EF' = EF + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02))"
+  }
+}

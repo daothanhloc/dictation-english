@@ -1,0 +1,95 @@
+{
+  "learner": {
+    "name": "Loc Dao",
+    "native_language": "Vietnamese",
+    "other_languages": [],
+    "target_language": "English",
+    "current_level": "B1",
+    "target_level": "C1",
+    "daily_goal_minutes": 15,
+    "learning_style": "balanced",
+    "motivation": "work",
+    "timeline": "3 months (requested); realistic estimate ~67 months at 15 min/day"
+  },
+  "profile_created": "2026-11-14",
+  "last_updated": "2026-12-07",
+  "current_streak_days": 1,
+  "total_sessions": 26,
+  "total_study_minutes": 575,
+  "skills": {
+    "writing": {
+      "current_level": 1,
+      "confidence": 57,
+      "last_practiced": "2026-12-07",
+      "total_practice_time": 116
+    },
+    "speaking": {
+      "current_level": 1,
+      "confidence": 51,
+      "last_practiced": "2026-12-03",
+      "total_practice_time": 67
+    },
+    "vocabulary": {
+      "current_level": 1,
+      "confidence": 77,
+      "last_practiced": "2026-12-07",
+      "total_practice_time": 161
+    },
+    "reading": {
+      "current_level": 1,
+      "confidence": 85,
+      "last_practiced": "2026-12-07",
+      "total_practice_time": 55
+    },
+    "listening": {
+      "current_level": 0,
+      "confidence": 0,
+      "last_practiced": null,
+      "total_practice_time": 0
+    },
+    "grammar": {
+      "current_level": 1,
+      "confidence": 57,
+      "last_practiced": "2026-12-07",
+      "total_practice_time": 176
+    }
+  },
+  "focus_areas": [],
+  "achievements": [
+    {
+      "id": "profile_created",
+      "name": "Getting Started",
+      "earned_date": "2026-11-14",
+      "description": "Created your learning profile"
+    },
+    {
+      "id": "session_session-001_0_completed_first_fluent_learn",
+      "name": "Completed first /fluent-learn session",
+      "earned_date": "2026-11-14",
+      "description": "Completed first /fluent-learn session"
+    },
+    {
+      "id": "session_session-004_0_completed_first_reading_sessio",
+      "name": "Completed first reading session",
+      "earned_date": "2026-11-15",
+      "description": "Completed first reading session"
+    },
+    {
+      "id": "session_session-005_0_completed_first_speaking_sessi",
+      "name": "Completed first speaking session",
+      "earned_date": "2026-11-15",
+      "description": "Completed first speaking session"
+    }
+  ],
+  "preferences": {
+    "difficulty_preference": "adaptive",
+    "exercise_types_preferred": [
+      "conversation",
+      "writing",
+      "quick_drills"
+    ],
+    "feedback_style": "immediate_with_explanation",
+    "gamification_enabled": true,
+    "use_emojis": true
+  }
+}

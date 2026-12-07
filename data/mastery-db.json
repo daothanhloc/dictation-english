@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "last_updated": "2026-12-07",
+    "language": "English"
+  },
+  "skills": {
+    "writing": {
+      "mastery_level": 2,
+      "confidence_score": 0.574,
+      "total_practice_time": 116,
+      "last_practiced": "2026-12-07",
+      "practice_count": 44,
+      "avg_accuracy": 0.574
+    },
+    "speaking": {
+      "mastery_level": 3,
+      "confidence_score": 0.639,
+      "total_practice_time": 67,
+      "last_practiced": "2026-12-03",
+      "practice_count": 21,
+      "avg_accuracy": 0.639
+    },
+    "vocabulary": {
+      "mastery_level": 3,
+      "confidence_score": 0.77,
+      "total_practice_time": 161,
+      "last_practiced": "2026-12-07",
+      "practice_count": 113,
+      "avg_accuracy": 0.77
+    },
+    "reading": {
+      "mastery_level": 3,
+      "confidence_score": 0.933,
+      "total_practice_time": 55,
+      "last_practiced": "2026-12-07",
+      "practice_count": 19,
+      "avg_accuracy": 0.933
+    },
+    "listening": {
+      "mastery_level": 0,
+      "confidence_score": 0.0,
+      "total_practice_time": 0,
+      "last_practiced": null
+    },
+    "grammar": {
+      "mastery_level": 3,
+      "confidence_score": 0.7,
+      "total_practice_time": 176,
+      "last_practiced": "2026-12-07",
+      "practice_count": 107,
+      "avg_accuracy": 0.7
+    }
+  },
+  "patterns": {},
+  "mastery_scale": {
+    "0": "Not started",
+    "1": "Just started (⭐☆☆☆☆)",
+    "2": "Learning (⭐⭐☆☆☆)",
+    "3": "Good understanding (⭐⭐⭐☆☆)",
+    "4": "Strong skill (⭐⭐⭐⭐☆)",
+    "5": "Mastered! (⭐⭐⭐⭐⭐)"
+  }
+}

@@ -1,0 +1,38 @@
+# Personal learning data is committed (private repo) so progress syncs across machines.
+/data/*.json.backup-*
+/data/.backups/
+
+# Personal writing/practice files
+myfile.txt
+
+# Backup files created by hooks
+.backups/
+
+# Keep directory structure but ignore contents
+!/data/.gitkeep
+!/results/.gitkeep
+
+# System files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp files
+.tmp/
+temp/
+*.json.tmp
+

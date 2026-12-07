@@ -1,0 +1,1090 @@
+{
+  "metadata": {
+    "language": "English",
+    "learner_name": "Loc Dao",
+    "total_sessions": 26
+  },
+  "sessions": [
+    {
+      "session_id": "session-001",
+      "date": "2026-11-14",
+      "duration_minutes": 15,
+      "skills_practiced": [
+        "vocabulary",
+        "writing",
+        "grammar"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 8,
+      "accuracy": 0.75,
+      "score_breakdown": {
+        "vocabulary": 1.0,
+        "writing": 0.667,
+        "grammar": 0.75
+      },
+      "topics_covered": [
+        "work_vocabulary",
+        "email_writing",
+        "to_preposition_vs_infinitive",
+        "transitive_verbs"
+      ],
+      "breakthroughs": [
+        "Went from 0/4 to 8/8 on preposition-to vs infinitive-to after learning the noun test",
+        "Correctly used 'look forward to hearing' and 'available to discuss it' in a free email"
+      ],
+      "focus_next_session": [
+        "Articles/determiners (a/the/my) in work emails",
+        "Review to + -ing vs to + base verb",
+        "Write email in own words (not copied from model)"
+      ],
+      "notes": "First session. Asked for grammar rule explanation mid-session; responded well to rule + noun test. Over-corrected 'contact me' to 'contact to me'. Reused model sentences in final email.",
+      "achievements_earned": [],
+      "streak_day": 0
+    },
+    {
+      "session_id": "session-002",
+      "date": "2026-11-14",
+      "duration_minutes": 10,
+      "skills_practiced": [
+        "vocabulary",
+        "grammar",
+        "writing"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 5,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "vocabulary": 1.0,
+        "grammar": 1.0,
+        "writing": 0.5
+      },
+      "topics_covered": [
+        "articles_determiners",
+        "countable_uncountable",
+        "gerund_vs_infinitive",
+        "email_rescheduling"
+      ],
+      "breakthroughs": [
+        "4/4 on articles drill and 9/10 on article paragraph rewrite (missing_determiner_article from session 1)",
+        "Correct to + -ing and to + base on 4 of 5 new verbs (contribute to, afford, accustomed to, want)",
+        "Used 'Please find attached an updated agenda' with correct article in own email"
+      ],
+      "focus_next_session": [
+        "Verbs followed by -ing (suggest, recommend, avoid, enjoy)",
+        "Linking verb 'be' before adjectives (you're OK)",
+        "Complete every part of a writing task (propose the new time) and add a sign-off"
+      ],
+      "notes": "Second session same day. Strong on articles. Missed 'suggest + -ing', omitted 'be' before OK, and email left out the requested new meeting time. Own-words email was short (3 sentences).",
+      "achievements_earned": [],
+      "streak_day": 0
+    },
+    {
+      "session_id": "session-003",
+      "date": "2026-11-15",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary",
+        "grammar",
+        "writing"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 6,
+      "accuracy": 0.833,
+      "score_breakdown": {
+        "vocabulary": 1.0,
+        "grammar": 0.75,
+        "writing": 1.0
+      },
+      "topics_covered": [
+        "gerund_vs_infinitive",
+        "transitive_verbs",
+        "linking_verb_be",
+        "be_used_to",
+        "email_deadline_extension"
+      ],
+      "breakthroughs": [
+        "4/4 on suggest/recommend/avoid + -ing vs agree + to (missed 'suggest' in session 2)",
+        "No extra prepositions: contact me, mentioned the budget, discuss it, in drills and in own email",
+        "Email covered every task point and had a closing line and sign-off (missing in session 2)",
+        "No spelling mistakes all session"
+      ],
+      "focus_next_session": [
+        "look forward to / be used to + -ing when mixed with to + base verb",
+        "'used to do' vs 'be used to doing'",
+        "Joining sentences: comma splices, because/and/so",
+        "Polite requests for proposing changes (Could we...?, Would it be possible to...?)"
+      ],
+      "notes": "Third session. Verb-pattern drills strong in isolation (10/10) but preposition-to slipped under interference (Ex3) and in translation from Vietnamese (Ex5: 'I used to tight deadline'). Translation exercises expose transfer errors well. Email complete and longer than session 2, but has comma splices and misused 'Please find attached'. Dropped plural -s on 'deadlines' twice.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-004",
+      "date": "2026-11-15",
+      "duration_minutes": 15,
+      "skills_practiced": [
+        "reading"
+      ],
+      "command_used": "/fluent-reading",
+      "exercises_completed": 5,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "reading": 0.8
+      },
+      "topics_covered": [
+        "reading_company_email",
+        "flexible_working",
+        "vocabulary_in_context",
+        "inference"
+      ],
+      "breakthroughs": [
+        "First reading session: 4/5 on a 240-word B1 company email",
+        "Main idea, details, vocabulary in context and true/false all correct, including conditional 'if' statements"
+      ],
+      "focus_next_session": [
+        "Inference: guess unknown words from clues after them (so, but, although)",
+        "Answer every part of a two-part question",
+        "Passive -ed endings (was raised, was postponed, is satisfied)"
+      ],
+      "notes": "First reading session, reached through /fluent-learn option 4. Literal comprehension is strong at B1. Inference failed on an unknown word ('sceptical' read as 'agreed'). Passive participle dropped for the third time, even when copying from the text. Saved 6 words from the text.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-005",
+      "date": "2026-11-15",
+      "duration_minutes": 15,
+      "skills_practiced": [
+        "speaking"
+      ],
+      "command_used": "/fluent-speaking",
+      "exercises_completed": 6,
+      "accuracy": 0.833,
+      "score_breakdown": {
+        "speaking": 0.833
+      },
+      "topics_covered": [
+        "job_description",
+        "opinions_ai_and_work",
+        "future_skills",
+        "role_play_client_deadline"
+      ],
+      "breakthroughs": [
+        "First speaking session: all six answers understandable, average 7.5/10",
+        "Proposed a partial delivery to the client as a question (Can we...?) instead of 'We need to...'",
+        "Correct -ing after prepositions and 'enjoy' in spontaneous speech (focused on writing, enjoy coding, shipping it earlier)"
+      ],
+      "focus_next_session": [
+        "Role-play: answer every question the other person asks (what, when, what else)",
+        "Softening language with clients: I'm afraid..., Could we..., Would that work for you?"
+      ],
+      "notes": "First speaking session, reached through /fluent-learn option 2. Talked about own job (software engineer at an AI start-up, now steering coding agents). Communicates ideas clearly and with some humour ('a herd of agents'). Answers get shorter under role-play pressure; last turn answered one of three client questions. Small recurring slips: missing articles/plurals (with agent, new dashboard), 3rd person -s (CEO want), past for present (I understood, I felt). Shared that he sometimes feels less valuable now that agents write the code; keep work topics encouraging.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-006",
+      "date": "2026-11-15",
+      "duration_minutes": 3,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 1,
+      "accuracy": 1.0,
+      "score_breakdown": {
+        "vocabulary": 1.0
+      },
+      "topics_covered": [
+        "spaced_review",
+        "offering_availability"
+      ],
+      "breakthroughs": [
+        "'I'm available any day this week. Feel free to choose a time that works for you.' Perfect, natural sentence; fixed 'on the working day this week' from session 1"
+      ],
+      "focus_next_session": [
+        "24 reviews due on 2026-11-16 (daily limit 20)",
+        "-ed form after be (was raised, is satisfied)"
+      ],
+      "notes": "Short review via /fluent-learn option 5; one item due. Translation VI → EN answered perfectly, including 'Feel free to' and 'a time that works for you' unprompted. Sixth session overall, fourth on this day.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-007",
+      "date": "2026-11-16",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "reading",
+        "speaking"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.5,
+      "score_breakdown": {
+        "grammar": 0.625,
+        "vocabulary": 0.3,
+        "reading": 1.0,
+        "speaking": 1.0
+      },
+      "topics_covered": [
+        "spaced_review",
+        "passive_voice",
+        "client_phrases",
+        "articles",
+        "guessing_from_context"
+      ],
+      "breakthroughs": [
+        "'looking forward to meeting ... hope to learn': both kinds of 'to' correct side by side",
+        "'I am used to working with...' correct (was 'I used to tight deadline' yesterday)",
+        "Answered all three client questions in the role-play (one of three yesterday)",
+        "Guessed 'cumbersome' from context and named the right clue words",
+        "'any day next week' correct two days running; discussing / improve / quarter spelled correctly"
+      ],
+      "focus_next_session": [
+        "Passive: be + -ed together (was delayed, were found)",
+        "Use the target phrase instead of an easier verb: suggest + -ing, look forward to + -ing, be satisfied with",
+        "Articles on every singular noun; a few vs few",
+        "apart vs a part (of)"
+      ],
+      "notes": "First full review: 20 of 25 due items (daily limit). Average score 62%; 10 of 20 passed (quality >= 3). Grammar patterns hold up in gap-fills but in translation the learner avoids the target structure with an easier verb (ask to / hope to / don't agree with). Phrases met once yesterday (sceptical, I'm afraid, provided that, How about) were mostly not recalled, as expected after one exposure. Missing articles are the most frequent slip in free production. Asked for an explanation of apart / a part mid-exercise, then reversed all three. Five lower-priority vocabulary items (trial, rota, make up for, as planned, compulsory) were not reviewed and remain due.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-008",
+      "date": "2026-11-17",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "writing"
+      ],
+      "command_used": "/fluent-writing",
+      "exercises_completed": 2,
+      "accuracy": 0.5,
+      "score_breakdown": {
+        "writing": 0.5
+      },
+      "topics_covered": [
+        "formal_email",
+        "incident_report",
+        "passive_voice",
+        "apologising_to_client"
+      ],
+      "breakthroughs": [
+        "Rewrite scored 8/10 (first draft 5/10): complete structure with apology, cause, fix, suggestion, closing and sign-off",
+        "Five correct passives in the rewrite: was deployed, was caused, has been fixed, was not processed (form), and 'that occurred'",
+        "'Dear Sarah,' with a comma, 'for 2 hours', and 'I suggest testing' all correct"
+      ],
+      "focus_next_session": [
+        "Plural subject + were when the subject is far from the verb (orders ... were)",
+        "Write own version rather than following the model closely; check every task requirement before sending"
+      ],
+      "notes": "First dedicated writing session, reached through /fluent-learn option 1 (asked which option was best, was advised review, chose writing). Incident-report email to a client. First draft short and missing four required elements, with 'wasn't pay'. Rewrite followed the corrected model closely, so it shows good uptake but not yet independent production. 'orders ... was' survived into the rewrite. 25 reviews still due today were not done.",
+      "achievements_earned": [],
+      "streak_day": 3
+    },
+    {
+      "session_id": "session-009",
+      "date": "2026-11-18",
+      "duration_minutes": 15,
+      "skills_practiced": [
+        "reading"
+      ],
+      "command_used": "/fluent-reading",
+      "exercises_completed": 5,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "reading": 0.8
+      },
+      "topics_covered": [
+        "reading_blog_post",
+        "software_incidents",
+        "blameless_review",
+        "inference",
+        "vocabulary_in_context"
+      ],
+      "breakthroughs": [
+        "4/5 on a 290-word B1+ blog post; main idea, vocabulary in context and true/false all correct, including a time-detail trap (a day vs an hour)",
+        "Inference answer used the text's own reason (honest reporting and putting it right)",
+        "Retyped 'It only happened...' and 'worked hard to help customers get their money back' correctly"
+      ],
+      "focus_next_session": [
+        "Count the parts of a question and answer each one (cause + why tests missed it)",
+        "Passive only with transitive verbs: happen / occur have no passive",
+        "help + person + base verb; hard vs hardly"
+      ],
+      "notes": "Second reading session, reached through /fluent-learn option 4 after a 28-item review backlog (user chose reading instead of review). Reading comprehension is strong at B1+. Detail question answered only one of two parts. First over-application of the passive ('was only happened'), showing the learner now hunts for the passive. The 28 due reviews were not done and are still waiting.",
+      "achievements_earned": [],
+      "streak_day": 4
+    },
+    {
+      "session_id": "session-010",
+      "date": "2026-11-19",
+      "duration_minutes": 30,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "reading",
+        "speaking"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.55,
+      "score_breakdown": {
+        "grammar": 0.625,
+        "vocabulary": 0.5,
+        "reading": 1.0,
+        "speaking": 0.0
+      },
+      "topics_covered": [
+        "spaced_review",
+        "passive_vs_active",
+        "client_phrases",
+        "quantifiers",
+        "remember_to_vs_ing",
+        "sentence_boundaries"
+      ],
+      "breakthroughs": [
+        "apart / a part: 2/2 (all three reversed on Nov 16)",
+        "Subject-verb agreement across long subjects: 'The files ... were deleted', 'The list ... is ready'",
+        "'sceptical' recalled and used correctly after failing on Nov 16",
+        "suggest + -ing used on purpose: 'I suggest holding the monthly meeting online'",
+        "'Monday's update was postponed': single determiner + correct passive"
+      ],
+      "focus_next_session": [
+        "Passive vs active: 'Who did it?' (we noticed, it happened; never 'was happened')",
+        "few vs a few; remember to do vs remember doing",
+        "Recall target phrases instead of easier synonyms: I'm afraid, as planned, make up for, a trial, draw up a rota"
+      ],
+      "notes": "Third review session. 20 of 38 due items, most overdue first (due Nov 16-17). 11/20 passed, average 6.4/10. Clear wins on apart/a part and long-distance subject-verb agreement. Two-way pairs (few/a few, remember to/-ing) both reversed. Passive over-applied to intransitive/active verbs twice ('was happened', 'We was noticed'), now the main passive problem. Learner keeps choosing easier synonyms over target phrases (going well / as planned, required / compulsory, experiment / trial). Asked for a hint on 'I'm afraid'; tutor's hint miscounted the letters (said 7, it is 6). Learner pasted the tutor's feedback block back once before retyping; no impact. 18 newer items (due Nov 18-19) remain due.",
+      "achievements_earned": [],
+      "streak_day": 5
+    },
+    {
+      "session_id": "session-011",
+      "date": "2026-11-19",
+      "duration_minutes": 12,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 7,
+      "accuracy": 0.571,
+      "score_breakdown": {
+        "grammar": 1.0,
+        "vocabulary": 0.4
+      },
+      "topics_covered": [
+        "spaced_review",
+        "prepositions_of_time",
+        "be_used_to",
+        "passive_vs_active",
+        "linking_phrases"
+      ],
+      "breakthroughs": [
+        "for / in with time: both correct (was 'down in 2 hours')",
+        "'The error occurred': found the wrong passive and left the correct one alone",
+        "'We're very satisfied with ... the trial': target phrase and target word both recalled"
+      ],
+      "focus_next_session": [
+        "Pairs: hard/hardly, few/a few, remember to/-ing (check meaning before choosing)",
+        "Recall target phrases over synonyms: provided that (missed twice), roll back",
+        "Finish remaining reviews: reluctant, How about + -ing, overwhelmed, help + person + verb, be caused by, at the same time, cumbersome, sorry to have to, put it right, blameless review, cover"
+      ],
+      "notes": "Second review session of the day; learner stopped after 7 of 18 items ('stop here, I need to go'). Review 8 (reluctant) was shown but not answered and is not recorded. 4/7 passed. Synonym avoidance continues (reverted for roll back, if for provided that even when told not to use if). Passive/active discrimination is improving.",
+      "achievements_earned": [],
+      "streak_day": 5
+    },
+    {
+      "session_id": "session-012",
+      "date": "2026-11-20",
+      "duration_minutes": 30,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "speaking"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.65,
+      "score_breakdown": {
+        "grammar": 0.714,
+        "vocabulary": 0.583,
+        "speaking": 1.0
+      },
+      "topics_covered": [
+        "spaced_review",
+        "quantifiers",
+        "verb_patterns",
+        "passive_voice",
+        "client_phrases",
+        "role_play_incident"
+      ],
+      "breakthroughs": [
+        "Two reversed pairs fixed with the meaning test: few / a few 2/2 and hard / hardly 2/2 (both reversed yesterday)",
+        "'I'm afraid' recalled with no hint (forgotten Nov 16, hinted Nov 19)",
+        "Answered every part three times in a row: incident role-play (3/3), blameless review (2/2)",
+        "Future passive built correctly: 'will be released'; 'was caused by' used straight away in the role-play",
+        "'reluctant to share' and 'overwhelmed with' both perfect"
+      ],
+      "focus_next_session": [
+        "help + person + base verb (help you set up, helps the team work)",
+        "after / before / prevent ... from + -ing",
+        "happen / occur: no passive; check -ed after every 'be'",
+        "Fixed phrases: make up for, I'm sorry to have to, How about + -ing"
+      ],
+      "notes": "Review of 20 of 40 due items (11 overdue + 9 lowest-quality). 13/20 passed, average 6.75/10, up from 55% and 57% in the last two reviews. The meaning test fixed both reversed pairs. Synonym avoidance is fading ('I'm afraid', 'provided that' with a first-letter hint, 'was caused by', 'reluctant', 'overwhelmed' all recalled), but 'fix it' replaced 'put it right'. Fixed phrases still lose their small words (make up _for_, remember _to_, prevent ... _from_). 'is happened' recurred. 20 items still due today.",
+      "achievements_earned": [],
+      "streak_day": 6
+    },
+    {
+      "session_id": "session-013",
+      "date": "2026-11-21",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 12,
+      "accuracy": 0.667,
+      "score_breakdown": {
+        "vocabulary": 0.667
+      },
+      "topics_covered": [
+        "fixed phrases for work emails",
+        "phrasal verbs",
+        "formal vocabulary"
+      ],
+      "breakthroughs": [
+        "make up for recalled with 'for' (failed Nov 19)",
+        "draw up a rota recalled (failed Nov 19)",
+        "I'm sorry to have to: perfect",
+        "rolled it back: correct pronoun position",
+        "provided that chosen over plain 'if'",
+        "a trial recalled instead of 'experiment'"
+      ],
+      "focus_next_session": [
+        "How about + -ing",
+        "as planned / put it right",
+        "mandatory / compulsory instead of required"
+      ],
+      "notes": "Vocab drill, 12 due items, 8/12 (67%), avg 6.75/10. Recall of formal phrases improved strongly; 'I don't know' twice on as planned / put it right. Synonym avoidance persists (required). Completes a 7-day streak.",
+      "achievements_earned": [],
+      "streak_day": 7
+    },
+    {
+      "session_id": "session-014",
+      "date": "2026-11-22",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.95,
+      "score_breakdown": {
+        "grammar": 1.0,
+        "vocabulary": 0.917
+      },
+      "topics_covered": [
+        "passive voice",
+        "verb patterns",
+        "articles and determiners",
+        "fixed phrases for client emails"
+      ],
+      "breakthroughs": [
+        "Best review ever: 19/20, average 8.95/10",
+        "Passive 3/3 (was delayed, were fixed, will be deployed)",
+        "All 3 article gaps correct",
+        "How about + -ing and as planned recalled one day after failing",
+        "I'm afraid with no hint, two days running",
+        "trial used correctly as a verb"
+      ],
+      "focus_next_session": [
+        "Answer every part of a task (reason, alternatives)",
+        "Dependent prepositions: sceptical about, satisfied with",
+        "let + object + verb / feel free to"
+      ],
+      "notes": "Review 20 of 55 due items. 19/20 correct (95%), avg 8.95, all items passed (q>=3). look forward to needed a hint. Remaining backlog ~35.",
+      "achievements_earned": [],
+      "streak_day": 8
+    },
+    {
+      "session_id": "session-015",
+      "date": "2026-11-23",
+      "duration_minutes": 30,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "grammar": 1.0,
+        "vocabulary": 0.857,
+        "writing": 0.0
+      },
+      "topics_covered": [
+        "client replies with alternatives",
+        "formal bad news",
+        "passive vs intransitive verbs",
+        "articles",
+        "word pairs"
+      ],
+      "breakthroughs": [
+        "Passive overuse fixed: found both 'was happened' and 'was occurred'",
+        "few/a few, apart/a part, hard/hardly, remember to/-ing all correct for the second session running",
+        "as planned three days running; put it right recalled",
+        "Long subjects: results were / each has",
+        "automated tests haven't covered this case yet: perfect"
+      ],
+      "focus_next_session": [
+        "Give a date, not 'later'; answer every part",
+        "Articles on every singular noun (a/the)",
+        "I'm sorry to have to vs I apologize for"
+      ],
+      "notes": "Review 20 of 40 due. 16/20 correct (80%), avg 8.35; 20 items, 18 passed (q>=3). Word pairs now stable. Weakness is free production: articles and passive -ed slip in longer replies.",
+      "achievements_earned": [],
+      "streak_day": 9
+    },
+    {
+      "session_id": "session-016",
+      "date": "2026-11-27",
+      "duration_minutes": 35,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "reading",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.5,
+      "score_breakdown": {
+        "grammar": 0.333,
+        "vocabulary": 0.625,
+        "reading": 1.0,
+        "writing": 0.5
+      },
+      "topics_covered": [
+        "be used to + -ing",
+        "verb patterns (help, ask, prevent, experiment with)",
+        "client replies",
+        "formal bad news",
+        "time prepositions"
+      ],
+      "breakthroughs": [
+        "Client role-play: answered both questions with a real time (before lunch) and a workaround",
+        "I'm sorry to have to: target phrase produced without prompting",
+        "look forward to / be used to + -ing: both correct in error correction",
+        "put it right recalled 3 times, even after a 4-day break",
+        "Modal + base verb correct",
+        "Guessed 'lukewarm' from context and answered both parts"
+      ],
+      "focus_next_session": [
+        "Verb patterns: help/ask + person, prevent ... from + -ing, experiment with",
+        "be used to (with be!) vs used to",
+        "inform YOU that; if-clause without 'so'"
+      ],
+      "notes": "First session after a 4-day break (streak reset). Review 20 slots (22 items incl. 2 duplicate-pattern items) of 32 due. 10/20 correct (50%), avg 6.75. All retypes correct. Rust after break visible on verb patterns; recall of phrases held well.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-017",
+      "date": "2026-11-27",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary",
+        "grammar",
+        "writing"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 9,
+      "accuracy": 0.778,
+      "score_breakdown": {
+        "vocabulary": 1.0,
+        "grammar": 0.833,
+        "writing": 0.5
+      },
+      "topics_covered": [
+        "help + person + base verb",
+        "ask/tell/remind + person + to",
+        "prevent from -ing",
+        "used to vs be used to",
+        "incident email to client"
+      ],
+      "breakthroughs": [
+        "help/ask/tell/remind patterns 100% in controlled drills (morning: 'support the customers complete', 'guide your client can login')",
+        "prevent ... from + -ing correct 3 times, including in free writing",
+        "I'm used to working with different time zones: full pattern correct",
+        "Integration email covered every requirement",
+        "Left 'help me to understand' alone correctly"
+      ],
+      "focus_next_session": [
+        "Articles in free writing",
+        "Requests: Could you ask... (not 'let ask')",
+        "Complete sentences: subject + verb (We estimate that...)"
+      ],
+      "notes": "Second session of the day; adaptive mix on verb patterns. 7/9 correct (78%), avg 7.9. Controlled drills near-perfect; free writing still shows articles, agreement and 'let' misuse.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-018",
+      "date": "2026-11-28",
+      "duration_minutes": 35,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.55,
+      "score_breakdown": {
+        "vocabulary": 1.0,
+        "grammar": 0.571,
+        "writing": 0.333
+      },
+      "topics_covered": [
+        "opinion vs suggestion questions",
+        "one main verb per sentence",
+        "automated tests",
+        "How about + -ing",
+        "mandatory / code review",
+        "Feel free to",
+        "sceptical about",
+        "so vs but",
+        "within 20 minutes",
+        "each other",
+        "experiment with",
+        "if-clause without so",
+        "find attached",
+        "at the weekend",
+        "sorry to have to inform you",
+        "We estimate that",
+        "look forward to hearing",
+        "used to vs be used to",
+        "after + -ing",
+        "client Slack reply with three questions"
+      ],
+      "breakthroughs": [
+        "All 10 overdue items (Nov 21-24) cleared",
+        "How about splitting...? perfect (Nov 21: Please let's seprate)",
+        "If you're busy, we can postpone... with no 'so'",
+        "automated tests (Nov 20: automation testings)",
+        "look forward to hearing with no hint (Nov 22 needed hint)",
+        "Feel free to choose (no 'let')",
+        "We estimated that... complete sentence (yesterday: So estimating...)",
+        "After noticing the incident, we informed the customer: three patterns in one sentence"
+      ],
+      "focus_next_session": [
+        "One main verb per sentence: noun phrase after 'by' / as subject",
+        "Passive: was + past participle (was rolled back, will be delivered)",
+        "Articles and plurals in free writing",
+        "because of + noun, since + starting point, It takes + time + to"
+      ],
+      "notes": "Review via /fluent-learn option 5. 20 exercises covering 27 of 42 due items (most overdue first). 11/20 correct (55%), avg 7.35. Strong on fixed phrases and controlled patterns; free production still shows double main verbs, passive form, articles. 15 due items remain.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-019",
+      "date": "2026-11-28",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 13,
+      "accuracy": 0.769,
+      "score_breakdown": {
+        "vocabulary": 0.75,
+        "grammar": 0.857,
+        "writing": 0.5
+      },
+      "topics_covered": [
+        "prevent from -ing",
+        "lukewarm (nuance)",
+        "ask + person + to",
+        "one determiner per noun",
+        "trial",
+        "help + person + verb",
+        "passive timeline",
+        "make up for / discount",
+        "modal + base verb",
+        "suggest + -ing",
+        "satisfied with",
+        "be used to + -ing",
+        "draw up a rota"
+      ],
+      "breakthroughs": [
+        "Cleared all remaining due items for the day (42/42 across two sessions)",
+        "Passive timeline 3/3: was reported, was rolled back, will be deployed (this morning: rolled back without 'was')",
+        "I'm used to presenting: full pattern (this morning: verb dropped)",
+        "Modal + base verb 3/3 including 'must finish' (no to)",
+        "Minh suggested writing...: suggest + -ing",
+        "I'm sorry to have to inform you that... produced unprompted",
+        "Until it's fixed: natural passive clause"
+      ],
+      "focus_next_session": [
+        "Small words in fixed patterns: ask someone TO, make up FOR",
+        "One determiner per noun; articles on every singular noun",
+        "stressed vs stressful; instead vs instead of"
+      ],
+      "notes": "Second review of the day via /fluent-review. 13 exercises covering all 15 remaining due items. 10/13 correct (77%), avg 7.77. Queue for today fully cleared. Grammar drills strong; errors in small function words (to, for, the) inside longer sentences.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-020",
+      "date": "2026-12-02",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary",
+        "grammar",
+        "writing"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 7,
+      "accuracy": 0.286,
+      "score_breakdown": {
+        "vocabulary": 1.0,
+        "grammar": 0.0,
+        "writing": 1.0
+      },
+      "topics_covered": [
+        "warm-up: overwhelmed, as planned, cumbersome, cover",
+        "experiment with / because of / make up for / ask ... to / contact",
+        "instead vs instead of",
+        "one determiner per noun",
+        "sceptical about",
+        "was caused by + noun phrase",
+        "noun forms: slowdown, increase",
+        "since vs for",
+        "It will take ... to"
+      ],
+      "breakthroughs": [
+        "Warm-up 4/4 after a 4-day break",
+        "make up FOR correct (Nov 28: dropped 'for')",
+        "ask your team to / ask the staff to: correct twice",
+        "Because of this security error: fixed one exercise after the slip",
+        "instead at sentence end (Nov 28: 'instead of?')",
+        "our latest report: one determiner + latest",
+        "was caused by with 'was' in the second try"
+      ],
+      "focus_next_session": [
+        "[noun] was caused by [noun]: a sharp increase in ...",
+        "since + starting point / for + length; It takes + time + to",
+        "experiment with, sceptical about"
+      ],
+      "notes": "Adaptive mix after a 4-day break. 7 of 8 exercises done; learner skipped the integration email. 2/7 scored >= 7 (29%), avg 6.1. Isolated small words improved (for, to, instead, one determiner); sentence-structure drill hard: clause after 'by', since vs at. Retypes all correct.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-021",
+      "date": "2026-12-02",
+      "duration_minutes": 30,
+      "skills_practiced": [
+        "vocabulary",
+        "grammar",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.7,
+      "score_breakdown": {
+        "vocabulary": 0.4,
+        "grammar": 0.625,
+        "writing": 1.0
+      },
+      "topics_covered": [
+        "What do you think about",
+        "so / but / and",
+        "rolled back within",
+        "test as a verb",
+        "-ed vs -ing/-ful adjectives",
+        "last vs latest",
+        "compulsory",
+        "How about + -ing",
+        "reluctant",
+        "blameless review",
+        "at the weekend / for two hours",
+        "inform you that",
+        "Feel free to",
+        "works hard / each other",
+        "lukewarm",
+        "design review",
+        "We estimate that",
+        "remember to / -ing",
+        "comma splice",
+        "error spotting mixed"
+      ],
+      "breakthroughs": [
+        "Cleared all 30 due items (queue empty for today)",
+        "at the weekend locked in after three slips",
+        "What do you think about... (Nov 28: How about...)",
+        "so / but / and 3/3",
+        "Everyone ... works very hard and always supports each other: agreement + hard + each other",
+        "compulsory spelled correctly (Nov 21: complusory)",
+        "remember to update / remember sending",
+        "Accuracy 70% vs 29% earlier the same day"
+      ],
+      "focus_next_session": [
+        "We estimate that + clause; [noun] was caused by [noun]",
+        "happen/occur are never passive",
+        "Recall: reluctant, lukewarm; use the target word (latest)"
+      ],
+      "notes": "Second session of the day via /fluent-learn option 5. 20 exercises covering all 30 remaining due items. 14/20 correct (70%), avg 7.2. Strong on linking words, time prepositions, verb patterns; two vocab blanks (reluctant, lukewarm); free writing dropped 'to' in look forward to.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-022",
+      "date": "2026-12-02",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "speaking"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 6,
+      "accuracy": 0.667,
+      "score_breakdown": {
+        "speaking": 0.667
+      },
+      "topics_covered": [
+        "AI tools at work (opinion)",
+        "suggestions to stop AI slop",
+        "second conditional: If I were the tech lead",
+        "client role-play: app crash, faster fix, prevention, compensation"
+      ],
+      "breakthroughs": [
+        "This incident was caused by a bad AI-generated change: [noun] was caused by [noun] in live conversation",
+        "To make up for it, we'll give them a discount: 'for' included, no errors",
+        "in 15 minutes (future) vs within: used correctly",
+        "If I were..., I would...: second conditional structure correct",
+        "steer, AI slop, production-grade: strong tech vocabulary",
+        "Role-play turns 1-2 answered every question"
+      ],
+      "focus_next_session": [
+        "ask + person + TO + verb (3 slips in free speaking)",
+        "Every sentence needs a subject: Even without AI, they...",
+        "Answer every part; in complaints: recover + compensate + close"
+      ],
+      "notes": "Third session of the day; speaking (first since Nov 20). 3 opinion questions on AI at work + 3-turn angry-client role-play. 4/6 scored >= 7 (67%), avg 6.3. Communication strong and opinions mature; free speech drops small words (to, the, subject). Was caused by and make up for used correctly in live role-play.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-023",
+      "date": "2026-12-03",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary",
+        "grammar",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "vocabulary": 0.833,
+        "grammar": 0.778,
+        "writing": 0.8
+      },
+      "topics_covered": [
+        "ask + person + to",
+        "need to",
+        "was caused by + noun phrase",
+        "since / It takes",
+        "make up for / put it right",
+        "never-passive verbs",
+        "but / instead",
+        "ago / within / in",
+        "We estimate that",
+        "because of",
+        "determiners",
+        "-ed / -ful",
+        "share with",
+        "relative clause which",
+        "convoluted, reluctant, lukewarm"
+      ],
+      "breakthroughs": [
+        "ask + person + to correct right after 3 slips yesterday",
+        "reluctant and lukewarm recalled (missed yesterday)",
+        "since + point / It will take + time: 3/3 (Dec 2: at / So will take)",
+        "We estimate that + clause (Dec 2: We estimated having...)",
+        "happen / occur never passive: found both errors",
+        "-ed / -ful 4/4; share with; ago / within / in 3/3",
+        "80% accuracy, average 8.3: best review session so far"
+      ],
+      "focus_next_session": [
+        "experiment WITH, sceptical ABOUT (4th miss)",
+        "One determiner per noun: never 'the my'",
+        "Answer every part of a multi-part task",
+        "Apology: sorry about/for (your fault) vs sorry to hear (their bad news)"
+      ],
+      "notes": "All 29 due items reviewed in 20 exercises; 16/20 scored >= 7 (80%), average 8.3. Review 18 apology part skipped by learner. Strong on structure patterns; small prepositions after verbs/adjectives remain the weak spot.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-024",
+      "date": "2026-12-03",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "speaking"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 6,
+      "accuracy": 0.333,
+      "score_breakdown": {
+        "speaking": 0.333
+      },
+      "topics_covered": [
+        "Scrum and sprint planning",
+        "estimation and velocity",
+        "pushing back on scope creep",
+        "offering alternatives",
+        "team Slack update"
+      ],
+      "breakthroughs": [
+        "I'm afraid + but + How about -ing used together to push back politely",
+        "swamped, velocity, story points, say-do ratio: strong Agile vocabulary",
+        "to the next sprint / on the dashboard corrected immediately in the next turn",
+        "Answered every part in 5 of 6 turns",
+        "All 5 retypes correct"
+      ],
+      "focus_next_session": [
+        "because OR so, never both (vi... nen...)",
+        "Every clause needs a subject: It'll take..., they can...",
+        "want / ask + person + to",
+        "Third-person -s: everyone thinks, Lan sends, my team needs"
+      ],
+      "notes": "Speaking session (sprint planning + role-play with PM Tom). 6 turns: 6, 5, 6, 7, 6, 7; 2/6 scored >= 7, average 6.2. Communication goals met in every role-play turn; grammar in free speech lags behind controlled drills (because of, It takes, ask + to all correct in the morning review). Session started Dec 3 and finished just after midnight.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-025",
+      "date": "2026-12-07",
+      "duration_minutes": 35,
+      "skills_practiced": [
+        "vocabulary",
+        "grammar",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.45,
+      "score_breakdown": {
+        "vocabulary": 0.8,
+        "grammar": 0.444,
+        "writing": 0.167
+      },
+      "topics_covered": [
+        "experiment with / sceptical about",
+        "help / ask / make + person",
+        "formal and own-fault apologies",
+        "used to vs be used to",
+        "determiners, latest",
+        "reluctant, lukewarm, mandatory",
+        "never-passive verbs, incident",
+        "since / It takes",
+        "after -ing, prevent from",
+        "because OR so",
+        "which + adverb position",
+        "discount / free",
+        "slowdown, share with",
+        "two-week, plurals",
+        "at the beginning, present simple routine",
+        "modals, need to",
+        "multi-part client reply"
+      ],
+      "breakthroughs": [
+        "experiment with + sceptical about correct on first try after 4 misses",
+        "reluctant and lukewarm recalled with no hint",
+        "help / ask / make patterns 3/3",
+        "our Monday meeting + latest: one determiner",
+        "because without so (vi... nen... avoided)",
+        "After noticing + prevent this from happening + before deploying to production in one answer",
+        "a 30-minute outage: hyphen rule applied"
+      ],
+      "focus_next_session": [
+        "Answer every part: count the questions before sending (4 misses today)",
+        "has been + since; It'll take + time + to (free translation)",
+        "happen is never passive, even in the present perfect",
+        "share something WITH someone; free is an adjective; a discount ON"
+      ],
+      "notes": "Review session started Dec 5 and finished Dec 7 (logged on completion date). All 37 due items reviewed in 20 exercises; 9/20 scored >= 7 (45%), average 7.1. Controlled items strong (gap fills, vocabulary); free translations dropped patterns that were correct in drills. All retypes correct. First session after a 1-day gap.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-026",
+      "date": "2026-12-07",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "reading"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 6,
+      "accuracy": 1.0,
+      "score_breakdown": {
+        "reading": 1.0
+      },
+      "topics_covered": [
+        "incident postmortem email",
+        "true/false with corrections",
+        "vocabulary in context (mishandle, go unnoticed, rule out, blameless)",
+        "detail questions",
+        "inference: changes vs problems",
+        "opinion: pros and cons",
+        "summary"
+      ],
+      "breakthroughs": [
+        "All parts answered first time in Q2-Q6 (morning: 4 parts missed)",
+        "Vocabulary in context 4/4",
+        "Inferred 'ruling out' meaning correctly",
+        "Three correct passives in the summary: was caused by, must be reviewed, will be released",
+        "6/6 questions scored 7 or above"
+      ],
+      "focus_next_session": [
+        "Parallel structure in lists",
+        "Time after an event: 8 minutes after / later (not 'on')",
+        "Keep past tense in past stories",
+        "Articles: the on-call engineer, an AI assistant, the pros and cons"
+      ],
+      "notes": "Reading session (postmortem email, B2 text). 6 questions: 7, 10, 7, 8, 7, 7; 6/6 scored >= 7, average 7.7. Comprehension excellent; written answers show article and sentence-structure slips. Multi-part answering much improved after morning review.",
+      "achievements_earned": [],
+      "streak_day": 1
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2026-11-14",
+      "milestone": "Completed first /fluent-learn session",
+      "session_id": "session-001"
+    },
+    {
+      "date": "2026-11-15",
+      "milestone": "Completed first reading session",
+      "session_id": "session-004"
+    },
+    {
+      "date": "2026-11-15",
+      "milestone": "Completed first speaking session",
+      "session_id": "session-005"
+    }
+  ]
+}
