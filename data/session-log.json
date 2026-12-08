@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 26
+    "total_sessions": 28
   },
   "sessions": [
     {
@@ -1068,6 +1068,79 @@
       "notes": "Reading session (postmortem email, B2 text). 6 questions: 7, 10, 7, 8, 7, 7; 6/6 scored >= 7, average 7.7. Comprehension excellent; written answers show article and sentence-structure slips. Multi-part answering much improved after morning review.",
       "achievements_earned": [],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-027",
+      "date": "2026-12-08",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "writing"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 2,
+      "accuracy": 0.5,
+      "score_breakdown": {
+        "writing": 0.5
+      },
+      "topics_covered": [
+        "client email: feature delay",
+        "because/so",
+        "noun compounds",
+        "present perfect passive",
+        "number formatting"
+      ],
+      "breakthroughs": [
+        "look forward to hearing correct in free writing (4 previous errors)",
+        "Zero article errors in first draft",
+        "Rewrite included all 5 parts, 6/10 -> 8/10"
+      ],
+      "focus_next_session": [
+        "Present perfect passive: has been + past participle",
+        "One connector only: because OR so",
+        "Write rewrites in own words, not copied"
+      ],
+      "notes": "Writing via /fluent-learn option 1. Client delay email. Draft 6/10, rewrite 8/10 (rewrite closely copied the model). Articles clean. New: 10.000 vs 10,000, Thank you for your understanding.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-028",
+      "date": "2026-12-08",
+      "duration_minutes": 15,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.95,
+      "score_breakdown": {
+        "grammar": 0.923,
+        "vocabulary": 1.0,
+        "writing": 1.0
+      },
+      "topics_covered": [
+        "spaced review: 20 error patterns",
+        "inform / I'm afraid / provided that",
+        "since + present perfect",
+        "for vs within",
+        "consonant doubling"
+      ],
+      "breakthroughs": [
+        "experiment with correct for the first time (5 previous errors)",
+        "15 reviews in a row scored 7+",
+        "since + present perfect, sceptical about, at the weekend fixed",
+        "has now been fixed correct (morning slip repaired)"
+      ],
+      "focus_next_session": [
+        "Noun compounds and word form: the server maintenance",
+        "Consonant doubling: occurred, splitting, interrupted",
+        "Past simple for finished events at a time (was interrupted at 3 a.m.)"
+      ],
+      "notes": "Review session after writing session-027. 20/51 due items (daily cap). 19/20 >= 7, avg 8.65. Six writing-tested patterns logged from session-027 email instead of re-testing.",
+      "achievements_earned": [],
+      "streak_day": 2
     }
   ],
   "milestones": [
