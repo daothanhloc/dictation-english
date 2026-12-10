@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 28
+    "total_sessions": 29
   },
   "sessions": [
     {
@@ -1141,6 +1141,44 @@
       "notes": "Review session after writing session-027. 20/51 due items (daily cap). 19/20 >= 7, avg 8.65. Six writing-tested patterns logged from session-027 email instead of re-testing.",
       "achievements_earned": [],
       "streak_day": 2
+    },
+    {
+      "session_id": "session-029",
+      "date": "2026-12-10",
+      "duration_minutes": 15,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 13,
+      "accuracy": 0.538,
+      "score_breakdown": {
+        "grammar": 0.556,
+        "vocabulary": 0.5
+      },
+      "topics_covered": [
+        "spaced review: 15 error patterns (stopped early at 13/20)",
+        "share with / deploy to / discount on",
+        "last vs latest",
+        "sorry to hear vs sorry about",
+        "each + singular, two-week sprints",
+        "because OR so"
+      ],
+      "breakthroughs": [
+        "noun form 'beginning' and 'slowdown' correct (previously 'begin', 'the slow of')",
+        "latest vs last, share with, deploy to, adverb position all 10/10",
+        "used make up for and because/so correctly unprompted"
+      ],
+      "focus_next_session": [
+        "sorry to hear vs sorry about (own fault)",
+        "at the beginning + each + singular + present simple for routines",
+        "discount on + thing; articles before singular countable nouns"
+      ],
+      "notes": "Review session stopped early by learner (lost focus) after 13 exercises. 7/13 >= 7, avg 7.3. 55 due, 15 items rescheduled. Recurring: articles, multi-part answers, routine tense.",
+      "achievements_earned": [],
+      "streak_day": 1
     }
   ],
   "milestones": [

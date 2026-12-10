@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-10",
     "language": "English",
     "tracking_started": "2026-11-14"
   },
   "overall_stats": {
-    "total_sessions": 28,
-    "total_exercises": 326,
-    "total_correct": 222,
-    "total_incorrect": 104,
-    "accuracy_rate": 0.681,
-    "total_study_minutes": 610,
+    "total_sessions": 29,
+    "total_exercises": 339,
+    "total_correct": 229,
+    "total_incorrect": 110,
+    "accuracy_rate": 0.676,
+    "total_study_minutes": 625,
     "average_session_duration": 22
   },
   "accuracy_trend": [
@@ -93,6 +93,11 @@
       "date": "2026-12-08",
       "accuracy": 0.909,
       "exercises": 22
+    },
+    {
+      "date": "2026-12-10",
+      "accuracy": 0.538,
+      "exercises": 13
     }
   ],
   "skill_progress": {
@@ -113,12 +118,12 @@
       "incorrect_count": 8
     },
     "vocabulary": {
-      "sessions": 20,
-      "accuracy": 0.782,
-      "last_practiced": "2026-12-08",
-      "exercises_completed": 119,
-      "correct_count": 83,
-      "incorrect_count": 36
+      "sessions": 21,
+      "accuracy": 0.769,
+      "last_practiced": "2026-12-10",
+      "exercises_completed": 123,
+      "correct_count": 85,
+      "incorrect_count": 38
     },
     "reading": {
       "sessions": 6,
@@ -134,12 +139,12 @@
       "last_practiced": null
     },
     "grammar": {
-      "sessions": 18,
-      "accuracy": 0.712,
-      "last_practiced": "2026-12-08",
-      "exercises_completed": 120,
-      "correct_count": 83,
-      "incorrect_count": 37
+      "sessions": 19,
+      "accuracy": 0.704,
+      "last_practiced": "2026-12-10",
+      "exercises_completed": 129,
+      "correct_count": 88,
+      "incorrect_count": 41
     }
   },
   "weekly_summary": [
@@ -173,10 +178,10 @@
     },
     {
       "week_start": "2026-12-07",
-      "sessions": 4,
-      "total_minutes": 90,
-      "accuracy": 0.729,
-      "exercises": 48
+      "sessions": 5,
+      "total_minutes": 105,
+      "accuracy": 0.688,
+      "exercises": 61
     }
   ]
 }

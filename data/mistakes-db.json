@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08",
-    "total_patterns_tracked": 79,
+    "last_updated": "2026-12-10",
+    "total_patterns_tracked": 81,
     "language": "English"
   },
   "error_patterns": {
@@ -103,21 +103,15 @@
       "subcategory": "articles",
       "description": "",
       "severity": "moderate",
-      "frequency": 19,
+      "frequency": 20,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "last_occurred": "2026-12-10",
+      "next_review": "2026-12-11",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 19,
+      "consecutive_incorrect": 20,
       "examples": [
-        {
-          "incorrect": "steer AI agent / roll back faulty update / to staging environment / by human / ask co-worker / my team member ship",
-          "correct": "steer the AI agents / roll back the faulty update / to the staging environment / by a human / ask a colleague / my teammates ship",
-          "context": "Speaking throughout",
-          "date": "2026-12-02"
-        },
         {
           "incorrect": "run the Scrum / At the begin of sprint / in planning meeting / the better ratio / charts in dashboard / into next sprint",
           "correct": "use Scrum / at the beginning of each sprint / in the planning meeting / a better ratio / charts on the dashboard / to the next sprint",
@@ -141,6 +135,12 @@
           "correct": "attend the daily stand-up meeting",
           "context": "Review 6 HR policy",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "I'm so sorry for late reply",
+          "correct": "I'm so sorry for the late reply",
+          "context": "singular countable noun needs determiner",
+          "date": "2026-12-10"
         }
       ],
       "notes": "Fixed on the dashboard / to the next sprint in the final turn"
@@ -471,21 +471,15 @@
       "subcategory": "task_completion",
       "description": "",
       "severity": "moderate",
-      "frequency": 17,
+      "frequency": 18,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "last_occurred": "2026-12-10",
+      "next_review": "2026-12-11",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 17,
+      "consecutive_incorrect": 18,
       "examples": [
-        {
-          "incorrect": "Part B of review 14 and apology sentence of review 18 skipped; letters not listed in review 9",
-          "correct": "Answer every part of the task",
-          "context": "Multi-part questions",
-          "date": "2026-12-03"
-        },
         {
           "incorrect": "Q2: no example given",
           "correct": "Reason + example + improvement",
@@ -509,6 +503,12 @@
           "correct": "when a report contained more than 10,000 orders, some rows were missing from the exported file",
           "context": "5-part email task",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "gave one of two requested forms; dropped details (needs it / moved it up)",
+          "correct": "answer every part; keep key details",
+          "context": "reviews 11 and 13",
+          "date": "2026-12-10"
         }
       ],
       "notes": "Included in rewrite"
@@ -1974,20 +1974,26 @@
       "subcategory": "functional_phrases",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 7,
-      "last_seen": "2026-12-02",
-      "last_occurred": "2026-12-02",
-      "next_review": "2026-12-03",
+      "last_seen": "2026-12-10",
+      "last_occurred": "2026-12-10",
+      "next_review": "2026-12-11",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "I'm so sorry to hear that. (own team caused it)",
           "correct": "I'm very sorry about this.",
           "context": "Role-play opening",
           "date": "2026-12-02"
+        },
+        {
+          "incorrect": "I'm so sorry to hear that. (own team broke checkout)",
+          "correct": "I'm very sorry about this.",
+          "context": "apology for own team's incident",
+          "date": "2026-12-10"
         }
       ],
       "notes": "sorry to hear = their bad luck; sorry about = own fault"
@@ -2049,14 +2055,14 @@
       "subcategory": "word_forms",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 6,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "last_occurred": "2026-12-10",
+      "next_review": "2026-12-11",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "We use 2 week-sprint",
@@ -2069,6 +2075,12 @@
           "correct": "two one-hour sessions",
           "context": "Review 12",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "two-weeks sprints",
+          "correct": "two-week sprints",
+          "context": "number-noun adjective stays singular",
+          "date": "2026-12-10"
         }
       ],
       "notes": "number + unit as adjective: hyphen, no -s"
@@ -2101,20 +2113,26 @@
       "subcategory": "tenses",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 6,
-      "last_seen": "2026-12-03",
-      "last_occurred": "2026-12-03",
-      "next_review": "2026-12-04",
+      "last_seen": "2026-12-10",
+      "last_occurred": "2026-12-10",
+      "next_review": "2026-12-11",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "At the beginning of sprint we will estimate",
           "correct": "At the beginning of each sprint, we estimate",
           "context": "Speaking Q1",
           "date": "2026-12-03"
+        },
+        {
+          "incorrect": "the team will estimates / we are using story point",
+          "correct": "the team estimates / we use story points",
+          "context": "routine; also will + base verb",
+          "date": "2026-12-10"
         }
       ],
       "notes": "Vietnamese 'se' transfer for routines"
@@ -2153,14 +2171,14 @@
       "subcategory": "plurals",
       "description": "",
       "severity": "moderate",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 0,
       "difficulty_score": 5,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "last_occurred": "2026-12-10",
+      "next_review": "2026-12-11",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 5,
       "examples": [
         {
           "incorrect": "a lot of big epic / use story point",
@@ -2185,6 +2203,12 @@
           "correct": "Employees can work remotely on Fridays",
           "context": "General policy needs plural",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "using story point",
+          "correct": "use story points",
+          "context": "backlog translation",
+          "date": "2026-12-10"
         }
       ],
       "notes": ""
@@ -2217,20 +2241,26 @@
       "subcategory": "prepositions",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 5,
-      "last_seen": "2026-12-07",
-      "last_occurred": "2026-12-07",
-      "next_review": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "last_occurred": "2026-12-10",
+      "next_review": "2026-12-11",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "discount for next invoice",
           "correct": "a discount on your next invoice",
           "context": "Client compensation",
           "date": "2026-12-07"
+        },
+        {
+          "incorrect": "a 15% discount for your next invoice",
+          "correct": "a 15% discount on your next invoice",
+          "context": "discount on + thing, for + person",
+          "date": "2026-12-10"
         }
       ],
       "notes": "new"
@@ -2240,20 +2270,26 @@
       "subcategory": "prepositions",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 6,
-      "last_seen": "2026-12-07",
-      "last_occurred": "2026-12-07",
-      "next_review": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "last_occurred": "2026-12-10",
+      "next_review": "2026-12-11",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "in the beginning of the sprint ... in the end",
           "correct": "at the beginning of each sprint ... at the end",
           "context": "Routine translation",
           "date": "2026-12-07"
+        },
+        {
+          "incorrect": "In the beginning of each sprints",
+          "correct": "At the beginning of each sprint",
+          "context": "team routine translation",
+          "date": "2026-12-10"
         }
       ],
       "notes": "new; in the end = finally"
@@ -2496,6 +2532,52 @@
           "correct": "interrupted for 20 minutes",
           "context": "for = duration; within = before a limit",
           "date": "2026-12-08"
+        }
+      ],
+      "notes": ""
+    },
+    "each_every_singular_noun": {
+      "category": "grammar",
+      "subcategory": "determiners",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-10",
+      "last_occurred": "2026-12-10",
+      "next_review": "2026-12-11",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "each sprints",
+          "correct": "each sprint",
+          "context": "each/every + singular noun",
+          "date": "2026-12-10"
+        }
+      ],
+      "notes": ""
+    },
+    "subject_verb_agreement_singular_collective": {
+      "category": "grammar",
+      "subcategory": "agreement",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-10",
+      "last_occurred": "2026-12-10",
+      "next_review": "2026-12-11",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Our team use",
+          "correct": "Our team uses",
+          "context": "team as singular subject (US)",
+          "date": "2026-12-10"
         }
       ],
       "notes": ""
