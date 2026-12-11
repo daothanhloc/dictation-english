@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-11",
     "total_patterns_tracked": 81,
     "language": "English"
   },
@@ -103,27 +103,15 @@
       "subcategory": "articles",
       "description": "",
       "severity": "moderate",
-      "frequency": 20,
+      "frequency": 22,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-10",
-      "last_occurred": "2026-12-10",
-      "next_review": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 20,
+      "consecutive_incorrect": 22,
       "examples": [
-        {
-          "incorrect": "run the Scrum / At the begin of sprint / in planning meeting / the better ratio / charts in dashboard / into next sprint",
-          "correct": "use Scrum / at the beginning of each sprint / in the planning meeting / a better ratio / charts on the dashboard / to the next sprint",
-          "context": "Speaking: sprint planning",
-          "date": "2026-12-03"
-        },
-        {
-          "incorrect": "give you 10% discount / Slowing down of the system / the automated tests",
-          "correct": "a 10% discount / The system slowdown / automated tests",
-          "context": "Translations",
-          "date": "2026-12-07"
-        },
         {
           "incorrect": "on-call engineer / pros and cons / by AI assistant / Engineer lead",
           "correct": "the on-call engineer / the pros and cons / by an AI assistant / Our engineering lead",
@@ -141,6 +129,18 @@
           "correct": "I'm so sorry for the late reply",
           "context": "singular countable noun needs determiner",
           "date": "2026-12-10"
+        },
+        {
+          "incorrect": "a 100% discount on support fee next month / 8 minutes after deployment",
+          "correct": "on next month's support fee / 8 minutes after the deployment",
+          "context": "Review 1-2: client compensation, incident timeline",
+          "date": "2026-12-11"
+        },
+        {
+          "incorrect": "sorry about late replying / give 20% discount on next invoice",
+          "correct": "sorry about the late reply / give you a 20% discount on your next invoice",
+          "context": "Reviews 19-20",
+          "date": "2026-12-11"
         }
       ],
       "notes": "Fixed on the dashboard / to the next sprint in the final turn"
@@ -150,27 +150,15 @@
       "subcategory": "common_words",
       "description": "",
       "severity": "minor",
-      "frequency": 13,
+      "frequency": 15,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 13,
+      "consecutive_incorrect": 15,
       "examples": [
-        {
-          "incorrect": "If I ware",
-          "correct": "If I were",
-          "context": "Speaking Q3",
-          "date": "2026-12-02"
-        },
-        {
-          "incorrect": "intesterd",
-          "correct": "interested",
-          "context": "Gap fill -ed/-ful",
-          "date": "2026-12-03"
-        },
         {
           "incorrect": "we can't adjust add it / doesn't finish every",
           "correct": "we can add it / doesn't finish everything",
@@ -188,6 +176,18 @@
           "correct": "after the coffee break",
           "context": "Review 2; 2nd day in a row",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "happend",
+          "correct": "happened",
+          "context": "Review 12 explanation",
+          "date": "2026-12-11"
+        },
+        {
+          "incorrect": "Thank your / understading / testsed",
+          "correct": "Thank you / understanding / tested",
+          "context": "Fast-typing slips in retypes",
+          "date": "2026-12-11"
         }
       ],
       "notes": "can't reversed the meaning"
@@ -220,21 +220,15 @@
       "subcategory": "passive_voice",
       "description": "",
       "severity": "minor",
-      "frequency": 10,
+      "frequency": 11,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 10,
+      "consecutive_incorrect": 11,
       "examples": [
-        {
-          "incorrect": "the project will be delay",
-          "correct": "the project will be delayed",
-          "context": "future passive will be + -ed; correct 'will be released' earlier in the same session",
-          "date": "2026-11-20"
-        },
         {
           "incorrect": "The rest will be deliver later",
           "correct": "The rest will be delivered",
@@ -258,6 +252,12 @@
           "correct": "The bug has now been fixed",
           "context": "Rewrite; 'been' dropped in present perfect passive (correct in first draft)",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "have to release (changes) / hasn't been fix",
+          "correct": "have to be released / hasn't been fixed",
+          "context": "Review 5 and 8: 'been' now present but -ed dropped",
+          "date": "2026-12-11"
         }
       ],
       "notes": "Retype correct"
@@ -325,21 +325,15 @@
       "subcategory": "sentence_boundaries",
       "description": "",
       "severity": "moderate",
-      "frequency": 8,
+      "frequency": 9,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 8,
+      "consecutive_incorrect": 9,
       "examples": [
-        {
-          "incorrect": "Our web UI is cumbersome, that was demonstrated by feedback from users.",
-          "correct": "Users say our web UI is cumbersome because it takes too many clicks to finish a simple task.",
-          "context": "Use 'cumbersome' in a sentence",
-          "date": "2026-11-21"
-        },
         {
           "incorrect": "If you're busy, so we can postpone the meeting.",
           "correct": "If you're busy, we can postpone the meeting.",
@@ -363,6 +357,12 @@
           "correct": "The feature will be released on Wednesday, 10 December. Before then, ...",
           "context": "Client delay email",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "After checking the logs, but we found a memory leak. / ...every currency, final the large...",
+          "correct": "After checking the logs, we found a memory leak.",
+          "context": "Review 9: 'but' after opening phrase (Vietnamese 'thi' transfer); review 5 comma splice",
+          "date": "2026-12-11"
         }
       ],
       "notes": "also a fragment"
@@ -401,21 +401,15 @@
       "subcategory": "articles",
       "description": "",
       "severity": "minor",
-      "frequency": 5,
+      "frequency": 6,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-03",
-      "last_occurred": "2026-12-03",
-      "next_review": "2026-12-04",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "consecutive_incorrect": 6,
       "examples": [
-        {
-          "incorrect": "our Friday's meeting",
-          "correct": "our Friday meeting / Friday's meeting",
-          "context": "only one determiner before a noun",
-          "date": "2026-11-15"
-        },
         {
           "incorrect": "The Monday's meeting is cancelled",
           "correct": "Our Monday meeting has been cancelled / Monday's meeting",
@@ -439,6 +433,12 @@
           "correct": "Please read my report before our Friday meeting.",
           "context": "Error spotting",
           "date": "2026-12-03"
+        },
+        {
+          "incorrect": "split them into the smaller user stories",
+          "correct": "split them into smaller user stories",
+          "context": "Review 18: unnecessary 'the' with new/general plural noun",
+          "date": "2026-12-11"
         }
       ],
       "notes": "Fixed 'our Friday's' but kept 'the my'; retype correct"
@@ -471,21 +471,15 @@
       "subcategory": "task_completion",
       "description": "",
       "severity": "moderate",
-      "frequency": 18,
+      "frequency": 19,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-10",
-      "last_occurred": "2026-12-10",
-      "next_review": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 18,
+      "consecutive_incorrect": 19,
       "examples": [
-        {
-          "incorrect": "Q2: no example given",
-          "correct": "Reason + example + improvement",
-          "context": "Speaking Q2",
-          "date": "2026-12-03"
-        },
         {
           "incorrect": "Apology b skipped; 'carefully' missing; second gap of 16b missing; client question 3 not answered",
           "correct": "Answer every part",
@@ -509,6 +503,12 @@
           "correct": "answer every part; keep key details",
           "context": "reviews 11 and 13",
           "date": "2026-12-10"
+        },
+        {
+          "incorrect": "shortcut answers 'add and' / dropped 'about', 'checkout page', 'updated'",
+          "correct": "answer every part in full, keep every detail",
+          "context": "Reviews 9, 13, 16, 20",
+          "date": "2026-12-11"
         }
       ],
       "notes": "Included in rewrite"
@@ -681,21 +681,15 @@
       "subcategory": "passive_voice",
       "description": "",
       "severity": "moderate",
-      "frequency": 6,
+      "frequency": 7,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 6,
+      "consecutive_incorrect": 7,
       "examples": [
-        {
-          "incorrect": "the same problem was happened again / We was noticed this problem",
-          "correct": "the same problem happened again / We noticed this problem",
-          "context": "passive only when the subject receives the action and the verb takes an object; happen has no object, and 'we' did the noticing",
-          "date": "2026-11-19"
-        },
         {
           "incorrect": "If any incident is happened",
           "correct": "If an incident happens",
@@ -719,6 +713,12 @@
           "correct": "The website has been slow since last night",
           "context": "Review 18; be + adjective, not passive",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "missed 'the app has been crashed'; changed correct 'was caused by' to 'caused by'",
+          "correct": "the app has crashed / The outage was caused by...",
+          "context": "Review 12: over-correction, rule half-learned (happen vs cause)",
+          "date": "2026-12-11"
         }
       ],
       "notes": "correct in review 9, slipped in present perfect"
@@ -1136,14 +1136,14 @@
       "subcategory": "countable_uncountable",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "Our automation testings",
@@ -1156,6 +1156,12 @@
           "correct": "during final testing",
           "context": "Client delay email",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "a final testing",
+          "correct": "final testing / a final test",
+          "context": "Review 17",
+          "date": "2026-12-11"
         }
       ],
       "notes": ""
@@ -1497,21 +1503,15 @@
       "subcategory": "word_order",
       "description": "",
       "severity": "moderate",
-      "frequency": 4,
+      "frequency": 6,
       "mastery_level": 0,
       "difficulty_score": 7,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 6,
       "examples": [
-        {
-          "incorrect": "Review code is mandatory before merge.",
-          "correct": "Code review is mandatory before merging.",
-          "context": "Translate with mandatory",
-          "date": "2026-11-27"
-        },
         {
           "incorrect": "Claude as agent coding",
           "correct": "Claude as a coding agent",
@@ -1529,6 +1529,18 @@
           "correct": "the server maintenance / the updated project timeline",
           "context": "Reviews 4, 17",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "project timeline (dropped 'updated')",
+          "correct": "the updated project timeline",
+          "context": "Review 20 c",
+          "date": "2026-12-11"
+        },
+        {
+          "incorrect": "The upgrade server will take about one hour.",
+          "correct": "The server upgrade will take about an hour. / It will take about an hour to upgrade the server.",
+          "context": "Review 3 (it_takes_time_to)",
+          "date": "2026-12-11"
         }
       ],
       "notes": "Fixed in rewrite"
@@ -1538,21 +1550,15 @@
       "subcategory": "sentence_structure",
       "description": "",
       "severity": "moderate",
-      "frequency": 6,
+      "frequency": 7,
       "mastery_level": 0,
       "difficulty_score": 6,
-      "last_seen": "2026-12-07",
-      "last_occurred": "2026-12-07",
-      "next_review": "2026-12-08",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 6,
+      "consecutive_incorrect": 7,
       "examples": [
-        {
-          "incorrect": "once incident happening",
-          "correct": "when an incident happens",
-          "context": "Translate 'khi có sự cố'",
-          "date": "2026-11-28"
-        },
         {
           "incorrect": "We estimated having 200 orders were affected.",
           "correct": "We estimate that about 200 orders were affected.",
@@ -1576,6 +1582,12 @@
           "correct": "Two reviewers reduce the risk of human error. / Our engineering lead is making a few changes to our workflow.",
           "context": "Reading Q5-Q6",
           "date": "2026-12-07"
+        },
+        {
+          "incorrect": "About 12,500 orders were affected, total value $1,250,000.",
+          "correct": "..., with a total value of $1,250,000.",
+          "context": "Review 8: note-style fragment",
+          "date": "2026-12-11"
         }
       ],
       "notes": "human error = fixed phrase"
@@ -1742,14 +1754,14 @@
       "subcategory": "word_choice",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 7,
-      "last_seen": "2026-12-02",
-      "last_occurred": "2026-12-02",
-      "next_review": "2026-12-03",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "we will do test for every update version",
@@ -1768,6 +1780,12 @@
           "correct": "the latest update / any update",
           "context": "Role-play",
           "date": "2026-12-02"
+        },
+        {
+          "incorrect": "From now, we will test every update by the automated tests.",
+          "correct": "From now on, we will test every update with automated tests.",
+          "context": "Review 5: verb 'test' fixed; 'From now on' and 'with' still slipping (same as Dec 2)",
+          "date": "2026-12-11"
         }
       ],
       "notes": "'update version' 4th and 5th time"
@@ -1777,14 +1795,14 @@
       "subcategory": "word_forms",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 7,
-      "last_seen": "2026-12-02",
-      "last_occurred": "2026-12-02",
-      "next_review": "2026-12-03",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "now I'm not stressful anymore",
@@ -1797,6 +1815,12 @@
           "correct": "The client seemed interested in our proposal.",
           "context": "Choose the word",
           "date": "2026-12-02"
+        },
+        {
+          "incorrect": "Release week used to be really stressed / I was disappointing",
+          "correct": "stressful / disappointed",
+          "context": "Review 6: feel (-ed) vs cause (-ful/-ing) swapped both ways",
+          "date": "2026-12-11"
         }
       ],
       "notes": "stressful and tired correct"
@@ -2055,14 +2079,14 @@
       "subcategory": "word_forms",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 6,
-      "last_seen": "2026-12-10",
-      "last_occurred": "2026-12-10",
-      "next_review": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "We use 2 week-sprint",
@@ -2081,6 +2105,12 @@
           "correct": "two-week sprints",
           "context": "number-noun adjective stays singular",
           "date": "2026-12-10"
+        },
+        {
+          "incorrect": "The sprint is two-week long.",
+          "correct": "Each sprint is two weeks long. / Each sprint lasts two weeks.",
+          "context": "Review 17: hyphenated form only before a noun",
+          "date": "2026-12-11"
         }
       ],
       "notes": "number + unit as adjective: hyphen, no -s"
@@ -2171,27 +2201,15 @@
       "subcategory": "plurals",
       "description": "",
       "severity": "moderate",
-      "frequency": 5,
+      "frequency": 7,
       "mastery_level": 0,
       "difficulty_score": 5,
-      "last_seen": "2026-12-10",
-      "last_occurred": "2026-12-10",
-      "next_review": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "consecutive_incorrect": 7,
       "examples": [
-        {
-          "incorrect": "a lot of big epic / use story point",
-          "correct": "a lot of big epics / use story points",
-          "context": "Speaking Q2-Q3",
-          "date": "2026-12-03"
-        },
-        {
-          "incorrect": "big-epic / Your user don't",
-          "correct": "big epics / Your users don't",
-          "context": "Gap fill, Slack reply retype",
-          "date": "2026-12-07"
-        },
         {
           "incorrect": "two reviewer",
           "correct": "two reviewers",
@@ -2209,6 +2227,18 @@
           "correct": "use story points",
           "context": "backlog translation",
           "date": "2026-12-10"
+        },
+        {
+          "incorrect": "US dollar payment",
+          "correct": "US dollar payments",
+          "context": "Review 3",
+          "date": "2026-12-11"
+        },
+        {
+          "incorrect": "We use story point to estimate.",
+          "correct": "We use story points to estimate.",
+          "context": "Review 17; 3rd time with 'story point'",
+          "date": "2026-12-11"
         }
       ],
       "notes": ""
@@ -2299,20 +2329,26 @@
       "subcategory": "prepositions",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 6,
-      "last_seen": "2026-12-07",
-      "last_occurred": "2026-12-07",
-      "next_review": "2026-12-08",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "On 8 minutes from 2:10 p.m. to 2:18 p.m. on-call engineer was alerted.",
           "correct": "The on-call engineer was alerted 8 minutes after the deployment.",
           "context": "Reading Q3",
           "date": "2026-12-07"
+        },
+        {
+          "incorrect": "received an alert in 8 minutes after deployment",
+          "correct": "received an alert 8 minutes after the deployment",
+          "context": "Review 2: duration + after, no 'in'",
+          "date": "2026-12-11"
         }
       ],
       "notes": "new"
@@ -2322,14 +2358,14 @@
       "subcategory": "tenses",
       "description": "",
       "severity": "minor",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 5,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "Because the tests only cover US dollar payments.",
@@ -2348,6 +2384,12 @@
           "correct": "...and the API was interrupted for 20 minutes",
           "context": "Review 10",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "The tests only check US dollar payment, so the bug affects Euro payments cases.",
+          "correct": "The tests only checked US dollar payments, but the bug affected Euro payments.",
+          "context": "Review 3: post-mortem for last Friday",
+          "date": "2026-12-11"
         }
       ],
       "notes": "new"
@@ -2380,20 +2422,26 @@
       "subcategory": "cohesion",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 6,
-      "last_seen": "2026-12-07",
-      "last_occurred": "2026-12-07",
-      "next_review": "2026-12-08",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "must be reviewed..., add test cases... and for large payment change will be released gradually, start from 5%",
           "correct": "must be reviewed..., we'll add tests..., and large payment changes will be released gradually, starting with 5%",
           "context": "Reading Q6 summary",
           "date": "2026-12-07"
+        },
+        {
+          "incorrect": "First all ... must be reviewed ... and we will add ..., final the large payment changes have to release gradually start with 5%",
+          "correct": "We will require ..., add ..., and release large payment changes gradually, starting with 5% of users.",
+          "context": "Review 5: action items list; also 'start with' repeated in retype",
+          "date": "2026-12-11"
         }
       ],
       "notes": "new"
@@ -2403,20 +2451,26 @@
       "subcategory": "fixed_phrases",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "Thank you for understanding",
           "correct": "Thank you for your understanding",
           "context": "Email closing; repeated in rewrite",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "Thank you for your patient and accepting the delay.",
+          "correct": "Thank you for your patience and understanding.",
+          "context": "Review 7: 'your' now present; adjective patient used instead of noun patience",
+          "date": "2026-12-11"
         }
       ],
       "notes": ""
@@ -2472,20 +2526,26 @@
       "subcategory": "word_form",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-11",
+      "last_occurred": "2026-12-11",
+      "next_review": "2026-12-12",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "the maintain server session",
           "correct": "the server maintenance",
           "context": "Review 17",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "your patient / the late replying / has been slowing",
+          "correct": "your patience / the late reply / has been slow",
+          "context": "Reviews 2, 7, 19",
+          "date": "2026-12-11"
         }
       ],
       "notes": ""

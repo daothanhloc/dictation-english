@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 29
+    "total_sessions": 31
   },
   "sessions": [
     {
@@ -1179,6 +1179,93 @@
       "notes": "Review session stopped early by learner (lost focus) after 13 exercises. 7/13 >= 7, avg 7.3. 55 due, 15 items rescheduled. Recurring: articles, multi-part answers, routine tense.",
       "achievements_earned": [],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-030",
+      "date": "2026-12-11",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.7,
+      "score_breakdown": {
+        "vocabulary": 1.0,
+        "grammar": 0.556,
+        "writing": 0.6
+      },
+      "topics_covered": [
+        "spaced review: 20 high-priority items",
+        "free (adj) vs waive / give for free",
+        "duration + after vs in vs within",
+        "past tense in post-mortems",
+        "parallel lists + ', starting with'",
+        "passive: happen vs cause",
+        "testing (uncountable) vs test",
+        "opening phrase + comma (no 'but')"
+      ],
+      "breakthroughs": [
+        "'I'm sorry to have to inform you that...' perfect (was 'I apologize when have to notify')",
+        "within vs after vs ago: within 12 minutes 10/10",
+        "used 'make up for' unprompted in review 1",
+        "'What do you think about using...' replaces 'How do you think'",
+        "turned event into noun ('The outage this morning was caused by') avoiding double main verb",
+        "sceptical recalled after 13 days"
+      ],
+      "focus_next_session": [
+        "passive: intransitive (happen, crash) vs transitive (cause, fix); always -ed after be/been",
+        "parallel lists and ', starting with' -ing modifier",
+        "past tense consistency in post-mortems; testing vs a test"
+      ],
+      "notes": "Completed full 20-item review. 14/20 >= 7 (70%), avg 7.55. First half avg 7.0, second half 8.1. Retypes all clean except 'start with' in parallel list. Over-corrected a correct passive (was caused by) - passive rule half-learned. 31 items still due.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-031",
+      "date": "2026-12-11",
+      "duration_minutes": 22,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "grammar": 0.857,
+        "vocabulary": 0.833,
+        "writing": 0.714
+      },
+      "topics_covered": [
+        "spaced review round 2: 20 high-priority items",
+        "because vs because of, instead vs instead of",
+        "since + present perfect, it takes time to",
+        "-ed vs -ful/-ing adjectives",
+        "Thank you for your patience and understanding",
+        "number format 12,500 / spelling doubling",
+        "sorry to hear vs sorry about",
+        "present simple routines, plurals, two-week vs two weeks"
+      ],
+      "breakthroughs": [
+        "sorry to hear (sympathy) vs sorry about (own fault) 10/10 - was critical error yesterday",
+        "At the beginning of each sprint, the team estimates - 4 fixes in one sentence",
+        "occurred / interrupted / splitting / planned all correct (were misspelled Dec 8)",
+        "maintenance / approval / response noun forms all correct",
+        "found all 5 plural errors in a paragraph unprompted"
+      ],
+      "focus_next_session": [
+        "-ed (feel) vs -ful/-ing (cause) adjectives",
+        "Thank you for your patience and understanding (noun after your)",
+        "noun forms after adjectives/articles: the late reply, your patience; story points plural"
+      ],
+      "notes": "Second review round today. 16/20 >= 7 (80%), avg 8.15. Difficulty raised for last 5 items, still 3/5 >= 7. Biggest miss: -ed vs -ful swapped both directions. Fast-typing typos in retypes. 11 items still due.",
+      "achievements_earned": [],
+      "streak_day": 2
     }
   ],
   "milestones": [
