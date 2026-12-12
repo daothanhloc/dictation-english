@@ -12,16 +12,16 @@
     "timeline": "3 months (requested); realistic estimate ~67 months at 15 min/day"
   },
   "profile_created": "2026-11-14",
-  "last_updated": "2026-12-11",
-  "current_streak_days": 2,
-  "total_sessions": 31,
-  "total_study_minutes": 672,
+  "last_updated": "2026-12-12",
+  "current_streak_days": 3,
+  "total_sessions": 33,
+  "total_study_minutes": 712,
   "skills": {
     "writing": {
       "current_level": 1,
-      "confidence": 68,
-      "last_practiced": "2026-12-11",
-      "total_practice_time": 151
+      "confidence": 55,
+      "last_practiced": "2026-12-12",
+      "total_practice_time": 155
     },
     "speaking": {
       "current_level": 1,
@@ -31,15 +31,15 @@
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 82,
-      "last_practiced": "2026-12-11",
-      "total_practice_time": 184
+      "confidence": 84,
+      "last_practiced": "2026-12-12",
+      "total_practice_time": 194
     },
     "reading": {
       "current_level": 1,
-      "confidence": 85,
-      "last_practiced": "2026-12-07",
-      "total_practice_time": 55
+      "confidence": 90,
+      "last_practiced": "2026-12-12",
+      "total_practice_time": 57
     },
     "listening": {
       "current_level": 0,
@@ -49,9 +49,9 @@
     },
     "grammar": {
       "current_level": 1,
-      "confidence": 68,
-      "last_practiced": "2026-12-11",
-      "total_practice_time": 215
+      "confidence": 55,
+      "last_practiced": "2026-12-12",
+      "total_practice_time": 239
     }
   },
   "focus_areas": [],

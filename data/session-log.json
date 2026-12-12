@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 31
+    "total_sessions": 33
   },
   "sessions": [
     {
@@ -1266,6 +1266,97 @@
       "notes": "Second review round today. 16/20 >= 7 (80%), avg 8.15. Difficulty raised for last 5 items, still 3/5 >= 7. Biggest miss: -ed vs -ful swapped both directions. Fast-typing typos in retypes. 11 items still due.",
       "achievements_earned": [],
       "streak_day": 2
+    },
+    {
+      "session_id": "session-032",
+      "date": "2026-12-12",
+      "duration_minutes": 22,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "reading",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.85,
+      "score_breakdown": {
+        "grammar": 0.812,
+        "vocabulary": 1.0,
+        "reading": 1.0,
+        "writing": 1.0
+      },
+      "topics_covered": [
+        "prepositions_of_time",
+        "subject_verb_agreement",
+        "transitive_verbs",
+        "passive_voice",
+        "comma_splice",
+        "context_inference",
+        "client_communication_phrases",
+        "noun_compounds",
+        "adjective_forms",
+        "tense_consistency"
+      ],
+      "breakthroughs": [
+        "Best review round so far: 187/200 points (93.5%), 17/20 items >= 9",
+        "adjective_ed_vs_ful fixed (stressful / stressed) after 3/10 yesterday",
+        "present_simple_for_routine and discount_on_preposition 10/10 after 7/10 yesterday",
+        "time interval sentence: 'alerted 8 minutes after the deployment' (was 'On 8 minutes from 2:10 to 2:18')",
+        "Reused 'to make up for' unprompted in translation"
+      ],
+      "focus_next_session": [
+        "at the end (of X) vs in the end",
+        "within minutes vs with (wrote 'with minutes' twice)",
+        "each/every + singular verb -s after editing a sentence"
+      ],
+      "notes": "Spaced review round 3, top 20 of 36 due items (16 remain). Accuracy 93.5% avg score; only 3 items below 8. Copying slips (hotfix, p.m., alerted, within) are the main remaining noise.",
+      "achievements_earned": [],
+      "streak_day": 3
+    },
+    {
+      "session_id": "session-033",
+      "date": "2026-12-12",
+      "duration_minutes": 18,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 16,
+      "accuracy": 0.5,
+      "score_breakdown": {
+        "grammar": 0.167,
+        "vocabulary": 0.778,
+        "writing": 0.0
+      },
+      "topics_covered": [
+        "word_choice",
+        "parallel_structure",
+        "email_closings",
+        "number_format",
+        "spelling_doubling",
+        "word_forms",
+        "adjective_prepositions",
+        "conjunctions",
+        "tech_incident_vocabulary"
+      ],
+      "breakthroughs": [
+        "Cleared the full due queue for the day (36 items across two rounds)",
+        "conjunction_so_vs_but 3/3 correct",
+        "Tech-incident vocab go unnoticed, rule out, human error all 10/10 on first review",
+        "postpone recalled instantly after 20 days",
+        "Active parallel list sentence retyped with no errors"
+      ],
+      "focus_next_session": [
+        "Number format: 25,000 / 2.5 (English comma vs period)",
+        "Verb to noun forms: analysis, decision (noun after the/a)",
+        "mishandle (mis- + handle) and Thank you for your understanding"
+      ],
+      "notes": "Spaced review round 4 (second of the day), remaining 16 due items. 114/160 points (71%), 8/16 items >= 8. Vocabulary strong (7/9); grammar patterns from yesterday's writing still fragile (word forms, number format, parallel lists). Typing slips persist.",
+      "achievements_earned": [],
+      "streak_day": 3
     }
   ],
   "milestones": [
