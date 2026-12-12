@@ -225,6 +225,106 @@ class UpdateDbSmokeTest(unittest.TestCase):
         proc = self._run({"date": "2026-04-24"})  # no session_id
         self.assertEqual(proc.returncode, 1)
 
+    def _seed_pattern(self, pid: str, sr_overrides: dict, mistake_overrides: dict = None):
+        """Add an error pattern to both mistakes-db and spaced-repetition."""
+        data = self.tmp / "data"
+        mistakes = json.loads((data / "mistakes-db.json").read_text())
+        mistakes["error_patterns"][pid] = {
+            "category": "grammar", "subcategory": "", "description": "",
+            "severity": "moderate", "frequency": 3, "mastery_level": 0,
+            "difficulty_score": 0.5, "last_seen": "2026-04-20",
+            "last_occurred": "2026-04-20", "next_review": "2026-04-21",
+            "consecutive_correct": 0, "consecutive_incorrect": 3,
+            "examples": [], "notes": "",
+            **(mistake_overrides or {}),
+        }
+        (data / "mistakes-db.json").write_text(json.dumps(mistakes))
+        sr = json.loads((data / "spaced-repetition.json").read_text())
+        sr["items"][pid] = {
+            "id": pid, "type": "error_pattern", "content": "x", "answer": "y",
+            "category": "grammar", "difficulty": "", "created_date": "2026-04-20",
+            "due_date": "2026-04-24", "interval_days": 6, "repetitions": 2,
+            "easiness_factor": 2.5, "consecutive_correct": 1,
+            "consecutive_incorrect": 0, "last_reviewed": "2026-04-18",
+            "last_quality": 4, "mastery_level": 1, "total_reviews": 2,
+            "priority": "high",
+            **sr_overrides,
+        }
+        (data / "spaced-repetition.json").write_text(json.dumps(sr))
+
+    def _load(self, name: str) -> dict:
+        return json.loads((self.tmp / "data" / name).read_text())
+
+    def test_correct_review_syncs_pattern_mastery_to_mistakes_db(self):
+        self._seed_pattern("word_order_omdat", {})
+        payload = dict(SESSION_PAYLOAD)
+        payload["errors"] = []
+        payload["review_results"] = [{"item_id": "word_order_omdat", "quality": 5}]
+        proc = self._run(payload)
+        self.assertEqual(proc.returncode, 0, msg=proc.stderr)
+
+        item = self._load("spaced-repetition.json")["items"]["word_order_omdat"]
+        pat = self._load("mistakes-db.json")["error_patterns"]["word_order_omdat"]
+        self.assertEqual(item["mastery_level"], 2)  # was 1, reps>=2 + q5 -> +1
+        self.assertEqual(pat["mastery_level"], item["mastery_level"])
+        self.assertEqual(pat["consecutive_correct"], item["consecutive_correct"])
+        self.assertEqual(pat["consecutive_incorrect"], 0)
+        self.assertEqual(pat["next_review"], item["due_date"])
+        self.assertEqual(pat["last_reviewed"], "2026-04-24")
+        # A correct review is not an occurrence of the mistake.
+        self.assertEqual(pat["frequency"], 3)
+        self.assertEqual(pat["last_seen"], "2026-04-20")
+
+    def test_failed_review_with_logged_error_does_not_double_count(self):
+        self._seed_pattern("word_order_omdat", {},
+                           {"consecutive_correct": 0, "consecutive_incorrect": 0})
+        payload = dict(SESSION_PAYLOAD)
+        payload["errors"] = [{
+            "pattern_id": "word_order_omdat", "category": "grammar",
+            "your_answer": "omdat ik ben moe", "correct_answer": "omdat ik moe ben",
+        }]
+        payload["review_results"] = [{"item_id": "word_order_omdat", "quality": 1}]
+        proc = self._run(payload)
+        self.assertEqual(proc.returncode, 0, msg=proc.stderr)
+
+        item = self._load("spaced-repetition.json")["items"]["word_order_omdat"]
+        pat = self._load("mistakes-db.json")["error_patterns"]["word_order_omdat"]
+        self.assertEqual(pat["consecutive_incorrect"], 1)
+        self.assertEqual(pat["consecutive_correct"], 0)
+        self.assertEqual(pat["frequency"], 4)
+        self.assertEqual(pat["next_review"], item["due_date"])
+
+    def test_unreviewed_patterns_backfill_mastery_from_sr(self):
+        # Historical drift: SR has mastery 3, mistakes-db still says 0.
+        self._seed_pattern("gerund_after_to",
+                           {"mastery_level": 3, "due_date": "2026-05-20",
+                            "interval_days": 30, "repetitions": 5,
+                            "consecutive_correct": 5})
+        proc = self._run(SESSION_PAYLOAD)
+        self.assertEqual(proc.returncode, 0, msg=proc.stderr)
+
+        pat = self._load("mistakes-db.json")["error_patterns"]["gerund_after_to"]
+        self.assertEqual(pat["mastery_level"], 3)
+        self.assertEqual(pat["next_review"], "2026-05-20")
+        # SR last_reviewed (04-18) predates the last occurrence (04-20), so the
+        # mistake is the newer evidence: counters are left alone.
+        self.assertEqual(pat["consecutive_incorrect"], 3)
+
+    def test_backfill_counters_when_review_is_newer_than_last_mistake(self):
+        self._seed_pattern("gerund_after_to",
+                           {"mastery_level": 3, "due_date": "2026-05-20",
+                            "repetitions": 5, "consecutive_correct": 5,
+                            "last_reviewed": "2026-04-22"},
+                           {"last_seen": "2026-04-10",
+                            "consecutive_incorrect": 4})
+        proc = self._run(SESSION_PAYLOAD)
+        self.assertEqual(proc.returncode, 0, msg=proc.stderr)
+
+        pat = self._load("mistakes-db.json")["error_patterns"]["gerund_after_to"]
+        self.assertEqual(pat["consecutive_correct"], 5)
+        self.assertEqual(pat["consecutive_incorrect"], 0)
+        self.assertEqual(pat["last_reviewed"], "2026-04-22")
+
     def test_same_day_does_not_bump_streak(self):
         # Profile last_updated = 2026-04-23; send a session on 2026-04-23.
         payload = dict(SESSION_PAYLOAD)

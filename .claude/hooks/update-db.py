@@ -495,6 +495,42 @@ def update_spaced_repetition(sr: dict, session: dict):
     sr["metadata"]["total_items_tracked"] = len(items)
 
 
+def sync_mistakes_from_sr(mistakes: dict, sr: dict, session: dict):
+    """Mirror review-driven state from spaced-repetition into mistakes-db.
+
+    Reviews only run SM-2 on spaced-repetition items, so without this the
+    matching error patterns keep mastery_level 0 and a stale next_review
+    forever. The SR item is the source of truth for mastery and scheduling;
+    it runs after update_spaced_repetition so it sees this session's reviews.
+
+    - mastery_level and next_review sync for every pattern with an SR item,
+      which also repairs drift from sessions recorded before this sync.
+    - Streak counters and last_reviewed sync when the SR review is the newest
+      evidence: the pattern was reviewed this session (SR already counted
+      that review, so copying rather than incrementing avoids double counting
+      when the same mistake is also listed in errors), or its last review is
+      strictly newer than its last occurrence. A mistake made after the last
+      review (e.g. in a free-practice session) is newer evidence, so its
+      counters are kept.
+    """
+    patterns = mistakes.get("error_patterns", {})
+    items = sr.get("items", {})
+    reviewed = {r["item_id"] for r in session.get("review_results", [])}
+
+    for pid, pat in patterns.items():
+        item = items.get(pid)
+        if item is None:
+            continue
+        pat["mastery_level"] = item.get("mastery_level", 0)
+        if item.get("due_date"):
+            pat["next_review"] = item["due_date"]
+        sr_last = item.get("last_reviewed") or ""
+        if pid in reviewed or sr_last > (pat.get("last_seen") or ""):
+            pat["consecutive_correct"] = item.get("consecutive_correct", 0)
+            pat["consecutive_incorrect"] = item.get("consecutive_incorrect", 0)
+            pat["last_reviewed"] = sr_last
+
+
 def update_session_log(log: dict, session: dict, streak: int):
     """Matches existing schema: skills_practiced (array), score_breakdown,
     topics_covered, breakthroughs, focus_next_session, achievements_earned."""
@@ -585,6 +621,7 @@ def main():
         update_mistakes_db(data["mistakes"], session)
         update_mastery_db(data["mastery"], session, data["progress"])
         update_spaced_repetition(data["sr"], session)
+        sync_mistakes_from_sr(data["mistakes"], data["sr"], session)
         streak = data["profile"].get("current_streak_days", 0)
         update_session_log(data["log"], session, streak)
     except Exception as e:

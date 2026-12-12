@@ -113,6 +113,11 @@ Everything else is optional; omitted fields do not update.
   mid-write cannot leave a half-written file.
 - Rebuilds `spaced-repetition.review_queue` from scratch each run — any manual
   edits there will be overwritten.
+- Syncs `mistakes-db.error_patterns` from the matching spaced-repetition item
+  (same id) on every run: `mastery_level` and `next_review` always;
+  `consecutive_correct/incorrect` and `last_reviewed` when the pattern was
+  reviewed this session or its last review is newer than its `last_seen`.
+  Spaced repetition is the source of truth for review-driven state.
 
 ### Exit codes
 - `0` success
