@@ -103,21 +103,15 @@
       "subcategory": "articles",
       "description": "",
       "severity": "moderate",
-      "frequency": 22,
+      "frequency": 23,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-11",
-      "last_occurred": "2026-12-11",
-      "next_review": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "last_occurred": "2026-12-12",
+      "next_review": "2026-12-13",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 22,
+      "consecutive_incorrect": 23,
       "examples": [
-        {
-          "incorrect": "on-call engineer / pros and cons / by AI assistant / Engineer lead",
-          "correct": "the on-call engineer / the pros and cons / by an AI assistant / Our engineering lead",
-          "context": "Reading Q3, Q5, Q6",
-          "date": "2026-12-07"
-        },
         {
           "incorrect": "join daily stand up meeting",
           "correct": "attend the daily stand-up meeting",
@@ -141,6 +135,12 @@
           "correct": "sorry about the late reply / give you a 20% discount on your next invoice",
           "context": "Reviews 19-20",
           "date": "2026-12-11"
+        },
+        {
+          "incorrect": "I'm a AI Engineer / for AI agent / building agent / deliver product",
+          "correct": "I'm an AI engineer / for the AI agent / building an agent / deliver the product",
+          "context": "a vs an before vowel sound; missing article with singular countable nouns",
+          "date": "2026-12-12"
         }
       ],
       "notes": "Fixed on the dashboard / to the next sprint in the final turn"
@@ -471,21 +471,15 @@
       "subcategory": "task_completion",
       "description": "",
       "severity": "moderate",
-      "frequency": 19,
+      "frequency": 20,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-11",
-      "last_occurred": "2026-12-11",
-      "next_review": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "last_occurred": "2026-12-12",
+      "next_review": "2026-12-13",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 19,
+      "consecutive_incorrect": 20,
       "examples": [
-        {
-          "incorrect": "Apology b skipped; 'carefully' missing; second gap of 16b missing; client question 3 not answered",
-          "correct": "Answer every part",
-          "context": "Reviews 3, 13, 16, 19",
-          "date": "2026-12-07"
-        },
         {
           "incorrect": "a F b F c T (no corrections)",
           "correct": "a F (only euro payments) b F (the tests passed) c T",
@@ -509,6 +503,12 @@
           "correct": "answer every part in full, keep every detail",
           "context": "Reviews 9, 13, 16, 20",
           "date": "2026-12-11"
+        },
+        {
+          "incorrect": "Answered the cause of the delay but not 'how can I be sure it won't slip again?'",
+          "correct": "Answer both questions: cause + reassurance (progress updates, test plan in place)",
+          "context": "role-play client call, 2-part question",
+          "date": "2026-12-12"
         }
       ],
       "notes": "Included in rewrite"
@@ -757,14 +757,14 @@
       "subcategory": "verb_patterns",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-27",
-      "last_occurred": "2026-11-27",
-      "next_review": "2026-11-28",
+      "last_seen": "2026-12-12",
+      "last_occurred": "2026-12-12",
+      "next_review": "2026-12-13",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "worked hardly to support the customers complete their order",
@@ -783,6 +783,12 @@
           "correct": "to help customers complete their orders",
           "context": "Fix verb pattern",
           "date": "2026-11-27"
+        },
+        {
+          "incorrect": "help company can apply AI / help the department's members can share the common context",
+          "correct": "help companies apply AI / help team members share the same context",
+          "context": "help + person + bare verb, no 'can'; repeated in 2 consecutive answers",
+          "date": "2026-12-12"
         }
       ],
       "notes": "Kept 'support'; needs help + person + base verb"
@@ -2172,14 +2178,14 @@
       "subcategory": "conjunctions",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 6,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
-      "next_review": "2026-12-09",
+      "last_seen": "2026-12-12",
+      "last_occurred": "2026-12-12",
+      "next_review": "2026-12-13",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "because we have a lot of big epic so I want... / Because the CEO wants the PDF button soon, so we'll move...",
@@ -2192,6 +2198,12 @@
           "correct": "During final testing, we found a bug. The bug has now been fixed, but...",
           "context": "Client delay email (Ms. Tanaka)",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "Because the server setup is taking longer, so it will be one week late.",
+          "correct": "The server setup is taking longer than expected, so the launch will be one week late.",
+          "context": "Vietnamese 'vì... nên' transfer; use only one connector",
+          "date": "2026-12-12"
         }
       ],
       "notes": "Vietnamese vì... nên transfer; fixed in rewrite"
@@ -2741,19 +2753,25 @@
       "subcategory": "prepositions_time",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.4,
       "last_seen": "2026-12-12",
       "last_occurred": "2026-12-12",
       "next_review": "2026-12-13",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "a 10% discount on this month",
           "correct": "a 10% discount this month",
           "context": "no preposition before this/next/last + time; overgeneralized 'discount on'",
+          "date": "2026-12-12"
+        },
+        {
+          "incorrect": "We'll deliver on next Friday.",
+          "correct": "We'll deliver by next Friday.",
+          "context": "no preposition before this/next/last + time (same day as 'discount on this month')",
           "date": "2026-12-12"
         }
       ],

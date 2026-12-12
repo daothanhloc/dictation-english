@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 33
+    "total_sessions": 34
   },
   "sessions": [
     {
@@ -1355,6 +1355,41 @@
         "mishandle (mis- + handle) and Thank you for your understanding"
       ],
       "notes": "Spaced review round 4 (second of the day), remaining 16 due items. 114/160 points (71%), 8/16 items >= 8. Vocabulary strong (7/9); grammar patterns from yesterday's writing still fragile (word forms, number format, parallel lists). Typing slips persist.",
+      "achievements_earned": [],
+      "streak_day": 3
+    },
+    {
+      "session_id": "session-034",
+      "date": "2026-12-12",
+      "duration_minutes": 18,
+      "skills_practiced": [
+        "speaking"
+      ],
+      "command_used": "/fluent-speaking",
+      "exercises_completed": 8,
+      "accuracy": 0.875,
+      "score_breakdown": {
+        "speaking": 0.875
+      },
+      "topics_covered": [
+        "work_introduction",
+        "ai_engineering",
+        "project_description",
+        "technical_challenges",
+        "client_call_delay_roleplay"
+      ],
+      "breakthroughs": [
+        "Used 'I'm sorry to have to tell you...' naturally in role-play opening",
+        "'a 10% discount on this month's invoice' correct (missed in review earlier same day)",
+        "'Thank you for your patience and understanding' correct unprompted (missed twice in reviews)",
+        "Self-corrected 'more effective' to 'more effectively' within one turn",
+        "Explained a complex technical project (multi-user AI agent) clearly in English"
+      ],
+      "focus_next_session": [
+        "Speaking: client calls and stand-up updates (keep weekly, last gap was 9 days)",
+        "help + person + bare verb; because OR so (not both)"
+      ],
+      "notes": "First speaking session since 2026-12-03. 62/80 (78%), 7/8 clear. Communication strong; grammar slips mostly Vietnamese transfer (help...can, because...so, missing articles). Same-day review fixes transferred into free speech (discount on invoice, thank you for your understanding).",
       "achievements_earned": [],
       "streak_day": 3
     }
