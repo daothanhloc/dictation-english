@@ -154,10 +154,16 @@ class UpdateDbSmokeTest(unittest.TestCase):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def _run(self, payload: dict):
+        # Pin the data dir: an inherited CLAUDE_PROJECT_DIR (set inside Claude
+        # Code) would otherwise point the script at the real learner data.
+        env = {k: v for k, v in os.environ.items()
+               if k not in ("CLAUDE_PROJECT_DIR", "CLAUDE_PLUGIN_ROOT")}
+        env["FLUENT_DATA_DIR"] = str(self.tmp / "data")
         proc = subprocess.run(
             ["python3", str(SCRIPT)],
             input=json.dumps(payload).encode(),
             cwd=str(self.tmp),
+            env=env,
             capture_output=True,
         )
         return proc

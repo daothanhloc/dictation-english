@@ -30,9 +30,9 @@
         "hooks": [
           {
             "type": "command",
-            "description": "Display learner stats and check for due reviews",
+            "description": "Pull sessions from other devices, display learner stats and check for due reviews",
             "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/.claude/hooks/session-start.py\"",
-            "timeout": 10
+            "timeout": 20
           }
         ]
       }

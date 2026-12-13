@@ -9,6 +9,7 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from data_sync import sync_with_remote  # noqa: E402
 from fluent_paths import data_dir, force_utf8_io  # noqa: E402
 
 force_utf8_io()
@@ -22,6 +23,14 @@ def main():
         pass
 
     data = data_dir()
+
+    # Pull sessions recorded on other devices before showing any stats.
+    sync = sync_with_remote(data)
+    if sync.status == "pulled":
+        print(f"[Fluent] 🔄 {sync.message.capitalize()}")
+    elif sync.status not in ("skipped", "up_to_date"):
+        print(f"[Fluent] ⚠️ Sync: {sync.message}")
+
     profile_path = data / "learner-profile.json"
 
     if not profile_path.exists():

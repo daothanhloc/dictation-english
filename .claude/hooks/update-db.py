@@ -10,7 +10,12 @@ Usage:
 
 See docs/DB_SCRIPTS.md for the full input schema.
 
-Exit codes: 0=success, 1=validation error, 2=blocking/data error
+Before writing, pulls new sessions from the git upstream when that is safe
+(see data_sync.py). If this device's data is missing sessions recorded on
+another device and cannot be fast-forwarded, nothing is written (exit 3).
+
+Exit codes: 0=success, 1=validation error (incl. duplicate session_id),
+2=blocking/data error, 3=out of sync with the git remote
 """
 import copy
 import json
@@ -22,6 +27,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from data_sync import sync_with_remote  # noqa: E402
 from fluent_paths import ensure_data_dir, ensure_backups_dir, force_utf8_io  # noqa: E402
 
 force_utf8_io()
@@ -577,6 +583,12 @@ def update_session_log(log: dict, session: dict, streak: int):
     log.setdefault("metadata", {})["total_sessions"] = len(log["sessions"])
 
 
+def next_free_session_id(existing_ids: set) -> str:
+    """Smallest 'session-NNN' above every numbered id already logged."""
+    numbers = [int(m.group(1)) for sid in existing_ids if sid and (m := re.search(r"(\d+)", sid))]
+    return f"session-{max(numbers, default=0) + 1:03d}"
+
+
 # --- Main ---
 
 def main():
@@ -597,6 +609,17 @@ def main():
 
     session.setdefault("duration_minutes", 0)
 
+    # Build on the latest data from other devices. Refuse to write on top of a
+    # copy that is missing remote sessions: the result could not be merged.
+    sync = sync_with_remote(DATA_DIR)
+    if sync.unsafe_to_write:
+        print(f"[Fluent] Error: {sync.message}", file=sys.stderr)
+        print("[Fluent] No databases were modified. Keep this session report and re-run it once synced.",
+              file=sys.stderr)
+        sys.exit(3)
+    if sync.status in ("pulled", "offline"):
+        print(f"[Fluent] 🔄 Sync: {sync.message}")
+
     files = {
         "profile": DATA_DIR / "learner-profile.json",
         "progress": DATA_DIR / "progress-db.json",
@@ -611,6 +634,14 @@ def main():
     except Exception as e:
         print(f"[Fluent] Error loading databases: {e}", file=sys.stderr)
         sys.exit(2)
+
+    existing_ids = {s.get("session_id") for s in originals["log"].get("sessions", [])}
+    if session["session_id"] in existing_ids:
+        print(f"[Fluent] Error: session_id '{session['session_id']}' is already in the session log "
+              f"(it may have been recorded on another device). Use '{next_free_session_id(existing_ids)}' instead.",
+              file=sys.stderr)
+        print("[Fluent] No databases were modified.", file=sys.stderr)
+        sys.exit(1)
 
     # Work on deep copies so a mid-run exception leaves disk untouched.
     data = {k: copy.deepcopy(v) for k, v in originals.items()}

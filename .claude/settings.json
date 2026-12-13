@@ -30,9 +30,9 @@
         "hooks": [
           {
             "type": "command",
-            "description": "Display learner stats and check for due reviews",
+            "description": "Pull sessions from other devices, display learner stats and check for due reviews",
             "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/session-start.py",
-            "timeout": 10
+            "timeout": 20
           }
         ]
       }
@@ -76,6 +76,7 @@
       "SessionStart": {
         "trigger": "When Claude Code starts",
         "actions": [
+          "Pulls sessions recorded on other devices (fast-forward only, see data_sync.py)",
           "Displays welcome message with learner name",
           "Shows current language, level, and streak",
           "Checks for due reviews and alerts user"

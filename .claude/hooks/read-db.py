@@ -6,6 +6,9 @@ Loads all 6 learning databases and outputs a single JSON object to stdout.
 Usage:
     python3 .claude/hooks/read-db.py
 
+Before loading, pulls new sessions from the git upstream when that is safe
+(see data_sync.py); the outcome is reported in computed.sync.
+
 Exit codes: 0=success, 1=partial (some files missing), 2=critical error
 """
 import json
@@ -15,6 +18,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from data_sync import sync_with_remote  # noqa: E402
 from fluent_paths import data_dir, force_utf8_io  # noqa: E402
 
 force_utf8_io()
@@ -50,6 +54,10 @@ def next_session_id(sessions: list) -> str:
 
 
 def main():
+    sync = sync_with_remote(DATA_DIR)
+    if sync.status not in ("skipped", "up_to_date"):
+        print(f"[Fluent] 🔄 Sync: {sync.message}", file=sys.stderr)
+
     databases = {}
     missing = []
 
@@ -89,6 +97,7 @@ def main():
             "next_session_id": next_session_id(sessions),
             "streak_active": streak_active,
             "days_since_last_session": days_since,
+            "sync": sync.as_dict(),
         },
     }
 

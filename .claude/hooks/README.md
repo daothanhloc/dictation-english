@@ -62,14 +62,15 @@ Hooks ensure your learning data is:
 **Triggered:** When Claude Code starts a new session
 
 **What it does:**
-1. Checks if `data/learner-profile.json` exists
-2. If not found, prompts user to run `/fluent-setup`
-3. If found, displays:
+1. Pulls sessions recorded on other devices from the git upstream, fast-forward only (`data_sync.py`, see `docs/DB_SCRIPTS.md#multi-device-sync`), and warns if the data has diverged
+2. Checks if `data/learner-profile.json` exists
+3. If not found, prompts user to run `/fluent-setup`
+4. If found, displays:
    - Welcome message with learner's name
    - Target language and current/target level
    - Current streak
-4. Checks `spaced-repetition.json` for due reviews
-5. Alerts user if reviews are due today
+5. Checks `spaced-repetition.json` for due reviews
+6. Alerts user if reviews are due today
 
 **Example output (first time):**
 ```

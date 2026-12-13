@@ -32,7 +32,7 @@ python3 "${CLAUDE_PLUGIN_ROOT:-${CLAUDE_PROJECT_DIR:-.}}/.claude/hooks/update-db
 EOF
 ```
 
-Exit codes: `0` success, `1` validation error, `2` I/O error.
+Exit codes: `0` success, `1` validation error (incl. duplicate `session_id`), `2` I/O error, `3` out of sync with the git remote.
 
 ### 2. Fill the payload
 
@@ -135,10 +135,11 @@ EOF
 
 - **Call once per session, at the end.** The script rebuilds the review queue each run — partial updates risk inconsistency.
 - **Never hand-edit `spaced-repetition.review_queue`.** It's regenerated from scratch on every run.
-- **Same `session_id` replaces.** Sending the same ID twice overwrites the first call. Useful for corrections, dangerous if unintentional.
+- **Each `session_id` is recorded once.** A `session_id` already in the session log is rejected with exit `1`, and the error names the next free id. This also catches an id another device took first. To correct a recorded session, restore the `.backups/pre-update-<session_id>/` snapshot and re-run.
 - **Backups are automatic.** Written to `.backups/pre-update-<session_id>/` before any change. Check there to roll back.
 - **Exit code 1 means validation failed, no files touched.** Fix the payload and retry.
 - **Exit code 2 means I/O failure, no files touched.** Check disk space, permissions, then retry.
+- **Exit code 3 means another device recorded sessions this copy lacks, no files touched.** Keep the payload. Commit the local session, pull (resolve if diverged by rebuilding on the remote data), call `read-db.py` for a fresh `next_session_id`, then re-run. See `docs/DB_SCRIPTS.md#multi-device-sync`.
 
 ## Why This Matters
 

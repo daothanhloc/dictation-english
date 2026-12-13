@@ -37,10 +37,14 @@ Outputs a single JSON object:
     "due_review_items": ["vocab_dag", ...],
     "next_session_id": "session-005",
     "streak_active": true,
-    "days_since_last_session": 1
+    "days_since_last_session": 1,
+    "sync": { "status": "up_to_date", "message": "up to date with origin/main", "pulled_commits": 0 }
   }
 }
 ```
+
+Before loading, `read-db.py` pulls sessions recorded on other devices (see
+[Multi-device sync](#multi-device-sync)), so `next_session_id` accounts for them.
 
 Exit codes: `0` OK, `1` one or more files missing (partial result with
 `_warnings`), `2` critical error.
@@ -107,6 +111,11 @@ EOF
 Everything else is optional; omitted fields do not update.
 
 ### Side effects
+- First syncs with the git remote (see [Multi-device sync](#multi-device-sync)).
+  If this copy is missing sessions from another device and cannot be
+  fast-forwarded, it exits `3` without writing anything.
+- Rejects a `session_id` that is already in the session log (exit `1`) and
+  names the next free id, so two devices can never record the same id.
 - Backs up `data/*.json` to `.backups/pre-update-<session_id>/` *before*
   writing.
 - Writes each JSON file via a `.tmp` + `fsync` + `rename` pattern so a crash
@@ -121,8 +130,35 @@ Everything else is optional; omitted fields do not update.
 
 ### Exit codes
 - `0` success
-- `1` validation error (bad/missing JSON, missing required field)
+- `1` validation error (bad/missing JSON, missing required field, duplicate
+  `session_id`)
 - `2` I/O or logic error (full traceback on stderr; no files were modified)
+- `3` out of sync with the git remote (no files were modified; keep the
+  session report, reconcile, then re-run it with a fresh `next_session_id`)
+
+## Multi-device sync
+
+When the data directory is inside a git clone whose branch tracks an upstream
+(for example, one learner practicing on a laptop and a desktop through the same
+GitHub repo), `.claude/hooks/data_sync.py` keeps the devices in step.
+It runs at Claude Code startup (`session-start.py`), in `read-db.py`, and in
+`update-db.py`.
+
+It only ever fast-forwards: it never merges, rebases, stashes or discards.
+Possible outcomes, reported in `computed.sync.status`:
+
+| Status | Meaning | Effect on `update-db.py` |
+|--------|---------|--------------------------|
+| `up_to_date` | Nothing new on the remote | writes |
+| `pulled` | Fast-forwarded to the remote's new sessions | writes |
+| `ahead` | Local commits not pushed yet | writes (push soon) |
+| `offline` | Fetch failed or timed out | writes, with a warning |
+| `skipped` | Not a git clone, no upstream, or `FLUENT_NO_SYNC=1` | writes |
+| `blocked` | Remote has new sessions, but uncommitted local data changes touch the same files | exits `3` |
+| `diverged` | Both sides have commits the other lacks | exits `3` |
+
+To avoid `blocked`/`diverged`, commit and push each session before practicing
+on another device.
 
 ## Data model notes
 
