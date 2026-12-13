@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 34
+    "total_sessions": 35
   },
   "sessions": [
     {
@@ -1392,6 +1392,44 @@
       "notes": "First speaking session since 2026-12-03. 62/80 (78%), 7/8 clear. Communication strong; grammar slips mostly Vietnamese transfer (help...can, because...so, missing articles). Same-day review fixes transferred into free speech (discount on invoice, thank you for your understanding).",
       "achievements_earned": [],
       "streak_day": 3
+    },
+    {
+      "session_id": "session-035",
+      "date": "2026-12-13",
+      "duration_minutes": 22,
+      "skills_practiced": [
+        "vocabulary",
+        "grammar",
+        "writing"
+      ],
+      "command_used": "/fluent-learn",
+      "exercises_completed": 9,
+      "accuracy": 0.556,
+      "score_breakdown": {
+        "vocabulary": 1.0,
+        "grammar": 0.667,
+        "writing": 0.25
+      },
+      "topics_covered": [
+        "articles",
+        "multi_part_answers",
+        "workplace_emails",
+        "stand_up_updates"
+      ],
+      "breakthroughs": [
+        "Answered all parts of multi-part questions in 4/4 writing tasks (top weak pattern #2)",
+        "Correct zero article with uncountable/general plural (good documentation, new developers) and 'an hour'",
+        "Applied 'version 2.0' with no article right after correction; used 'satisfied with' correctly unprompted"
+      ],
+      "focus_next_session": [
+        "Articles with singular countable nouns in free writing (an AI agent, an Excel export feature)",
+        "Possessive time phrases: next/this/last week's",
+        "No comma splices; 'it includes' not 'is include'",
+        "need/ask/tell + object + to-infinitive"
+      ],
+      "notes": "Adaptive mix (/fluent-learn option 6). Avg score 8.0/10 across 9 exercises (5 fully correct). Articles fine in controlled gap-fills (Ex4 10/10, Ex5 9/10) but drop in free writing. Multi-part answering strong. Repeated 'week's meeting' error right after correcting it.",
+      "achievements_earned": [],
+      "streak_day": 4
     }
   ],
   "milestones": [
