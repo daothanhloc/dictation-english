@@ -153,27 +153,15 @@
       "subcategory": "common_words",
       "description": "",
       "severity": "minor",
-      "frequency": 17,
+      "frequency": 19,
       "mastery_level": 1,
       "difficulty_score": 0.4,
-      "last_seen": "2026-12-12",
-      "last_occurred": "2026-12-12",
+      "last_seen": "2026-12-13",
+      "last_occurred": "2026-12-13",
       "next_review": "2027-01-14",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 17,
+      "consecutive_incorrect": 19,
       "examples": [
-        {
-          "incorrect": "after the coffee brake",
-          "correct": "after the coffee break",
-          "context": "Review 2; 2nd day in a row",
-          "date": "2026-12-08"
-        },
-        {
-          "incorrect": "happend",
-          "correct": "happened",
-          "context": "Review 12 explanation",
-          "date": "2026-12-11"
-        },
         {
           "incorrect": "Thank your / understading / testsed",
           "correct": "Thank you / understanding / tested",
@@ -191,6 +179,18 @@
           "correct": "one hour / the release / About",
           "context": "copying/typing slips",
           "date": "2026-12-12"
+        },
+        {
+          "incorrect": "maintanance",
+          "correct": "maintenance",
+          "context": "Review 10; word form correct",
+          "date": "2026-12-13"
+        },
+        {
+          "incorrect": "forwad / assummed / staring (for starting)",
+          "correct": "forward / assumed / starting",
+          "context": "Reviews 3 and 6",
+          "date": "2026-12-13"
         }
       ],
       "notes": "can't reversed the meaning"
@@ -273,12 +273,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 2,
-      "mastery_level": 2,
+      "mastery_level": 3,
       "difficulty_score": 0.6,
       "last_seen": "2026-11-16",
       "last_occurred": "2026-11-16",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 3,
+      "next_review": "2027-01-21",
+      "consecutive_correct": 4,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -295,7 +295,7 @@
         }
       ],
       "notes": "Avoidance strategy: also used 'hope to' for 'look forward to' and 'don't agree with' for 'not satisfied with'.",
-      "last_reviewed": "2026-11-28"
+      "last_reviewed": "2026-12-13"
     },
     "copula_be_omission": {
       "category": "grammar",
@@ -332,27 +332,15 @@
       "subcategory": "sentence_boundaries",
       "description": "",
       "severity": "moderate",
-      "frequency": 10,
+      "frequency": 12,
       "mastery_level": 1,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-13",
       "last_occurred": "2026-12-13",
       "next_review": "2026-12-18",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 10,
+      "consecutive_incorrect": 12,
       "examples": [
-        {
-          "incorrect": "In my opinion, to ship the production-grade code. Engineers who use AI tools...",
-          "correct": "In my opinion, to ship production-grade code, engineers who use AI tools...",
-          "context": "Speaking Q2",
-          "date": "2026-12-02"
-        },
-        {
-          "incorrect": "The website was slow from last night, we'll upgrade... / After noticing the slowdown in the dashboard loading. We fixed it",
-          "correct": "Full stop between sentences; comma after an opening phrase",
-          "context": "Translation, Slack reply",
-          "date": "2026-12-07"
-        },
         {
           "incorrect": "The release will be on Wednesday, 10 December, before that can we have...",
           "correct": "The feature will be released on Wednesday, 10 December. Before then, ...",
@@ -369,6 +357,18 @@
           "incorrect": "on Dec 20th, this version is include",
           "correct": "on 20 December, and it includes",
           "context": "two clauses joined by comma only",
+          "date": "2026-12-13"
+        },
+        {
+          "incorrect": "The workflow is cumbersome, it take more than 10 steps to get a request done.",
+          "correct": "The workflow is cumbersome because it takes more than 10 steps to get a request done.",
+          "context": "Review 2 (vocab_cumbersome sentence)",
+          "date": "2026-12-13"
+        },
+        {
+          "incorrect": "We checked the logs carefully, the outage only occurred in the Singapore region.",
+          "correct": "We checked the logs carefully and found that the outage only occurred in the Singapore region.",
+          "context": "Review 1; merged two correct sentences with a comma while fixing passive",
           "date": "2026-12-13"
         }
       ],
@@ -409,21 +409,15 @@
       "subcategory": "articles",
       "description": "",
       "severity": "minor",
-      "frequency": 6,
+      "frequency": 7,
       "mastery_level": 2,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-11",
-      "last_occurred": "2026-12-11",
+      "last_seen": "2026-12-13",
+      "last_occurred": "2026-12-13",
       "next_review": "2026-12-14",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 6,
+      "consecutive_incorrect": 7,
       "examples": [
-        {
-          "incorrect": "The Monday's meeting is cancelled",
-          "correct": "Our Monday meeting has been cancelled / Monday's meeting",
-          "context": "the + possessive 's cannot combine",
-          "date": "2026-11-16"
-        },
         {
           "incorrect": "the our payment system",
           "correct": "our payment system",
@@ -447,6 +441,12 @@
           "correct": "split them into smaller user stories",
           "context": "Review 18: unnecessary 'the' with new/general plural noun",
           "date": "2026-12-11"
+        },
+        {
+          "incorrect": "The our login system won't accept password login",
+          "correct": "Our login system will no longer accept password logins",
+          "context": "Review 11 email to partner",
+          "date": "2026-12-13"
         }
       ],
       "notes": "Fixed 'our Friday's' but kept 'the my'; retype correct"
@@ -480,21 +480,15 @@
       "subcategory": "task_completion",
       "description": "",
       "severity": "moderate",
-      "frequency": 20,
+      "frequency": 21,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-12",
-      "last_occurred": "2026-12-12",
+      "last_seen": "2026-12-13",
+      "last_occurred": "2026-12-13",
       "next_review": "2026-12-14",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 20,
+      "consecutive_incorrect": 21,
       "examples": [
-        {
-          "incorrect": "a F b F c T (no corrections)",
-          "correct": "a F (only euro payments) b F (the tests passed) c T",
-          "context": "Reading Q1 true/false",
-          "date": "2026-12-07"
-        },
         {
           "incorrect": "(part 2: bug details missing)",
           "correct": "when a report contained more than 10,000 orders, some rows were missing from the exported file",
@@ -518,6 +512,12 @@
           "correct": "Answer both questions: cause + reassurance (progress updates, test plan in place)",
           "context": "role-play client call, 2-part question",
           "date": "2026-12-12"
+        },
+        {
+          "incorrect": "We estimate about 100 of your customers were affected.",
+          "correct": "We estimate that about 100 of your customers were affected, and we have collected their order details.",
+          "context": "Review 18; dropped second clause of the rewrite",
+          "date": "2026-12-13"
         }
       ],
       "notes": "Included in rewrite"
@@ -557,27 +557,15 @@
       "subcategory": "agreement",
       "description": "",
       "severity": "moderate",
-      "frequency": 8,
+      "frequency": 10,
       "mastery_level": 2,
       "difficulty_score": 0.4,
-      "last_seen": "2026-12-08",
-      "last_occurred": "2026-12-08",
+      "last_seen": "2026-12-13",
+      "last_occurred": "2026-12-13",
       "next_review": "2026-12-19",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 8,
+      "consecutive_incorrect": 10,
       "examples": [
-        {
-          "incorrect": "any update have to pass it",
-          "correct": "every update has to pass it",
-          "context": "Integration email",
-          "date": "2026-11-27"
-        },
-        {
-          "incorrect": "my team member ship things too fast",
-          "correct": "my teammates ship things too fast",
-          "context": "Speaking Q1",
-          "date": "2026-12-02"
-        },
         {
           "incorrect": "everyone think / my team need / tasks ... it's not important / After Lan send",
           "correct": "everyone thinks / my team needs / they're not urgent / After Lan sends",
@@ -595,6 +583,18 @@
           "correct": "when a deadline is approaching",
           "context": "Review 16",
           "date": "2026-12-08"
+        },
+        {
+          "incorrect": "it take more than 10 steps",
+          "correct": "it takes more than 10 steps",
+          "context": "Review 2; third-person -s dropped",
+          "date": "2026-12-13"
+        },
+        {
+          "incorrect": "every developer demo their work",
+          "correct": "every developer demos their work",
+          "context": "Review 19; fixed nouns after each/every but missed singular verb",
+          "date": "2026-12-13"
         }
       ],
       "notes": "third-person -s and plural pronoun"
@@ -635,12 +635,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 3,
-      "mastery_level": 2,
+      "mastery_level": 3,
       "difficulty_score": 0.6,
       "last_seen": "2026-11-20",
       "last_occurred": "2026-11-20",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 3,
+      "next_review": "2027-01-04",
+      "consecutive_correct": 4,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -663,7 +663,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-02"
+      "last_reviewed": "2026-12-13"
     },
     "duration_for_vs_in": {
       "category": "grammar",
@@ -695,12 +695,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 7,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-11",
       "last_occurred": "2026-12-11",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-19",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -735,7 +735,7 @@
         }
       ],
       "notes": "correct in review 9, slipped in present perfect",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-13"
     },
     "hard_vs_hardly": {
       "category": "vocabulary",
@@ -1168,12 +1168,12 @@
       "description": "",
       "severity": "minor",
       "frequency": 3,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 0.3,
       "last_seen": "2026-12-11",
       "last_occurred": "2026-12-11",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-19",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -1196,7 +1196,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-13"
     },
     "suggestion_how_about_ing": {
       "category": "vocabulary",
@@ -1478,8 +1478,8 @@
       "last_seen": "2026-12-13",
       "last_occurred": "2026-12-13",
       "next_review": "2026-12-14",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "could you guide your client can login by google?",
@@ -1550,21 +1550,15 @@
       "subcategory": "word_order",
       "description": "",
       "severity": "moderate",
-      "frequency": 6,
+      "frequency": 7,
       "mastery_level": 2,
       "difficulty_score": 7,
-      "last_seen": "2026-12-11",
-      "last_occurred": "2026-12-11",
+      "last_seen": "2026-12-13",
+      "last_occurred": "2026-12-13",
       "next_review": "2026-12-18",
-      "consecutive_correct": 2,
-      "consecutive_incorrect": 0,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
       "examples": [
-        {
-          "incorrect": "Claude as agent coding",
-          "correct": "Claude as a coding agent",
-          "context": "Speaking Q1",
-          "date": "2026-12-02"
-        },
         {
           "incorrect": "the new feature export-to-Excel",
           "correct": "the new export-to-Excel feature",
@@ -1588,6 +1582,12 @@
           "correct": "The server upgrade will take about an hour. / It will take about an hour to upgrade the server.",
           "context": "Review 3 (it_takes_time_to)",
           "date": "2026-12-11"
+        },
+        {
+          "incorrect": "the last week incident",
+          "correct": "last week's incident",
+          "context": "Review 8; time expression modifying noun needs possessive 's",
+          "date": "2026-12-13"
         }
       ],
       "notes": "Fixed in rewrite",
@@ -1604,8 +1604,8 @@
       "last_seen": "2026-12-13",
       "last_occurred": "2026-12-13",
       "next_review": "2026-12-14",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "If don't has AI they also can build this feature by their own. / After that, ask co-worker...",
@@ -1850,12 +1850,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 3,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 7,
       "last_seen": "2026-12-11",
       "last_occurred": "2026-12-11",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-19",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -1878,7 +1878,7 @@
         }
       ],
       "notes": "stressful and tired correct",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-13"
     },
     "word_confusion_last_latest": {
       "category": "vocabulary",
@@ -1976,12 +1976,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 1,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 6,
       "last_seen": "2026-12-02",
       "last_occurred": "2026-12-02",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 2,
+      "next_review": "2026-12-30",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -1992,7 +1992,7 @@
         }
       ],
       "notes": "need + to; fundamentals in",
-      "last_reviewed": "2026-12-07"
+      "last_reviewed": "2026-12-13"
     },
     "adverb_position_before_object": {
       "category": "grammar",
@@ -2036,12 +2036,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 1,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 6,
       "last_seen": "2026-12-02",
       "last_occurred": "2026-12-02",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 2,
+      "next_review": "2026-12-27",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2052,7 +2052,7 @@
         }
       ],
       "notes": "Join with ', which' instead of new sentence with 'That'",
-      "last_reviewed": "2026-12-07"
+      "last_reviewed": "2026-12-13"
     },
     "apology_sorry_to_hear_vs_sorry_about": {
       "category": "vocabulary",
@@ -2273,21 +2273,15 @@
       "subcategory": "plurals",
       "description": "",
       "severity": "moderate",
-      "frequency": 7,
+      "frequency": 8,
       "mastery_level": 1,
       "difficulty_score": 5,
-      "last_seen": "2026-12-11",
-      "last_occurred": "2026-12-11",
+      "last_seen": "2026-12-13",
+      "last_occurred": "2026-12-13",
       "next_review": "2026-12-17",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 7,
+      "consecutive_incorrect": 8,
       "examples": [
-        {
-          "incorrect": "two reviewer",
-          "correct": "two reviewers",
-          "context": "Reading Q5",
-          "date": "2026-12-07"
-        },
         {
           "incorrect": "The employee can work remotely on Friday",
           "correct": "Employees can work remotely on Fridays",
@@ -2311,6 +2305,12 @@
           "correct": "We use story points to estimate.",
           "context": "Review 17; 3rd time with 'story point'",
           "date": "2026-12-11"
+        },
+        {
+          "incorrect": "review all config change ... release big change",
+          "correct": "every config change ... roll out big releases",
+          "context": "Review 3 parallel list",
+          "date": "2026-12-13"
         }
       ],
       "notes": ""
@@ -2379,9 +2379,9 @@
       "difficulty_score": 6,
       "last_seen": "2026-12-12",
       "last_occurred": "2026-12-12",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "next_review": "2026-12-14",
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "in the beginning of the sprint ... in the end",
@@ -2402,7 +2402,8 @@
           "date": "2026-12-12"
         }
       ],
-      "notes": "new; in the end = finally"
+      "notes": "new; in the end = finally",
+      "last_reviewed": "2026-12-13"
     },
     "time_preposition_after_later": {
       "category": "grammar",
@@ -2410,12 +2411,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 2,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 6,
       "last_seen": "2026-12-11",
       "last_occurred": "2026-12-11",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-19",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2432,7 +2433,7 @@
         }
       ],
       "notes": "new",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-13"
     },
     "tense_consistency_past_narrative": {
       "category": "grammar",
@@ -2440,12 +2441,12 @@
       "description": "",
       "severity": "minor",
       "frequency": 4,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 5,
       "last_seen": "2026-12-11",
       "last_occurred": "2026-12-11",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-19",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2474,7 +2475,7 @@
         }
       ],
       "notes": "new",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-13"
     },
     "word_confusion_uncovered_huge": {
       "category": "vocabulary",
@@ -2510,14 +2511,14 @@
       "subcategory": "cohesion",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 6,
-      "last_seen": "2026-12-12",
-      "last_occurred": "2026-12-12",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "last_seen": "2026-12-13",
+      "last_occurred": "2026-12-13",
+      "next_review": "2026-12-19",
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "must be reviewed..., add test cases... and for large payment change will be released gradually, start from 5%",
@@ -2536,9 +2537,16 @@
           "correct": "we will review every payment change..., add tests..., and release large changes gradually",
           "context": "first two items parallel, third item noun phrase breaks pattern",
           "date": "2026-12-12"
+        },
+        {
+          "incorrect": "..., add more alerting and will release big change gradually start with 10% of traffic",
+          "correct": "..., add more alerting, and roll out big releases gradually, starting with 10% of traffic",
+          "context": "Review 3; repeated 'will', 'start' instead of 'starting'",
+          "date": "2026-12-13"
         }
       ],
-      "notes": "new"
+      "notes": "new",
+      "last_reviewed": "2026-12-13"
     },
     "phrase_thank_you_for_your_understanding": {
       "category": "vocabulary",
@@ -2550,9 +2558,9 @@
       "difficulty_score": 0.3,
       "last_seen": "2026-12-12",
       "last_occurred": "2026-12-12",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "next_review": "2026-12-14",
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "Thank you for understanding",
@@ -2573,21 +2581,22 @@
           "date": "2026-12-12"
         }
       ],
-      "notes": ""
+      "notes": "",
+      "last_reviewed": "2026-12-13"
     },
     "number_format_thousands_separator": {
       "category": "punctuation",
       "subcategory": "numbers",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-12",
-      "last_occurred": "2026-12-12",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "last_seen": "2026-12-13",
+      "last_occurred": "2026-12-13",
+      "next_review": "2026-12-14",
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "10.000 orders",
@@ -2600,9 +2609,16 @@
           "correct": "About 25,000 users were affected for 2.5 hours.",
           "context": "both thousands separator and decimal point in Vietnamese format",
           "date": "2026-12-12"
+        },
+        {
+          "incorrect": "$1,250.000",
+          "correct": "$1,250,000",
+          "context": "Review 5; 12,500 and 3.5 correct, mixed separators in the million",
+          "date": "2026-12-13"
         }
       ],
-      "notes": ""
+      "notes": "",
+      "last_reviewed": "2026-12-13"
     },
     "spelling_double_consonant": {
       "category": "spelling",
@@ -2643,9 +2659,9 @@
       "difficulty_score": 0.5,
       "last_seen": "2026-12-12",
       "last_occurred": "2026-12-12",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "next_review": "2026-12-14",
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "the maintain server session",
@@ -2666,7 +2682,8 @@
           "date": "2026-12-12"
         }
       ],
-      "notes": ""
+      "notes": "",
+      "last_reviewed": "2026-12-13"
     },
     "conjunction_so_vs_but": {
       "category": "grammar",
@@ -2698,12 +2715,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 1,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-08",
       "last_occurred": "2026-12-08",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-19",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2714,7 +2731,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-13"
     },
     "each_every_singular_noun": {
       "category": "grammar",
@@ -2726,9 +2743,9 @@
       "difficulty_score": 0.4,
       "last_seen": "2026-12-12",
       "last_occurred": "2026-12-12",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "next_review": "2026-12-19",
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "each sprints",
@@ -2743,7 +2760,8 @@
           "date": "2026-12-12"
         }
       ],
-      "notes": ""
+      "notes": "",
+      "last_reviewed": "2026-12-13"
     },
     "subject_verb_agreement_singular_collective": {
       "category": "grammar",
@@ -2751,12 +2769,12 @@
       "description": "",
       "severity": "minor",
       "frequency": 1,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 0.4,
       "last_seen": "2026-12-10",
       "last_occurred": "2026-12-10",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-19",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2767,7 +2785,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-13"
     },
     "preposition_with_vs_within": {
       "category": "grammar",
@@ -2779,9 +2797,9 @@
       "difficulty_score": 0.5,
       "last_seen": "2026-12-12",
       "last_occurred": "2026-12-12",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "next_review": "2026-12-14",
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "the error rate dropped to zero with minutes",
@@ -2790,7 +2808,8 @@
           "date": "2026-12-12"
         }
       ],
-      "notes": ""
+      "notes": "",
+      "last_reviewed": "2026-12-13"
     },
     "adjective_preposition_satisfied_with": {
       "category": "grammar",
@@ -2798,12 +2817,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 1,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-12",
       "last_occurred": "2026-12-12",
-      "next_review": "2026-12-14",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-19",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2826,9 +2845,9 @@
       "difficulty_score": 0.4,
       "last_seen": "2026-12-12",
       "last_occurred": "2026-12-12",
-      "next_review": "2026-12-13",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "next_review": "2026-12-14",
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "a 10% discount on this month",
@@ -2843,7 +2862,8 @@
           "date": "2026-12-12"
         }
       ],
-      "notes": ""
+      "notes": "",
+      "last_reviewed": "2026-12-13"
     },
     "article_with_plural_general": {
       "category": "grammar",

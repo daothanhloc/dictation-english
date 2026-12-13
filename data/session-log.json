@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 35
+    "total_sessions": 37
   },
   "sessions": [
     {
@@ -1428,6 +1428,86 @@
         "need/ask/tell + object + to-infinitive"
       ],
       "notes": "Adaptive mix (/fluent-learn option 6). Avg score 8.0/10 across 9 exercises (5 fully correct). Articles fine in controlled gap-fills (Ex4 10/10, Ex5 9/10) but drop in free writing. Multi-part answering strong. Repeated 'week's meeting' error right after correcting it.",
+      "achievements_earned": [],
+      "streak_day": 4
+    },
+    {
+      "session_id": "session-036",
+      "date": "2026-12-13",
+      "duration_minutes": 22,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.85,
+      "score_breakdown": {
+        "grammar": 0.875,
+        "vocabulary": 1.0,
+        "writing": 0.667
+      },
+      "topics_covered": [
+        "time_prepositions",
+        "number_formatting",
+        "verb_patterns",
+        "adjective_prepositions",
+        "relative_clauses",
+        "work_vocabulary",
+        "incident_email_writing"
+      ],
+      "breakthroughs": [
+        "Broke 3-miss streaks on at_the_beginning_vs_in_the_end and phrase_thank_you_for_your_understanding",
+        "All items missed in session 033 (mishandle, satisfied with, with/within, discount this month) correct today",
+        "remember to do vs doing distinction perfect after 11 days"
+      ],
+      "focus_next_session": [
+        "Third-person -s / singular verb agreement (it takes, every developer demos)",
+        "Incomplete multi-part answers: check every idea is carried over",
+        "Thousands separator in millions ($1,250,000)"
+      ],
+      "notes": "Spaced review: 20 of 32 due items, 180/200 (90%), 17/20 at quality>=4. 12 items deferred to session 037. New slips: comma splice + dropped 3rd-person -s in free sentences, double determiner 'The our' in email.",
+      "achievements_earned": [],
+      "streak_day": 4
+    },
+    {
+      "session_id": "session-037",
+      "date": "2026-12-13",
+      "duration_minutes": 15,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 12,
+      "accuracy": 0.917,
+      "score_breakdown": {
+        "grammar": 1.0,
+        "vocabulary": 1.0,
+        "writing": 0.5
+      },
+      "topics_covered": [
+        "passive_intransitive",
+        "parallel_structure",
+        "countable_uncountable",
+        "tense_consistency",
+        "time_prepositions",
+        "incident_vocabulary",
+        "client_communication"
+      ],
+      "breakthroughs": [
+        "Cleared the full due queue for 2026-12-13 across sessions 036-037",
+        "First parallel 3-verb list after 'we will' (structure correct, details off)",
+        "for vs within and stressed vs stressful both perfect"
+      ],
+      "focus_next_session": [
+        "Comma splice: appears in free sentences even when the source was correct",
+        "Parallel lists: one 'will', -ing for the trailing phrase, plural nouns",
+        "Spelling: double consonant only when stressed final syllable (assumed, starting)"
+      ],
+      "notes": "Round 2 of the review day: remaining 12 due items, 110/120 (92%), 11/12 at quality>=4. Short targeted items near perfect; slips again in free sentences (comma splice, plurals, spelling).",
       "achievements_earned": [],
       "streak_day": 4
     }

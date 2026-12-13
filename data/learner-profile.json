@@ -14,14 +14,14 @@
   "profile_created": "2026-11-14",
   "last_updated": "2026-12-13",
   "current_streak_days": 4,
-  "total_sessions": 35,
-  "total_study_minutes": 752,
+  "total_sessions": 37,
+  "total_study_minutes": 789,
   "skills": {
     "writing": {
       "current_level": 1,
-      "confidence": 46,
+      "confidence": 51,
       "last_practiced": "2026-12-13",
-      "total_practice_time": 167
+      "total_practice_time": 180
     },
     "speaking": {
       "current_level": 1,
@@ -31,9 +31,9 @@
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 89,
+      "confidence": 94,
       "last_practiced": "2026-12-13",
-      "total_practice_time": 197
+      "total_practice_time": 207
     },
     "reading": {
       "current_level": 1,
@@ -49,9 +49,9 @@
     },
     "grammar": {
       "current_level": 1,
-      "confidence": 58,
+      "confidence": 77,
       "last_practiced": "2026-12-13",
-      "total_practice_time": 246
+      "total_practice_time": 260
     }
   },
   "focus_areas": [],
