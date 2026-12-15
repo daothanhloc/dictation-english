@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 37
+    "total_sessions": 41
   },
   "sessions": [
     {
@@ -1510,6 +1510,165 @@
       "notes": "Round 2 of the review day: remaining 12 due items, 110/120 (92%), 11/12 at quality>=4. Short targeted items near perfect; slips again in free sentences (comma splice, plurals, spelling).",
       "achievements_earned": [],
       "streak_day": 4
+    },
+    {
+      "session_id": "session-038",
+      "date": "2026-12-14",
+      "duration_minutes": 21,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "grammar": 0.733,
+        "vocabulary": 1.0,
+        "writing": 1.0
+      },
+      "topics_covered": [
+        "determiners",
+        "possessives",
+        "articles",
+        "countable_uncountable",
+        "prepositions",
+        "subject_verb_agreement",
+        "verb_patterns",
+        "number_format",
+        "client_communication",
+        "standup_vocabulary"
+      ],
+      "breakthroughs": [
+        "Answered both parts of a multi-part client question in one reply",
+        "Complete subject+verb incident sentence (was 'So estimating about 100 customers...')",
+        "Resisted 'vào tuần sau' -> wrote 'next week' with no preposition",
+        "Kept 'at the end of' correct in an unrelated sentence (transfer)"
+      ],
+      "focus_next_session": [
+        "Third person -s: 'Their CFO wants' (missed twice in a row)",
+        "next/this/last week's + noun: never 'week's call' alone",
+        "want/need to + base verb, never 'to + -ing'"
+      ],
+      "notes": "20 exercises covering 23 due items (3 duplicate pairs merged). 169/200 (84.5%), 16/20 scored >= 8. Deferred to tomorrow: vocab_compulsory, vocab_mishandle (low/medium priority, over daily cap). Targeted items mostly solid; misses were third-person -s and 'week's' without a determiner, plus a new 'to + -ing' slip.",
+      "achievements_earned": [],
+      "streak_day": 5
+    },
+    {
+      "session_id": "session-039",
+      "date": "2026-12-14",
+      "duration_minutes": 18,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 15,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "vocabulary": 0.8
+      },
+      "topics_covered": [
+        "tech_work_vocabulary",
+        "phrasal_verbs",
+        "collocations",
+        "prefixes",
+        "client_communication",
+        "standup_vocabulary"
+      ],
+      "breakthroughs": [
+        "Chose 'incident' over 'accident' unprompted",
+        "'make up for' with 'for' + 'give you a 10% discount' + 'this month' all correct in one sentence",
+        "'look forward to hearing' and 'Any blockers?' plural correct",
+        "Guessed 3 new words (workaround, bottleneck, sign off on) from context and reused them in a cloze"
+      ],
+      "focus_next_session": [
+        "go unnoticed: un- (not at all) vs mis- (wrongly)",
+        "Gerund subject: 'Having two reviewers helps...'",
+        "Fixed term: blameless review"
+      ],
+      "notes": "15 words (2 due, 10 weak pulled forward, 3 new). 135/150 (avg 9.0), 12/15 scored >= 8. Misses: 'misnoticed' (prefix interference from mishandle), 'blameless meeting', 'Two-reviewer helps...' subject.",
+      "achievements_earned": [],
+      "streak_day": 5
+    },
+    {
+      "session_id": "session-040",
+      "date": "2026-12-15",
+      "duration_minutes": 22,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 17,
+      "accuracy": 0.412,
+      "score_breakdown": {
+        "grammar": 0.333,
+        "vocabulary": 0.5
+      },
+      "topics_covered": [
+        "subject_verb_agreement",
+        "articles",
+        "possessives",
+        "determiners",
+        "countable_uncountable",
+        "word_confusion",
+        "prepositions",
+        "tense",
+        "tech_work_vocabulary",
+        "sentence_structure"
+      ],
+      "breakthroughs": [
+        "Third person -s correct: 'Our client wants' (missed twice in a row yesterday)",
+        "hard/hardly and apart/a part both correct after 13 days (both reversed last time)",
+        "'Users can...' general plural (yesterday 'The user can...')",
+        "'next week's' kept the determiner; 'release version 4.0' with no article",
+        "'blameless review' collocation fixed; gerund subject 'Writing tests ... helps'"
+      ],
+      "focus_next_session": [
+        "few (negative) vs a few (positive) - reversed again",
+        "One clause, one main verb: 'Two pull requests are still waiting' / 'because no test covered it'",
+        "'s for people: 'team leader's email'; final vs last/latest; recall 'sign off on' and 'workaround'"
+      ],
+      "notes": "17 exercises covering 21 due items (4 duplicate pairs merged). 118/170 (69.4%), 7/17 scored >= 8. Old targets largely fixed (3rd person -s, Users, code, version 4.0, blameless review, gerund subject). New-word recall weak on production (walkaround, approves instead of sign off on). Recurring slips: double main verb x2, missing subject x2, final vs last/latest x2.",
+      "achievements_earned": [],
+      "streak_day": 6
+    },
+    {
+      "session_id": "session-041",
+      "date": "2026-12-15",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "speaking"
+      ],
+      "command_used": "/fluent-speaking",
+      "exercises_completed": 7,
+      "accuracy": 1.0,
+      "score_breakdown": {
+        "speaking": 1.0
+      },
+      "topics_covered": [
+        "opinions_ai_at_work",
+        "hypotheticals_team_lead",
+        "comparison_remote_vs_office",
+        "standup_roleplay",
+        "client_communication"
+      ],
+      "breakthroughs": [
+        "Used 'workaround' and 'sign off on' correctly in live conversation (both failed in this morning's review)",
+        "'once your PO signs off on the final design': final (not last), sign off on, 3rd person -s all correct",
+        "Answered both of Mark's questions in one turn (incomplete_multi_part_answer)",
+        "Possessive 's correct: 'the client's Product Owner'",
+        "Natural markers: Personally, pros and cons, while, I'd suggest + -ing, outsource their thinking"
+      ],
+      "focus_next_session": [
+        "help/allow + person + (to) verb, never + can: 'helps me separate', 'allow users to upload'",
+        "Articles before singular nouns in fast speech (the workaround, the team, the root cause)",
+        "Always keep the subject: 'so I need to...', 'but I can't...'"
+      ],
+      "notes": "7 turns: 3 opinion/comparison Qs + 4-turn stand-up role-play with manager Mark. 54/70 (77%), all 7 clear (communication >= 4/5). Strong ideas and structure; grammar lags (avg 1.4/3). New words workaround / sign off on transferred to live use. 'so forget it' nearly flipped the meaning.",
+      "achievements_earned": [],
+      "streak_day": 6
     }
   ],
   "milestones": [
