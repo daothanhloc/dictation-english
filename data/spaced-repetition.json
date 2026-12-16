@@ -1,8 +1,8 @@
 {
   "metadata": {
     "algorithm": "SM-2",
-    "last_updated": "2026-12-15",
-    "total_items_tracked": 138,
+    "last_updated": "2026-12-16",
+    "total_items_tracked": 142,
     "language": "English"
   },
   "daily_limits": {
@@ -11,32 +11,36 @@
   "review_queue": {
     "today": [],
     "tomorrow": [
+      "phrase_be_used_to",
       "few_vs_a_few",
+      "help_object_base_verb",
+      "accident_vs_incident",
+      "apology_phrase_sorry_to_have_to",
+      "since_vs_from_present_perfect",
+      "it_takes_time_to",
+      "adjective_used_as_noun",
+      "share_with_preposition",
+      "adverb_position_before_object",
       "preposition_deploy_to",
-      "compound_adjective_number_hyphen",
-      "noun_form_beginning",
       "because_so_double_conjunction",
-      "vocab_go_unnoticed",
+      "plural_countable_noun_missing_s",
+      "apologise_verb_vs_sorry_adjective",
       "grammar_possessive_time",
-      "subject_verb_agreement_third_person_singular",
       "possessive_time_needs_determiner",
       "be_plus_base_verb",
       "possessive_s_missing",
-      "preposition_from_vs_for",
-      "vocab_workaround",
       "vocab_bottleneck",
-      "phrase_sign_off_on",
-      "prefix_mis_vs_un",
-      "collocation_blameless_review",
-      "gerund_as_subject",
       "present_simple_for_facts",
       "word_form_noun_vs_adjective",
       "phrase_forget_it_vs_forgot",
       "allow_object_to_infinitive",
-      "tense_past_simple_finished_time"
+      "tense_past_simple_finished_time",
+      "vocab_time_out",
+      "vocab_in_the_meantime",
+      "vocab_root_cause",
+      "vocab_short_notice"
     ],
     "this_week": [
-      "phrase_be_used_to",
       "transitive_verb_extra_preposition",
       "passive_past_participle_form",
       "phrase_satisfied_with",
@@ -51,36 +55,31 @@
       "vocab_overwhelmed",
       "phrase_cover_a_situation",
       "passive_overuse_intransitive",
-      "help_object_base_verb",
       "preposition_at_the_same_time",
       "vocab_convoluted",
       "vocab_mandatory",
-      "accident_vs_incident",
+      "verb_missing_preposition_experiment_with",
       "time_prepositions_weekend_this_morning",
       "gerund_after_preposition_after",
       "phrase_prevent_from_ing",
-      "apology_phrase_sorry_to_have_to",
       "prevent_from_ing",
       "double_main_verb",
       "uncountable_testing",
+      "let_object_base_verb",
+      "adjective_preposition_sceptical_about",
       "be_used_to_vs_used_to",
       "ask_tell_object_to_infinitive",
+      "verb_inform_needs_object",
       "noun_compound_order",
       "sentence_missing_subject_verb",
-      "since_vs_from_present_perfect",
-      "it_takes_time_to",
       "adjective_ed_vs_ful",
-      "adjective_used_as_noun",
-      "share_with_preposition",
-      "adverb_position_before_object",
       "apology_sorry_to_hear_vs_sorry_about",
       "free_adjective_not_verb",
       "present_simple_for_routine",
-      "plural_countable_noun_missing_s",
-      "apologise_verb_vs_sorry_adjective",
       "discount_on_preposition",
       "at_the_beginning_vs_in_the_end",
       "vocab_mishandle",
+      "vocab_go_unnoticed",
       "time_preposition_after_later",
       "tense_consistency_past_narrative",
       "word_confusion_uncovered_huge",
@@ -101,7 +100,14 @@
       "grammar_article_named_number",
       "article_with_plural_general",
       "article_before_named_number",
-      "uncountable_code"
+      "uncountable_code",
+      "subject_verb_agreement_third_person_singular",
+      "preposition_from_vs_for",
+      "vocab_workaround",
+      "phrase_sign_off_on",
+      "prefix_mis_vs_un",
+      "collocation_blameless_review",
+      "gerund_as_subject"
     ],
     "later": [
       "vocab_postpone",
@@ -131,19 +137,15 @@
       "phrase_blameless_review",
       "phrase_put_it_right",
       "hard_vs_hardly",
-      "verb_missing_preposition_experiment_with",
       "modal_base_form",
       "phrase_give_a_discount",
       "how_do_you_think_vietnamese_transfer",
       "suggestion_how_about_ing",
       "synonym_avoidance_target_word",
-      "let_object_base_verb",
-      "adjective_preposition_sceptical_about",
       "linking_word_so_vs_but",
       "time_expression_within_vs_ago",
       "each_other_no_s",
       "vocab_lukewarm",
-      "verb_inform_needs_object",
       "because_vs_because_of",
       "make_up_for_missing_for",
       "instead_vs_instead_of",
@@ -151,6 +153,8 @@
       "word_confusion_last_latest",
       "need_to_infinitive",
       "relative_clause_which",
+      "compound_adjective_number_hyphen",
+      "noun_form_beginning",
       "vocab_rule_out",
       "vocab_human_error"
     ]
@@ -1729,16 +1733,16 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-11-16",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 1.62,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 1,
+      "repetitions": 1,
+      "easiness_factor": 1.72,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
       "mastery_level": 2,
-      "total_reviews": 5,
+      "total_reviews": 6,
       "priority": "high",
       "review_history": [
         {
@@ -1764,6 +1768,11 @@
         {
           "date": "2026-12-15",
           "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -4253,16 +4262,16 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-03",
-      "due_date": "2026-12-16",
-      "interval_days": 6,
-      "repetitions": 2,
-      "easiness_factor": 2.6,
-      "consecutive_correct": 2,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-10",
-      "last_quality": 5,
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.06,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 1,
       "mastery_level": 1,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -4273,6 +4282,11 @@
         {
           "date": "2026-12-10",
           "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 1,
           "score": 0
         }
       ]
@@ -4285,16 +4299,16 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-03",
-      "due_date": "2026-12-16",
-      "interval_days": 6,
-      "repetitions": 2,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 2,
+      "due_date": "2026-12-31",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-10",
-      "last_quality": 3,
-      "mastery_level": 0,
-      "total_reviews": 2,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -4305,6 +4319,11 @@
         {
           "date": "2026-12-10",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -4317,16 +4336,16 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-03",
-      "due_date": "2026-12-16",
-      "interval_days": 6,
-      "repetitions": 2,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 2,
+      "due_date": "2026-12-31",
+      "interval_days": 15,
+      "repetitions": 3,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-10",
-      "last_quality": 4,
-      "mastery_level": 1,
-      "total_reviews": 2,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -4337,6 +4356,11 @@
         {
           "date": "2026-12-10",
           "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -4391,16 +4415,16 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-03",
-      "due_date": "2026-12-16",
-      "interval_days": 6,
-      "repetitions": 2,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 2,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-10",
-      "last_quality": 4,
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 1.96,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 1,
       "mastery_level": 1,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -4411,6 +4435,11 @@
         {
           "date": "2026-12-10",
           "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 1,
           "score": 0
         }
       ]
@@ -4608,16 +4637,16 @@
       "category": "tech_incidents",
       "difficulty": "B2",
       "created_date": "2026-12-07",
-      "due_date": "2026-12-16",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.02,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.12,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 3,
-      "mastery_level": 1,
-      "total_reviews": 4,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 2,
+      "total_reviews": 5,
       "priority": "medium",
       "review_history": [
         {
@@ -4638,6 +4667,11 @@
         {
           "date": "2026-12-15",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -5345,16 +5379,16 @@
       "category": "determiners",
       "difficulty": "B1",
       "created_date": "2026-12-13",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.04,
-      "consecutive_correct": 1,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 3,
+      "repetitions": 0,
+      "easiness_factor": 1.72,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -5365,6 +5399,11 @@
         {
           "date": "2026-12-15",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 2,
           "score": 0
         }
       ]
@@ -5473,16 +5512,16 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-13",
-      "due_date": "2026-12-16",
-      "interval_days": 1,
-      "repetitions": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
       "easiness_factor": 2.18,
-      "consecutive_correct": 1,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
+      "last_reviewed": "2026-12-16",
       "last_quality": 4,
-      "mastery_level": 0,
-      "total_reviews": 2,
+      "mastery_level": 1,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -5492,6 +5531,11 @@
         },
         {
           "date": "2026-12-15",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
           "quality": 4,
           "score": 0
         }
@@ -5505,16 +5549,16 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-13",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.04,
-      "consecutive_correct": 1,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 3,
+      "repetitions": 0,
+      "easiness_factor": 1.72,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -5525,6 +5569,11 @@
         {
           "date": "2026-12-15",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 2,
           "score": 0
         }
       ]
@@ -5537,16 +5586,16 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-13",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.28,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.38,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -5557,6 +5606,11 @@
         {
           "date": "2026-12-15",
           "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -5569,16 +5623,16 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-13",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
+      "repetitions": 1,
       "easiness_factor": 2.18,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 2,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 4,
       "mastery_level": 0,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -5589,6 +5643,11 @@
         {
           "date": "2026-12-15",
           "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 4,
           "score": 0
         }
       ]
@@ -5601,21 +5660,26 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-14",
-      "due_date": "2026-12-16",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 3,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-15",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -5628,16 +5692,16 @@
       "category": "tech_work",
       "difficulty": "B2",
       "created_date": "2026-12-14",
-      "due_date": "2026-12-16",
-      "interval_days": 1,
-      "repetitions": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
       "easiness_factor": 2.18,
-      "consecutive_correct": 1,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
+      "last_reviewed": "2026-12-16",
       "last_quality": 4,
-      "mastery_level": 0,
-      "total_reviews": 2,
+      "mastery_level": 1,
+      "total_reviews": 3,
       "priority": "medium",
       "review_history": [
         {
@@ -5647,6 +5711,11 @@
         },
         {
           "date": "2026-12-15",
+          "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
           "quality": 4,
           "score": 0
         }
@@ -5660,21 +5729,26 @@
       "category": "tech_work",
       "difficulty": "B2",
       "created_date": "2026-12-14",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.6,
-      "consecutive_correct": 1,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 5,
+      "repetitions": 0,
+      "easiness_factor": 2.28,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "medium",
       "review_history": [
         {
           "date": "2026-12-15",
           "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 2,
           "score": 0
         }
       ]
@@ -5687,16 +5761,16 @@
       "category": "tech_work",
       "difficulty": "B2",
       "created_date": "2026-12-14",
-      "due_date": "2026-12-16",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.18,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.28,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 4,
-      "mastery_level": 0,
-      "total_reviews": 2,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 3,
       "priority": "medium",
       "review_history": [
         {
@@ -5707,6 +5781,11 @@
         {
           "date": "2026-12-15",
           "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -5719,21 +5798,26 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-14",
-      "due_date": "2026-12-16",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 3,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-15",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -5746,21 +5830,26 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-14",
-      "due_date": "2026-12-16",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 4,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-15",
           "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -5773,21 +5862,26 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-14",
-      "due_date": "2026-12-16",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 3,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-15",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -5800,17 +5894,24 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "word_form_noun_vs_adjective": {
       "id": "word_form_noun_vs_adjective",
@@ -5820,17 +5921,24 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "phrase_forget_it_vs_forgot": {
       "id": "phrase_forget_it_vs_forgot",
@@ -5840,17 +5948,24 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "allow_object_to_infinitive": {
       "id": "allow_object_to_infinitive",
@@ -5860,17 +5975,24 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-15",
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2026-12-16",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "tense_past_simple_finished_time": {
       "id": "tense_past_simple_finished_time",
@@ -5880,17 +6002,104 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "vocab_time_out": {
+      "id": "vocab_time_out",
+      "type": "vocabulary",
+      "content": "time out (v.)",
+      "answer": "bị quá thời gian chờ (The export times out after about two minutes.)",
+      "category": "tech_work",
+      "difficulty": "B2",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
       "repetitions": 0,
       "easiness_factor": 2.5,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 2,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 3,
       "mastery_level": 0,
       "total_reviews": 0,
-      "priority": "high"
+      "priority": "medium"
+    },
+    "vocab_in_the_meantime": {
+      "id": "vocab_in_the_meantime",
+      "type": "vocabulary",
+      "content": "in the meantime",
+      "answer": "trong lúc chờ đợi (In the meantime, there is a workaround.)",
+      "category": "work_email",
+      "difficulty": "B1",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "vocab_root_cause": {
+      "id": "vocab_root_cause",
+      "type": "vocabulary",
+      "content": "root cause",
+      "answer": "nguyên nhân gốc rễ (The root cause is a single database query.)",
+      "category": "tech_incidents",
+      "difficulty": "B2",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "vocab_short_notice": {
+      "id": "vocab_short_notice",
+      "type": "vocabulary",
+      "content": "(sorry for the) short notice",
+      "answer": "(xin lỗi vì) báo gấp (Thanks for your patience, and sorry for the short notice.)",
+      "category": "work_email",
+      "difficulty": "B1",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
     }
   },
   "algorithm_notes": {

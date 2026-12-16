@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 41
+    "total_sessions": 43
   },
   "sessions": [
     {
@@ -1669,6 +1669,81 @@
       "notes": "7 turns: 3 opinion/comparison Qs + 4-turn stand-up role-play with manager Mark. 54/70 (77%), all 7 clear (communication >= 4/5). Strong ideas and structure; grammar lags (avg 1.4/3). New words workaround / sign off on transferred to live use. 'so forget it' nearly flipped the meaning.",
       "achievements_earned": [],
       "streak_day": 6
+    },
+    {
+      "session_id": "session-042",
+      "date": "2026-12-16",
+      "duration_minutes": 18,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 19,
+      "accuracy": 0.684,
+      "score_breakdown": {
+        "grammar": 0.583,
+        "vocabulary": 0.857
+      },
+      "topics_covered": [
+        "few_vs_a_few",
+        "past_simple",
+        "verb_forms",
+        "possessives",
+        "prepositions",
+        "compound_adjectives",
+        "conjunctions",
+        "allow_pattern",
+        "gerund_subject",
+        "incident_vocabulary"
+      ],
+      "breakthroughs": [
+        "few vs a few correct after missing it yesterday",
+        "past simple with 'yesterday' and 'is + base verb' both fixed after yesterday's misses",
+        "two-week sprints: hyphen + singular week, 10/10 (was 6/10)",
+        "Natural phrases appeared spontaneously: swamped, let me remind him"
+      ],
+      "focus_next_session": [
+        "because_so_double_conjunction",
+        "preposition_deploy_to",
+        "allow_object_to_infinitive"
+      ],
+      "notes": "19 exercises over 20 due items (possessive_time pair merged). 153/190 (80.5%). Strong recovery on yesterday's misses. Still weak: because...so (kept both when correcting), deploy on production, allow + object + to (omitted object). Avoidance on 'next week's' and 'forgot' targets. Articles and spelling typos keep leaking into side positions. 3 medium vocab items (workaround, bottleneck, sign_off_on) deferred by daily cap.",
+      "achievements_earned": [],
+      "streak_day": 7
+    },
+    {
+      "session_id": "session-043",
+      "date": "2026-12-16",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "reading"
+      ],
+      "command_used": "/fluent-reading",
+      "exercises_completed": 6,
+      "accuracy": 0.667,
+      "score_breakdown": {
+        "reading": 0.667
+      },
+      "topics_covered": [
+        "reading_client_status_email",
+        "bad_news_email_structure",
+        "inference_from_however",
+        "tech_incident_vocabulary"
+      ],
+      "breakthroughs": [
+        "Inferred the writer's preference from 'However' and quoted the evidence",
+        "All main-idea, vocab MC and true/false judgments correct",
+        "Used 'a few hundred' naturally right after reviewing few vs a few"
+      ],
+      "focus_next_session": [
+        "sentence_missing_subject_verb",
+        "incomplete_multi_part_answer",
+        "subject_verb_agreement_third_person_singular"
+      ],
+      "notes": "Reading: ~330-word client status email (delayed 3.0 release). 46/60 (77%). Comprehension strong (main idea, detail, inference, T/F all correct). Weak: answering every part of multi-part questions (Q4 missed 'why', Q6 skipped corrections), bottleneck vs blocker nuance. Production slips: missing subjects after when/so/to-fix, 'Duc prefer', 'can be release', articles. 4 new phrases saved.",
+      "achievements_earned": [],
+      "streak_day": 7
     }
   ],
   "milestones": [
