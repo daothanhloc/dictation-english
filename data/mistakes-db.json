@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-21",
     "total_patterns_tracked": 101,
     "language": "English"
   },
@@ -106,21 +106,15 @@
       "subcategory": "articles",
       "description": "",
       "severity": "moderate",
-      "frequency": 29,
+      "frequency": 30,
       "mastery_level": 2,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-16",
-      "last_occurred": "2026-12-16",
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
       "next_review": "2027-01-16",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 29,
+      "consecutive_incorrect": 30,
       "examples": [
-        {
-          "incorrect": "export the data by API",
-          "correct": "export the data through the API",
-          "context": "Review 2",
-          "date": "2026-12-15"
-        },
         {
           "incorrect": "New version supported...",
           "correct": "The new version supports...",
@@ -144,9 +138,15 @@
           "correct": "the test accounts / for the IT team",
           "context": "Q2 and Q5",
           "date": "2026-12-16"
+        },
+        {
+          "incorrect": "This new tool helps QA team find the bugs faster",
+          "correct": "This new tool helps the QA team find bugs faster",
+          "context": "Review 1 (spaced review)",
+          "date": "2026-12-21"
         }
       ],
-      "notes": "Fixed on the dashboard / to the next sprint in the final turn"
+      "notes": "Article before team names"
     },
     "spelling_common_words": {
       "category": "spelling",
@@ -332,21 +332,15 @@
       "subcategory": "sentence_boundaries",
       "description": "",
       "severity": "moderate",
-      "frequency": 13,
+      "frequency": 14,
       "mastery_level": 1,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-16",
-      "last_occurred": "2026-12-16",
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
       "next_review": "2026-12-18",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 13,
+      "consecutive_incorrect": 14,
       "examples": [
-        {
-          "incorrect": "After checking the logs, but we found a memory leak. / ...every currency, final the large...",
-          "correct": "After checking the logs, we found a memory leak.",
-          "context": "Review 9: 'but' after opening phrase (Vietnamese 'thi' transfer); review 5 comma splice",
-          "date": "2026-12-11"
-        },
         {
           "incorrect": "on Dec 20th, this version is include",
           "correct": "on 20 December, and it includes",
@@ -370,9 +364,15 @@
           "correct": "He's swamped this week, so my PR has been sitting there.",
           "context": "Review 17",
           "date": "2026-12-16"
+        },
+        {
+          "incorrect": "I'm very sorry about the delay, the demo will be postponed to next week.",
+          "correct": "I'm very sorry to have to tell you that the demo on Thursday will be postponed until next week.",
+          "context": "Review 15 (spaced review)",
+          "date": "2026-12-21"
         }
       ],
-      "notes": "also a fragment"
+      "notes": "Comma splice; 'sorry to have to' not used; 'postponed until'"
     },
     "phrase_misuse_find_attached": {
       "category": "vocabulary",
@@ -607,12 +607,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 3,
-      "mastery_level": 2,
+      "mastery_level": 3,
       "difficulty_score": 0.4,
       "last_seen": "2026-12-15",
       "last_occurred": "2026-12-15",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-27",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -635,7 +635,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-16"
+      "last_reviewed": "2026-12-21"
     },
     "remember_to_do_vs_doing": {
       "category": "grammar",
@@ -781,13 +781,13 @@
       "description": "",
       "severity": "moderate",
       "frequency": 5,
-      "mastery_level": 2,
+      "mastery_level": 3,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-15",
       "last_occurred": "2026-12-15",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "next_review": "2027-01-07",
+      "consecutive_correct": 4,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "worked hardly to support the customers complete their order",
@@ -820,7 +820,8 @@
           "date": "2026-12-15"
         }
       ],
-      "notes": "Kept 'support'; needs help + person + base verb"
+      "notes": "Kept 'support'; needs help + person + base verb",
+      "last_reviewed": "2026-12-21"
     },
     "preposition_at_the_same_time": {
       "category": "grammar",
@@ -1084,8 +1085,8 @@
       "difficulty_score": 0.6,
       "last_seen": "2026-11-23",
       "last_occurred": "2026-11-23",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-04",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -1102,7 +1103,7 @@
         }
       ],
       "notes": "Mixed 'apologize' with 'sorry to have to'; 'inform that' without object",
-      "last_reviewed": "2026-12-11"
+      "last_reviewed": "2026-12-21"
     },
     "prevent_from_ing": {
       "category": "grammar",
@@ -1708,14 +1709,14 @@
       "subcategory": "tenses",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 1,
       "difficulty_score": 6,
-      "last_seen": "2026-12-07",
-      "last_occurred": "2026-12-07",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 2,
-      "consecutive_incorrect": 0,
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
       "examples": [
         {
           "incorrect": "has been really slow from last night",
@@ -1734,10 +1735,16 @@
           "correct": "The website has been slow since last night",
           "context": "Translation",
           "date": "2026-12-07"
+        },
+        {
+          "incorrect": "The payment system was slow since Monday's morning.",
+          "correct": "The payment system has been slow since Monday morning.",
+          "context": "Review 2 (spaced review)",
+          "date": "2026-12-21"
         }
       ],
-      "notes": "correct later in review 20",
-      "last_reviewed": "2026-12-11"
+      "notes": "Past simple used with since; also Monday's morning",
+      "last_reviewed": "2026-12-21"
     },
     "it_takes_time_to": {
       "category": "grammar",
@@ -1745,12 +1752,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 4,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 6,
       "last_seen": "2026-12-07",
       "last_occurred": "2026-12-07",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-02",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -1779,7 +1786,7 @@
         }
       ],
       "notes": "correct active form in first draft of review 20",
-      "last_reviewed": "2026-12-11"
+      "last_reviewed": "2026-12-21"
     },
     "make_up_for_missing_for": {
       "category": "vocabulary",
@@ -1958,8 +1965,8 @@
       "difficulty_score": 6,
       "last_seen": "2026-12-07",
       "last_occurred": "2026-12-07",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-04",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -1976,7 +1983,7 @@
         }
       ],
       "notes": "retype correct",
-      "last_reviewed": "2026-12-11"
+      "last_reviewed": "2026-12-21"
     },
     "share_with_preposition": {
       "category": "grammar",
@@ -1984,12 +1991,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 2,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 7,
       "last_seen": "2026-12-07",
       "last_occurred": "2026-12-07",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-05",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2006,7 +2013,7 @@
         }
       ],
       "notes": "object missing too; retype had 'I've just share'",
-      "last_reviewed": "2026-12-11"
+      "last_reviewed": "2026-12-21"
     },
     "need_to_infinitive": {
       "category": "grammar",
@@ -2044,12 +2051,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 3,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 6,
       "last_seen": "2026-12-07",
       "last_occurred": "2026-12-07",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-04",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2072,7 +2079,7 @@
         }
       ],
       "notes": "correct with reminder in review 13, slipped in free writing",
-      "last_reviewed": "2026-12-11"
+      "last_reviewed": "2026-12-21"
     },
     "relative_clause_which": {
       "category": "grammar",
@@ -2168,9 +2175,9 @@
       "difficulty_score": 5,
       "last_seen": "2026-12-16",
       "last_occurred": "2026-12-16",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "next_review": "2026-12-22",
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "deploying it into production",
@@ -2186,7 +2193,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-16"
+      "last_reviewed": "2026-12-21"
     },
     "compound_adjective_number_hyphen": {
       "category": "grammar",
@@ -2289,14 +2296,14 @@
       "subcategory": "conjunctions",
       "description": "",
       "severity": "moderate",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 1,
       "difficulty_score": 6,
-      "last_seen": "2026-12-16",
-      "last_occurred": "2026-12-16",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "because we have a lot of big epic so I want... / Because the CEO wants the PDF button soon, so we'll move...",
@@ -2321,10 +2328,16 @@
           "correct": "The staging server is down, so we can't run the regression tests today.",
           "context": "Review 11: error-correction task, kept both because and so (Vietnamese vi...nen transfer)",
           "date": "2026-12-16"
+        },
+        {
+          "incorrect": "Because the client changed the API spec yesterday, so we need two more days...",
+          "correct": "The client changed the API spec yesterday, so we need two more days...",
+          "context": "Review 8 (spaced review)",
+          "date": "2026-12-21"
         }
       ],
-      "notes": "Vietnamese vì... nên transfer; fixed in rewrite",
-      "last_reviewed": "2026-12-16"
+      "notes": "Because + so in one sentence",
+      "last_reviewed": "2026-12-21"
     },
     "plural_countable_noun_missing_s": {
       "category": "grammar",
@@ -2336,9 +2349,9 @@
       "difficulty_score": 5,
       "last_seen": "2026-12-16",
       "last_occurred": "2026-12-16",
-      "next_review": "2026-12-17",
+      "next_review": "2026-12-22",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 11,
+      "consecutive_incorrect": 1,
       "examples": [
         {
           "incorrect": "We use story point to estimate.",
@@ -2371,7 +2384,8 @@
           "date": "2026-12-16"
         }
       ],
-      "notes": ""
+      "notes": "",
+      "last_reviewed": "2026-12-21"
     },
     "apologise_verb_vs_sorry_adjective": {
       "category": "grammar",
@@ -2379,12 +2393,12 @@
       "description": "",
       "severity": "critical",
       "frequency": 1,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 6,
       "last_seen": "2026-12-07",
       "last_occurred": "2026-12-07",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-04",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2395,7 +2409,7 @@
         }
       ],
       "notes": "new; retype correct",
-      "last_reviewed": "2026-12-11"
+      "last_reviewed": "2026-12-21"
     },
     "discount_on_preposition": {
       "category": "grammar",
@@ -2802,14 +2816,14 @@
       "subcategory": "determiners",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-12-12",
-      "last_occurred": "2026-12-12",
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
       "next_review": "2026-12-19",
-      "consecutive_correct": 2,
-      "consecutive_incorrect": 0,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
       "examples": [
         {
           "incorrect": "each sprints",
@@ -2822,9 +2836,15 @@
           "correct": "Each developer on our team reviews at least two pull requests per day.",
           "context": "fixed the noun but dropped the verb -s; each/every takes singular noun AND singular verb",
           "date": "2026-12-12"
+        },
+        {
+          "incorrect": "for each invoices and report in the in the system",
+          "correct": "for each invoice and report in the system",
+          "context": "Review 9 (spaced review)",
+          "date": "2026-12-21"
         }
       ],
-      "notes": "",
+      "notes": "each + singular noun; doubled 'in the'",
       "last_reviewed": "2026-12-13"
     },
     "subject_verb_agreement_singular_collective": {
@@ -3059,9 +3079,9 @@
       "difficulty_score": 0.5,
       "last_seen": "2026-12-14",
       "last_occurred": "2026-12-14",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "next_review": "2026-12-22",
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "join week's meeting / invite him to the week's meeting",
@@ -3077,7 +3097,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-16"
+      "last_reviewed": "2026-12-21"
     },
     "be_plus_base_verb": {
       "category": "grammar",
@@ -3085,13 +3105,13 @@
       "description": "",
       "severity": "critical",
       "frequency": 2,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-16",
       "last_occurred": "2026-12-16",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "next_review": "2026-12-27",
+      "consecutive_correct": 2,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "this version is include",
@@ -3107,7 +3127,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-16"
+      "last_reviewed": "2026-12-21"
     },
     "possessive_s_missing": {
       "category": "grammar",
@@ -3265,12 +3285,12 @@
       "description": "",
       "severity": "critical",
       "frequency": 1,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-15",
       "last_occurred": "2026-12-15",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-27",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -3281,7 +3301,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-16"
+      "last_reviewed": "2026-12-21"
     },
     "word_form_noun_vs_adjective": {
       "category": "vocabulary",
@@ -3312,38 +3332,44 @@
       "subcategory": "phrase_meaning",
       "description": "",
       "severity": "critical",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-15",
-      "last_occurred": "2026-12-15",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 1,
-      "consecutive_incorrect": 0,
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
       "examples": [
         {
           "incorrect": "I think he's busy so forget it.",
           "correct": "I think he's busy, so it probably slipped his mind / he may have forgotten.",
           "context": "Role-play: 'Forget it!' = never mind; changes the meaning",
           "date": "2026-12-15"
+        },
+        {
+          "incorrect": "Sorry, I'm dragging from it. I'll upload it now and will inform to you once done.",
+          "correct": "Sorry, I forgot to upload it. I'll upload it now and let you know once it's done.",
+          "context": "Review 20 (spaced review)",
+          "date": "2026-12-21"
         }
       ],
-      "notes": "",
-      "last_reviewed": "2026-12-16"
+      "notes": "Wrong verb (drag for forget); 'inform to you' structure",
+      "last_reviewed": "2026-12-21"
     },
     "allow_object_to_infinitive": {
       "category": "grammar",
       "subcategory": "verb_patterns",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-16",
-      "last_occurred": "2026-12-16",
-      "next_review": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "Allowing users can upload through Backend",
@@ -3356,10 +3382,16 @@
           "correct": "allows users to reset / allows your staff to export the reports",
           "context": "Review 12 (missing to) and Review 16 (missing object)",
           "date": "2026-12-16"
+        },
+        {
+          "incorrect": "Our new admin panel allows to staff export the reports.",
+          "correct": "Our new admin panel allows staff to export the reports.",
+          "context": "Review 12 (spaced review)",
+          "date": "2026-12-21"
         }
       ],
-      "notes": "",
-      "last_reviewed": "2026-12-16"
+      "notes": "'to' placed before the object instead of before the verb",
+      "last_reviewed": "2026-12-21"
     },
     "tense_past_simple_finished_time": {
       "category": "grammar",

@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 43
+    "total_sessions": 44
   },
   "sessions": [
     {
@@ -1744,6 +1744,47 @@
       "notes": "Reading: ~330-word client status email (delayed 3.0 release). 46/60 (77%). Comprehension strong (main idea, detail, inference, T/F all correct). Weak: answering every part of multi-part questions (Q4 missed 'why', Q6 skipped corrections), bottleneck vs blocker nuance. Production slips: missing subjects after when/so/to-fix, 'Duc prefer', 'can be release', articles. 4 new phrases saved.",
       "achievements_earned": [],
       "streak_day": 7
+    },
+    {
+      "session_id": "session-044",
+      "date": "2026-12-21",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "grammar",
+        "writing",
+        "vocabulary"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.65,
+      "score_breakdown": {
+        "grammar": 0.65
+      },
+      "topics_covered": [
+        "articles",
+        "present_perfect",
+        "few_vs_a_few",
+        "verb_patterns",
+        "passive",
+        "apology_phrases",
+        "conjunctions",
+        "prepositions"
+      ],
+      "breakthroughs": [
+        "'few' vs 'a few' fixed (10/10)",
+        "Release-note present simple (supports/fixes) fixed twice",
+        "'It will take about X to do Y' fixed (10/10)"
+      ],
+      "focus_next_session": [
+        "Article before team names (the QA team)",
+        "since + present perfect (has been ... since)",
+        "Ask/allow + object + to + verb",
+        "Comma splices in long sentences",
+        "forget to + verb; let you know"
+      ],
+      "notes": "Spaced review of 20 high-priority items (80 due). Avg score ~8.2/10. Strong on prepositions and release-note tense; recurring weak spots: articles, object+to+verb, comma splices. accident_vs_incident and possessive_s_missing were due but not drilled; they remain due.",
+      "achievements_earned": [],
+      "streak_day": 1
     }
   ],
   "milestones": [
