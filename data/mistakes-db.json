@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-21",
-    "total_patterns_tracked": 101,
+    "last_updated": "2026-12-23",
+    "total_patterns_tracked": 104,
     "language": "English"
   },
   "error_patterns": {
@@ -106,21 +106,15 @@
       "subcategory": "articles",
       "description": "",
       "severity": "moderate",
-      "frequency": 30,
+      "frequency": 31,
       "mastery_level": 2,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-21",
-      "last_occurred": "2026-12-21",
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
       "next_review": "2027-01-16",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 30,
+      "consecutive_incorrect": 31,
       "examples": [
-        {
-          "incorrect": "New version supported...",
-          "correct": "The new version supports...",
-          "context": "Review 10: release notes",
-          "date": "2026-12-15"
-        },
         {
           "incorrect": "upload file ... deploying workaround for client first, then team can take time to investigate root cause",
           "correct": "upload files ... deploying the workaround for the client first, then the team can take the time to investigate the root cause",
@@ -144,6 +138,12 @@
           "correct": "This new tool helps the QA team find bugs faster",
           "context": "Review 1 (spaced review)",
           "date": "2026-12-21"
+        },
+        {
+          "incorrect": "give you 20% discount",
+          "correct": "give you a 20% discount",
+          "context": "spaced review, workplace sentences",
+          "date": "2026-12-23"
         }
       ],
       "notes": "Article before team names"
@@ -333,13 +333,13 @@
       "description": "",
       "severity": "moderate",
       "frequency": 14,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-21",
       "last_occurred": "2026-12-21",
-      "next_review": "2026-12-18",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 14,
+      "next_review": "2027-01-02",
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "on Dec 20th, this version is include",
@@ -372,7 +372,8 @@
           "date": "2026-12-21"
         }
       ],
-      "notes": "Comma splice; 'sorry to have to' not used; 'postponed until'"
+      "notes": "Comma splice; 'sorry to have to' not used; 'postponed until'",
+      "last_reviewed": "2026-12-23"
     },
     "phrase_misuse_find_attached": {
       "category": "vocabulary",
@@ -560,13 +561,13 @@
       "description": "",
       "severity": "moderate",
       "frequency": 10,
-      "mastery_level": 2,
+      "mastery_level": 3,
       "difficulty_score": 0.4,
       "last_seen": "2026-12-13",
       "last_occurred": "2026-12-13",
-      "next_review": "2026-12-19",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 10,
+      "next_review": "2027-02-09",
+      "consecutive_correct": 4,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "everyone think / my team need / tasks ... it's not important / After Lan send",
@@ -599,7 +600,8 @@
           "date": "2026-12-13"
         }
       ],
-      "notes": "third-person -s and plural pronoun"
+      "notes": "third-person -s and plural pronoun",
+      "last_reviewed": "2026-12-23"
     },
     "few_vs_a_few": {
       "category": "vocabulary",
@@ -679,12 +681,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 1,
-      "mastery_level": 2,
+      "mastery_level": 3,
       "difficulty_score": 0.4,
       "last_seen": "2026-11-17",
       "last_occurred": "2026-11-17",
-      "next_review": "2026-12-19",
-      "consecutive_correct": 3,
+      "next_review": "2027-02-09",
+      "consecutive_correct": 4,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -695,7 +697,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-02"
+      "last_reviewed": "2026-12-23"
     },
     "passive_overuse_intransitive": {
       "category": "grammar",
@@ -703,12 +705,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 7,
-      "mastery_level": 2,
+      "mastery_level": 3,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-11",
       "last_occurred": "2026-12-11",
-      "next_review": "2026-12-19",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-02",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -743,7 +745,7 @@
         }
       ],
       "notes": "correct in review 9, slipped in present perfect",
-      "last_reviewed": "2026-12-13"
+      "last_reviewed": "2026-12-23"
     },
     "hard_vs_hardly": {
       "category": "vocabulary",
@@ -833,8 +835,8 @@
       "difficulty_score": 0.3,
       "last_seen": "2026-11-18",
       "last_occurred": "2026-11-18",
-      "next_review": "2026-12-18",
-      "consecutive_correct": 3,
+      "next_review": "2027-01-29",
+      "consecutive_correct": 4,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -845,7 +847,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-03"
+      "last_reviewed": "2026-12-23"
     },
     "verb_missing_preposition_experiment_with": {
       "category": "grammar",
@@ -935,8 +937,8 @@
       "difficulty_score": 0.3,
       "last_seen": "2026-12-07",
       "last_occurred": "2026-12-07",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-04",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -953,7 +955,7 @@
         }
       ],
       "notes": "missed twice",
-      "last_reviewed": "2026-12-11"
+      "last_reviewed": "2026-12-23"
     },
     "time_prepositions_weekend_this_morning": {
       "category": "grammar",
@@ -1193,8 +1195,8 @@
       "difficulty_score": 0.3,
       "last_seen": "2026-12-11",
       "last_occurred": "2026-12-11",
-      "next_review": "2026-12-19",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-06",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -1217,7 +1219,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-13"
+      "last_reviewed": "2026-12-23"
     },
     "suggestion_how_about_ing": {
       "category": "vocabulary",
@@ -1578,13 +1580,13 @@
       "description": "",
       "severity": "moderate",
       "frequency": 7,
-      "mastery_level": 2,
+      "mastery_level": 3,
       "difficulty_score": 7,
       "last_seen": "2026-12-13",
       "last_occurred": "2026-12-13",
-      "next_review": "2026-12-18",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "next_review": "2027-01-05",
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "the new feature export-to-Excel",
@@ -1618,7 +1620,7 @@
         }
       ],
       "notes": "Fixed in rewrite",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-23"
     },
     "sentence_missing_subject_verb": {
       "category": "grammar",
@@ -1883,12 +1885,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 3,
-      "mastery_level": 2,
+      "mastery_level": 3,
       "difficulty_score": 7,
       "last_seen": "2026-12-11",
       "last_occurred": "2026-12-11",
-      "next_review": "2026-12-19",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-05",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -1911,7 +1913,7 @@
         }
       ],
       "notes": "stressful and tired correct",
-      "last_reviewed": "2026-12-13"
+      "last_reviewed": "2026-12-23"
     },
     "word_confusion_last_latest": {
       "category": "vocabulary",
@@ -2086,20 +2088,26 @@
       "subcategory": "sentence_structure",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 1,
       "difficulty_score": 6,
-      "last_seen": "2026-12-02",
-      "last_occurred": "2026-12-02",
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
       "next_review": "2026-12-27",
-      "consecutive_correct": 3,
-      "consecutive_incorrect": 0,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
       "examples": [
         {
           "incorrect": "...in the latest update version. That wasn't reviewed again by human.",
           "correct": "...in our latest update, which wasn't properly reviewed by a human.",
           "context": "Role-play",
           "date": "2026-12-02"
+        },
+        {
+          "incorrect": "a PR was generated by AI / the invoices was double charged",
+          "correct": "a PR that was generated by AI / the invoices that were double charged",
+          "context": "spaced review, workplace sentences",
+          "date": "2026-12-23"
         }
       ],
       "notes": "Join with ', which' instead of new sentence with 'That'",
@@ -2110,14 +2118,14 @@
       "subcategory": "functional_phrases",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 1,
       "difficulty_score": 7,
-      "last_seen": "2026-12-10",
-      "last_occurred": "2026-12-10",
-      "next_review": "2026-12-18",
-      "consecutive_correct": 2,
-      "consecutive_incorrect": 0,
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
       "examples": [
         {
           "incorrect": "I'm so sorry to hear that. (own team caused it)",
@@ -2130,10 +2138,16 @@
           "correct": "I'm very sorry about this.",
           "context": "apology for own team's incident",
           "date": "2026-12-10"
+        },
+        {
+          "incorrect": "I'm so sorry to hear that. (own team caused it)",
+          "correct": "I'm very sorry about this.",
+          "context": "spaced review, workplace sentences",
+          "date": "2026-12-23"
         }
       ],
       "notes": "sorry to hear = their bad luck; sorry about = own fault",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-23"
     },
     "free_adjective_not_verb": {
       "category": "vocabulary",
@@ -2145,8 +2159,8 @@
       "difficulty_score": 7,
       "last_seen": "2026-12-07",
       "last_occurred": "2026-12-07",
-      "next_review": "2026-12-18",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-06",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2163,7 +2177,7 @@
         }
       ],
       "notes": "second time; retype correct",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-23"
     },
     "preposition_deploy_to": {
       "category": "grammar",
@@ -2267,12 +2281,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 2,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 6,
       "last_seen": "2026-12-10",
       "last_occurred": "2026-12-10",
-      "next_review": "2026-12-18",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-03",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2289,7 +2303,7 @@
         }
       ],
       "notes": "Vietnamese 'se' transfer for routines",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-23"
     },
     "because_so_double_conjunction": {
       "category": "grammar",
@@ -2417,12 +2431,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 2,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 5,
       "last_seen": "2026-12-10",
       "last_occurred": "2026-12-10",
-      "next_review": "2026-12-18",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-05",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2439,7 +2453,7 @@
         }
       ],
       "notes": "new",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-23"
     },
     "at_the_beginning_vs_in_the_end": {
       "category": "grammar",
@@ -2483,12 +2497,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 2,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 6,
       "last_seen": "2026-12-11",
       "last_occurred": "2026-12-11",
-      "next_review": "2026-12-19",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-06",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2505,7 +2519,7 @@
         }
       ],
       "notes": "new",
-      "last_reviewed": "2026-12-13"
+      "last_reviewed": "2026-12-23"
     },
     "tense_consistency_past_narrative": {
       "category": "grammar",
@@ -2555,13 +2569,13 @@
       "description": "",
       "severity": "minor",
       "frequency": 2,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 6,
       "last_seen": "2026-12-12",
       "last_occurred": "2026-12-12",
-      "next_review": "2026-12-18",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "next_review": "2027-01-07",
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "uncovered currencies / Huge orders were affected",
@@ -2576,7 +2590,8 @@
           "date": "2026-12-12"
         }
       ],
-      "notes": "new"
+      "notes": "new",
+      "last_reviewed": "2026-12-23"
     },
     "parallel_structure_lists": {
       "category": "writing",
@@ -2698,13 +2713,13 @@
       "description": "",
       "severity": "minor",
       "frequency": 2,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 0.4,
       "last_seen": "2026-12-12",
       "last_occurred": "2026-12-12",
-      "next_review": "2026-12-18",
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "next_review": "2027-01-07",
+      "consecutive_correct": 3,
+      "consecutive_incorrect": 0,
       "examples": [
         {
           "incorrect": "occured / interupted / spliting",
@@ -2719,7 +2734,8 @@
           "date": "2026-12-12"
         }
       ],
-      "notes": "Stressed final syllable / short vowel + consonant doubles"
+      "notes": "Stressed final syllable / short vowel + consonant doubles",
+      "last_reviewed": "2026-12-23"
     },
     "word_form_verb_vs_noun": {
       "category": "vocabulary",
@@ -2769,12 +2785,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 1,
-      "mastery_level": 1,
+      "mastery_level": 2,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-08",
       "last_occurred": "2026-12-08",
-      "next_review": "2026-12-18",
-      "consecutive_correct": 2,
+      "next_review": "2027-01-09",
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -2785,7 +2801,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-12"
+      "last_reviewed": "2026-12-23"
     },
     "preposition_for_vs_within": {
       "category": "grammar",
@@ -3134,13 +3150,13 @@
       "subcategory": "possessive",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
-      "mastery_level": 0,
+      "frequency": 3,
+      "mastery_level": 1,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-15",
-      "last_occurred": "2026-12-15",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 1,
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-29",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -3154,10 +3170,16 @@
           "correct": "your team leader's email address",
           "context": "Review 14: của + person -> 's",
           "date": "2026-12-15"
+        },
+        {
+          "incorrect": "this morning incident",
+          "correct": "this morning's incident",
+          "context": "spaced review, workplace sentences",
+          "date": "2026-12-23"
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-16"
+      "last_reviewed": "2026-12-23"
     },
     "vocab_blocker": {
       "category": "vocabulary",
@@ -3309,12 +3331,12 @@
       "description": "",
       "severity": "minor",
       "frequency": 1,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 0.4,
       "last_seen": "2026-12-15",
       "last_occurred": "2026-12-15",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-29",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -3325,7 +3347,7 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-16"
+      "last_reviewed": "2026-12-23"
     },
     "phrase_forget_it_vs_forgot": {
       "category": "vocabulary",
@@ -3399,12 +3421,12 @@
       "description": "",
       "severity": "moderate",
       "frequency": 1,
-      "mastery_level": 0,
+      "mastery_level": 1,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-15",
       "last_occurred": "2026-12-15",
-      "next_review": "2026-12-17",
-      "consecutive_correct": 1,
+      "next_review": "2026-12-29",
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "examples": [
         {
@@ -3415,7 +3437,76 @@
         }
       ],
       "notes": "",
-      "last_reviewed": "2026-12-16"
+      "last_reviewed": "2026-12-23"
+    },
+    "most_vs_almost": {
+      "category": "vocabulary",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "it finds almost bugs",
+          "correct": "they find most bugs / they find almost all bugs",
+          "context": "spaced review, workplace sentences",
+          "date": "2026-12-23"
+        }
+      ],
+      "notes": ""
+    },
+    "once_not_once_time": {
+      "category": "vocabulary",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "only occurred once time",
+          "correct": "only occurred once",
+          "context": "spaced review, workplace sentences",
+          "date": "2026-12-23"
+        }
+      ],
+      "notes": ""
+    },
+    "phrasal_verb_pronoun_position": {
+      "category": "grammar",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "We rolled back it",
+          "correct": "We rolled it back",
+          "context": "spaced review, workplace sentences",
+          "date": "2026-12-23"
+        }
+      ],
+      "notes": ""
     }
   }
 }

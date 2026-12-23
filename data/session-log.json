@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 44
+    "total_sessions": 45
   },
   "sessions": [
     {
@@ -1783,6 +1783,47 @@
         "forget to + verb; let you know"
       ],
       "notes": "Spaced review of 20 high-priority items (80 due). Avg score ~8.2/10. Strong on prepositions and release-note tense; recurring weak spots: articles, object+to+verb, comma splices. accident_vs_incident and possessive_s_missing were due but not drilled; they remain due.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-045",
+      "date": "2026-12-23",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.75,
+      "score_breakdown": {
+        "grammar": 0.833,
+        "vocabulary": 0.5,
+        "writing": 1.0
+      },
+      "topics_covered": [
+        "apology_phrases",
+        "articles",
+        "possessives",
+        "tenses",
+        "punctuation",
+        "prepositions",
+        "passive",
+        "word_choice"
+      ],
+      "breakthroughs": [
+        "Present perfect with since correct after missing it last session",
+        "stressed vs stressful correct in one sentence (10/10)",
+        "Comma splice and If-fragment both fixed (9/10)"
+      ],
+      "focus_next_session": [
+        "Our fault = sorry about this, not sorry to hear that",
+        "Article before discount (a 20% discount)",
+        "most bugs / almost all bugs, not almost bugs"
+      ],
+      "notes": "Spaced review of 20 high-priority items (85 due). Avg score 8.3/10 (166/200), 15/20 with quality >= 4. Weakest: apology when own team is at fault.",
       "achievements_earned": [],
       "streak_day": 1
     }
