@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-25",
     "language": "English",
     "tracking_started": "2026-11-14"
   },
   "overall_stats": {
-    "total_sessions": 45,
-    "total_exercises": 588,
-    "total_correct": 411,
-    "total_incorrect": 177,
-    "accuracy_rate": 0.699,
-    "total_study_minutes": 948,
+    "total_sessions": 47,
+    "total_exercises": 628,
+    "total_correct": 428,
+    "total_incorrect": 200,
+    "accuracy_rate": 0.682,
+    "total_study_minutes": 988,
     "average_session_duration": 21
   },
   "accuracy_trend": [
@@ -138,16 +138,26 @@
       "date": "2026-12-23",
       "accuracy": 0.75,
       "exercises": 20
+    },
+    {
+      "date": "2026-12-24",
+      "accuracy": 0.45,
+      "exercises": 20
+    },
+    {
+      "date": "2026-12-25",
+      "accuracy": 0.4,
+      "exercises": 20
     }
   ],
   "skill_progress": {
     "writing": {
-      "sessions": 24,
-      "accuracy": 0.612,
-      "last_practiced": "2026-12-23",
-      "exercises_completed": 77,
-      "correct_count": 45,
-      "incorrect_count": 32
+      "sessions": 26,
+      "accuracy": 0.604,
+      "last_practiced": "2026-12-25",
+      "exercises_completed": 80,
+      "correct_count": 46,
+      "incorrect_count": 34
     },
     "speaking": {
       "sessions": 8,
@@ -158,12 +168,12 @@
       "incorrect_count": 9
     },
     "vocabulary": {
-      "sessions": 33,
-      "accuracy": 0.8,
-      "last_practiced": "2026-12-23",
-      "exercises_completed": 197,
-      "correct_count": 145,
-      "incorrect_count": 52
+      "sessions": 35,
+      "accuracy": 0.776,
+      "last_practiced": "2026-12-25",
+      "exercises_completed": 205,
+      "correct_count": 148,
+      "incorrect_count": 57
     },
     "reading": {
       "sessions": 8,
@@ -179,12 +189,12 @@
       "last_practiced": null
     },
     "grammar": {
-      "sessions": 31,
-      "accuracy": 0.693,
-      "last_practiced": "2026-12-23",
-      "exercises_completed": 252,
-      "correct_count": 172,
-      "incorrect_count": 80
+      "sessions": 33,
+      "accuracy": 0.678,
+      "last_practiced": "2026-12-25",
+      "exercises_completed": 281,
+      "correct_count": 185,
+      "incorrect_count": 96
     }
   },
   "weekly_summary": [
@@ -232,10 +242,10 @@
     },
     {
       "week_start": "2026-12-21",
-      "sessions": 2,
-      "total_minutes": 40,
-      "accuracy": 0.7,
-      "exercises": 40
+      "sessions": 4,
+      "total_minutes": 80,
+      "accuracy": 0.563,
+      "exercises": 80
     }
   ]
 }

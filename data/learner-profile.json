@@ -12,16 +12,16 @@
     "timeline": "3 months (requested); realistic estimate ~67 months at 15 min/day"
   },
   "profile_created": "2026-11-14",
-  "last_updated": "2026-12-23",
-  "current_streak_days": 1,
-  "total_sessions": 45,
-  "total_study_minutes": 948,
+  "last_updated": "2026-12-25",
+  "current_streak_days": 3,
+  "total_sessions": 47,
+  "total_study_minutes": 988,
   "skills": {
     "writing": {
       "current_level": 1,
-      "confidence": 76,
-      "last_practiced": "2026-12-23",
-      "total_practice_time": 186
+      "confidence": 58,
+      "last_practiced": "2026-12-25",
+      "total_practice_time": 190
     },
     "speaking": {
       "current_level": 1,
@@ -31,9 +31,9 @@
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 72,
-      "last_practiced": "2026-12-23",
-      "total_practice_time": 250
+      "confidence": 56,
+      "last_practiced": "2026-12-25",
+      "total_practice_time": 258
     },
     "reading": {
       "current_level": 1,
@@ -49,9 +49,9 @@
     },
     "grammar": {
       "current_level": 1,
-      "confidence": 69,
-      "last_practiced": "2026-12-23",
-      "total_practice_time": 330
+      "confidence": 56,
+      "last_practiced": "2026-12-25",
+      "total_practice_time": 358
     }
   },
   "focus_areas": [],

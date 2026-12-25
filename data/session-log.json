@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Loc Dao",
-    "total_sessions": 45
+    "total_sessions": 47
   },
   "sessions": [
     {
@@ -1826,6 +1826,96 @@
       "notes": "Spaced review of 20 high-priority items (85 due). Avg score 8.3/10 (166/200), 15/20 with quality >= 4. Weakest: apology when own team is at fault.",
       "achievements_earned": [],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-046",
+      "date": "2026-12-24",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.45,
+      "score_breakdown": {
+        "grammar": 0.467,
+        "vocabulary": 0.25,
+        "writing": 1.0
+      },
+      "topics_covered": [
+        "tenses",
+        "parallel_structure",
+        "prepositions",
+        "subject_verb_agreement",
+        "verb_patterns",
+        "word_forms",
+        "email_phrases",
+        "number_format",
+        "sentence_structure"
+      ],
+      "breakthroughs": [
+        "-ing after after/before/by all correct (10/10)",
+        "Apology closing perfect: sorry about + your patience and understanding (10/10)",
+        "US number format correct, including the million",
+        "Parallel list structure correct first time"
+      ],
+      "focus_next_session": [
+        "need/want + person + to + verb (I need the team to roll back)",
+        "Noun vs verb: analysis, login / log in, rollback / roll back",
+        "Past tense for every verb with a finished time (couldn't, not can't)",
+        "Every clause needs a subject (when users export, there is)"
+      ],
+      "notes": "Spaced review of 20 high-priority items (76 due). Avg score 7.2/10 (144/200), 9/20 with quality >= 4, 16/20 with quality >= 3. Review 20 was first submitted unchanged and scored on a second try after a hint. Reviews 1-19 done on 2026-12-24, last answer on the morning of 2026-12-25.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-047",
+      "date": "2026-12-25",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "grammar",
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.4,
+      "score_breakdown": {
+        "grammar": 0.429,
+        "vocabulary": 0.5,
+        "writing": 0.0
+      },
+      "topics_covered": [
+        "articles",
+        "plurals",
+        "prepositions",
+        "verb_patterns",
+        "present_perfect",
+        "conjunctions",
+        "word_formation",
+        "email_phrases",
+        "task_completion"
+      ],
+      "breakthroughs": [
+        "has been down since Monday: present perfect + since correct",
+        "allow + person + to + verb correct after three misses",
+        "experiment with: preposition correct",
+        "deploy to production correct",
+        "Gerund as subject correct (Writing ... helps)",
+        "I'm afraid we can't ...: perfect polite refusal (10/10)"
+      ],
+      "focus_next_session": [
+        "General statements: drop 'the' and add -s (Clients don't read long guides)",
+        "Because OR so, never both",
+        "Do every part of the task before pressing Enter",
+        "Noun check: a/the for one, -s for many"
+      ],
+      "notes": "Spaced review of 20 high-priority items (66 due). Avg score 6.9/10 (137/200), 8/20 with quality >= 4, 14/20 with quality >= 3. Duration estimated. Main theme: articles and plurals in general statements. Two exercises each covered a pair of twin items (uncountable code, possessive time).",
+      "achievements_earned": [],
+      "streak_day": 3
     }
   ],
   "milestones": [
